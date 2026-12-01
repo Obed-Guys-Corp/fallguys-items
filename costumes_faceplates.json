@@ -1,0 +1,4119 @@
+[
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.548,
+    "cms_id": "face_generic_001",
+    "item_id": "Faceplate_001",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "23D6FF",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.13679248,
+      0.8384964,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_002",
+    "item_id": "Faceplate_002",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF77A2",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      1,
+      0.4669811,
+      0.6342027,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_003",
+    "item_id": "Faceplate_003",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "35FF2F",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.20613728,
+      1,
+      0.18396229,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_004",
+    "item_id": "Faceplate_004",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "F9FF1E",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.9771018,
+      1,
+      0.11764705,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_005",
+    "item_id": "Faceplate_005",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF9206",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      1,
+      0.57184315,
+      0.023584902,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_006",
+    "item_id": "Faceplate_006",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "C561E2",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.77410954,
+      0.38065147,
+      0.8867924,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_007",
+    "item_id": "Faceplate_007",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FA2E40",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.9811321,
+      0.1804913,
+      0.25159124,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_008",
+    "item_id": "Faceplate_008",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "19151A",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.09775808,
+      0.082725175,
+      0.103773594,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_009",
+    "item_id": "Faceplate_009",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "0B080E",
+    "eyes_color_hex": "FFFFFF",
+    "face_color": [
+      0.045026273,
+      0.03177288,
+      0.05660379,
+      1
+    ],
+    "eyes_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_010",
+    "item_id": "Faceplate_010",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "934035",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.5764706,
+      0.2509804,
+      0.20784314,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_012",
+    "item_id": "Faceplate_012",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "F51F85",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.9607843,
+      0.12156863,
+      0.52156866,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_013",
+    "item_id": "Faceplate_013",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "93030F",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.5764706,
+      0.011764706,
+      0.05882353,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_014",
+    "item_id": "Faceplate_014",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "110C0C",
+    "eyes_color_hex": "FF5000",
+    "face_color": [
+      0.06666667,
+      0.047058824,
+      0.047058824,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.3137255,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_015",
+    "item_id": "Faceplate_015",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "F3390A",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.9529412,
+      0.22352941,
+      0.039215688,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_016",
+    "item_id": "Faceplate_016",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "000000",
+    "eyes_color_hex": "17E8FF",
+    "face_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "eyes_color": [
+      0.09019608,
+      0.9098039,
+      1,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_017",
+    "item_id": "Faceplate_017",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "0063C5",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0,
+      0.3882353,
+      0.77254903,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_018",
+    "item_id": "Faceplate_018",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "006CE0",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0.4248626,
+      0.8773585,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_019",
+    "item_id": "Faceplate_019",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "6C9CB2",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.4247953,
+      0.61180234,
+      0.6981132,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_020",
+    "item_id": "Faceplate_020",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "58009C",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0.34619126,
+      0,
+      0.6132076,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_021",
+    "item_id": "Faceplate_021",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "00FFAF",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0,
+      1,
+      0.6851115,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_generic_022",
+    "item_id": "Faceplate_022",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "00FA0B",
+    "eyes_color_hex": "F4FF00",
+    "face_color": [
+      0,
+      0.98039216,
+      0.043137256,
+      1
+    ],
+    "eyes_color": [
+      0.956295,
+      1,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s4_023",
+    "item_id": "Faceplate_023",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "00FEC5",
+    "eyes_color_hex": "AE5FF3",
+    "face_color": [
+      0,
+      0.9960785,
+      0.77254903,
+      1
+    ],
+    "eyes_color": [
+      0.6807758,
+      0.373042,
+      0.9528302,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s4_024",
+    "item_id": "Faceplate_024",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "02576F",
+    "eyes_color_hex": "FF7700",
+    "face_color": [
+      0.0061409646,
+      0.33969644,
+      0.4339623,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.46666667,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s4_025",
+    "item_id": "Faceplate_025",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "210A52",
+    "eyes_color_hex": "D8FF02",
+    "face_color": [
+      0.12941177,
+      0.040850837,
+      0.3207547,
+      1
+    ],
+    "eyes_color": [
+      0.84705883,
+      1,
+      0.007843138,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s4_026",
+    "item_id": "Faceplate_026",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "F59D03",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0.9607843,
+      0.6156863,
+      0.011764706,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s4_027",
+    "item_id": "Faceplate_027",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "E02738",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0.8773585,
+      0.15312389,
+      0.21861316,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s5_001",
+    "item_id": "Faceplate_028",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "0A2B00",
+    "eyes_color_hex": "53E901",
+    "face_color": [
+      0.03915331,
+      0.16862746,
+      0,
+      1
+    ],
+    "eyes_color": [
+      0.327233,
+      0.9137255,
+      0.0039215568,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s5_002",
+    "item_id": "Faceplate_029",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFDE69",
+    "eyes_color_hex": "E57A08",
+    "face_color": [
+      1,
+      0.8710201,
+      0.41037738,
+      1
+    ],
+    "eyes_color": [
+      0.8962264,
+      0.47753295,
+      0.029592399,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s5_003",
+    "item_id": "Faceplate_030",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "DD792F",
+    "eyes_color_hex": "631D02",
+    "face_color": [
+      0.8679245,
+      0.47490212,
+      0.18422928,
+      1
+    ],
+    "eyes_color": [
+      0.38679248,
+      0.113174416,
+      0.009122463,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s5_004",
+    "item_id": "Faceplate_031",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "E52123",
+    "eyes_color_hex": "730D1A",
+    "face_color": [
+      0.8980392,
+      0.12941174,
+      0.13679142,
+      1
+    ],
+    "eyes_color": [
+      0.4528302,
+      0.049127813,
+      0.102716625,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s5_005",
+    "item_id": "Faceplate_032",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "100F13",
+    "eyes_color_hex": "08FF24",
+    "face_color": [
+      0.0627451,
+      0.058823533,
+      0.07450981,
+      1
+    ],
+    "eyes_color": [
+      0.03137255,
+      1,
+      0.14117648,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_event_dove_002",
+    "item_id": "Faceplate_033",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "EEA21A",
+    "eyes_color_hex": "004F09",
+    "face_color": [
+      0.9333334,
+      0.63529414,
+      0.10196079,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0.30980393,
+      0.03529412,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_event_dove_001",
+    "item_id": "Faceplate_034",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "00FFFF",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0,
+      1.117894,
+      2.7729578,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.501,
+    "cms_id": "faceplate_event_oriole_01",
+    "item_id": "Faceplate_Event_Oriole_01",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "FFDA34",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.85563064,
+      0.2028302,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.265,
+    "cms_id": "face_s6_001",
+    "item_id": "faceplate_s06_001",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "FA0D9E",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0.9811321,
+      0.0509078,
+      0.61780405,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.301,
+    "cms_id": "face_s6_002",
+    "item_id": "faceplate_s06_002",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "00FFA4",
+    "eyes_color_hex": "FFFFFF",
+    "face_color": [
+      0,
+      1.4751633,
+      0.64297163,
+      1
+    ],
+    "eyes_color": [
+      1.1486983,
+      1.1486983,
+      1.1486983,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.349,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.375,
+    "cms_id": "face_s6_003",
+    "item_id": "faceplate_s06_003",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "7BF425",
+    "eyes_color_hex": "802301",
+    "face_color": [
+      0.48252335,
+      0.95686275,
+      0.14509803,
+      1
+    ],
+    "eyes_color": [
+      0.5,
+      0.13887961,
+      0.0023584962,
+      1
+    ],
+    "face_metallic": 0.154,
+    "face_smoothness": 0.38,
+    "eyes_metallic": 0.117,
+    "eyes_smoothness": 0.511,
+    "cms_id": "face_s6_004",
+    "item_id": "faceplate_s06_004",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "CEF6FF",
+    "eyes_color_hex": "427CE7",
+    "face_color": [
+      0.8063412,
+      0.96400565,
+      1.1486983,
+      1
+    ],
+    "eyes_color": [
+      0.26059094,
+      0.48452702,
+      0.9056604,
+      1
+    ],
+    "face_metallic": 0.275,
+    "face_smoothness": 0.349,
+    "eyes_metallic": 0.38,
+    "eyes_smoothness": 0.569,
+    "cms_id": "face_s6_005",
+    "item_id": "faceplate_s06_005",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFF7A",
+    "eyes_color_hex": "B469FF",
+    "face_color": [
+      1.7207954,
+      1.666739,
+      0.47749817,
+      1
+    ],
+    "eyes_color": [
+      0.70477027,
+      0.41066846,
+      1.2617639,
+      1
+    ],
+    "face_metallic": 0.117,
+    "face_smoothness": 0.112,
+    "eyes_metallic": 0.112,
+    "eyes_smoothness": 0.128,
+    "cms_id": "face_s6_006",
+    "item_id": "faceplate_s06_006",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFF9FF",
+    "eyes_color_hex": "FF83D6",
+    "face_color": [
+      1.388923,
+      0.97617704,
+      1.388923,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.514151,
+      0.8403153,
+      1
+    ],
+    "face_metallic": 0.147,
+    "face_smoothness": 0.149,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s6_007",
+    "item_id": "faceplate_s06_007",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "6529CA",
+    "eyes_color_hex": "24DA3F",
+    "face_color": [
+      0.39644945,
+      0.16073336,
+      0.7924528,
+      1
+    ],
+    "eyes_color": [
+      0.13964568,
+      0.8558929,
+      0.24775846,
+      1
+    ],
+    "face_metallic": 0.133,
+    "face_smoothness": 0.343,
+    "eyes_metallic": 0.443,
+    "eyes_smoothness": 0.569,
+    "cms_id": "face_s6_008",
+    "item_id": "faceplate_s06_008",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "F8A9A0",
+    "eyes_color_hex": "FFE6E6",
+    "face_color": [
+      0.972549,
+      0.6641011,
+      0.627451,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.9009434,
+      0.9028637,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.17,
+    "eyes_metallic": 0.096,
+    "eyes_smoothness": 0.107,
+    "cms_id": "face_s6_009",
+    "item_id": "faceplate_s06_009",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "363A43",
+    "eyes_color_hex": "FFFF46",
+    "face_color": [
+      0.21057314,
+      0.2291193,
+      0.26415092,
+      1
+    ],
+    "eyes_color": [
+      2,
+      1.9137255,
+      0.27450982,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.196,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.275,
+    "cms_id": "face_s6_010",
+    "item_id": "faceplate_s06_010",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFE596",
+    "eyes_color_hex": "F53B2D",
+    "face_color": [
+      1,
+      0.89846814,
+      0.5882353,
+      1
+    ],
+    "eyes_color": [
+      0.9622642,
+      0.22983941,
+      0.17702031,
+      1
+    ],
+    "face_metallic": 0.096,
+    "face_smoothness": 0.254,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.201,
+    "cms_id": "face_s6_011",
+    "item_id": "faceplate_s06_011",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFF4F",
+    "eyes_color_hex": "3C78FF",
+    "face_color": [
+      1.9601982,
+      1.7994376,
+      0.30788454,
+      1
+    ],
+    "eyes_color": [
+      0.23378478,
+      0.4700551,
+      1.1526133,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.201,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s6_012",
+    "item_id": "faceplate_s06_012",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "3B3A46",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      0.23180513,
+      0.22583659,
+      0.2735849,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.07,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.291,
+    "cms_id": "face_s6_013",
+    "item_id": "faceplate_s06_013",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "C00080",
+    "eyes_color_hex": "4E00B2",
+    "face_color": [
+      0.754717,
+      0,
+      0.50314456,
+      1
+    ],
+    "eyes_color": [
+      0.30697554,
+      0,
+      0.69803923,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.224,
+    "eyes_metallic": 0.356,
+    "eyes_smoothness": 0.548,
+    "cms_id": "face_ss1_01",
+    "item_id": "faceplate_S07_01",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF84DD",
+    "eyes_color_hex": "3BA3E7",
+    "face_color": [
+      1,
+      0.5188679,
+      0.8675145,
+      1
+    ],
+    "eyes_color": [
+      0.23137257,
+      0.6391316,
+      0.90588236,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0.392,
+    "eyes_smoothness": 0.609,
+    "cms_id": "face_ss1_02",
+    "item_id": "faceplate_S07_02",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "DB0000",
+    "eyes_color_hex": "4F80F5",
+    "face_color": [
+      0.8584906,
+      0,
+      0,
+      1
+    ],
+    "eyes_color": [
+      0.30865076,
+      0.50231403,
+      0.9622642,
+      1
+    ],
+    "face_metallic": 0.26,
+    "face_smoothness": 0.326,
+    "eyes_metallic": 0.5,
+    "eyes_smoothness": 0.675,
+    "cms_id": "face_ss1_03",
+    "item_id": "faceplate_S07_03",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "39FFFF",
+    "eyes_color_hex": "BA025D",
+    "face_color": [
+      0.2225574,
+      1.2084169,
+      1.4744427,
+      1
+    ],
+    "eyes_color": [
+      0.730461,
+      0.0074990317,
+      0.3662527,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.452,
+    "eyes_metallic": 0.272,
+    "eyes_smoothness": 0.452,
+    "cms_id": "face_ss1_04",
+    "item_id": "faceplate_S07_04",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "EC2463",
+    "eyes_color_hex": "000BFD",
+    "face_color": [
+      0.9245283,
+      0.13955145,
+      0.38646922,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0.043735042,
+      0.9911022,
+      1
+    ],
+    "face_metallic": 0.38,
+    "face_smoothness": 0.362,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.573,
+    "cms_id": "face_ss1_05",
+    "item_id": "faceplate_S07_05",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "D9120C",
+    "eyes_color_hex": "ECBBC7",
+    "face_color": [
+      0.8490566,
+      0.07246341,
+      0.04805982,
+      1
+    ],
+    "eyes_color": [
+      0.9245283,
+      0.7326451,
+      0.78061587,
+      1
+    ],
+    "face_metallic": 0.103,
+    "face_smoothness": 0.519,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.531,
+    "cms_id": "face_ss1_06",
+    "item_id": "faceplate_S07_06",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "F5642E",
+    "eyes_color_hex": "E97C23",
+    "face_color": [
+      0.9622642,
+      0.39159662,
+      0.18155925,
+      1
+    ],
+    "eyes_color": [
+      0.9150943,
+      0.48466197,
+      0.13812745,
+      1
+    ],
+    "face_metallic": 0.157,
+    "face_smoothness": 0.404,
+    "eyes_metallic": 0.44,
+    "eyes_smoothness": 0.573,
+    "cms_id": "face_ss1_07",
+    "item_id": "faceplate_S07_07",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "3777E9",
+    "eyes_color_hex": "FF0029",
+    "face_color": [
+      0.21582416,
+      0.4677182,
+      0.9150943,
+      1
+    ],
+    "eyes_color": [
+      1.262588,
+      0,
+      0.16041078,
+      1
+    ],
+    "face_metallic": 0.103,
+    "face_smoothness": 0.44,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_ss1_08",
+    "item_id": "faceplate_S07_08",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "2C3EB2",
+    "eyes_color_hex": "9C9AA8",
+    "face_color": [
+      0.17123531,
+      0.24441276,
+      0.6981132,
+      1
+    ],
+    "eyes_color": [
+      0.61176205,
+      0.6043076,
+      0.6603774,
+      1
+    ],
+    "face_metallic": 0.151,
+    "face_smoothness": 0.488,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.524,
+    "cms_id": "face_ss1_09",
+    "item_id": "faceplate_S07_09",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "988E9C",
+    "eyes_color_hex": "DB274F",
+    "face_color": [
+      0.5966791,
+      0.5553578,
+      0.6132076,
+      1
+    ],
+    "eyes_color": [
+      0.8584906,
+      0.1538804,
+      0.31088588,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.272,
+    "eyes_metallic": 0.392,
+    "eyes_smoothness": 0.272,
+    "cms_id": "face_ss1_10",
+    "item_id": "faceplate_S07_10",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "9CB3B9",
+    "eyes_color_hex": "BE6741",
+    "face_color": [
+      0.6117647,
+      0.7033729,
+      0.7254902,
+      1
+    ],
+    "eyes_color": [
+      0.745283,
+      0.4052985,
+      0.25311497,
+      1
+    ],
+    "face_metallic": 0.368,
+    "face_smoothness": 0.272,
+    "eyes_metallic": 0.512,
+    "eyes_smoothness": 0.537,
+    "cms_id": "face_ss1_11",
+    "item_id": "faceplate_S07_11",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "49F132",
+    "eyes_color_hex": "FD012D",
+    "face_color": [
+      0.28774968,
+      0.9433962,
+      0.19579923,
+      1
+    ],
+    "eyes_color": [
+      0.9911022,
+      0.0056053917,
+      0.17788847,
+      1
+    ],
+    "face_metallic": 0.2,
+    "face_smoothness": 0.368,
+    "eyes_metallic": 0.2,
+    "eyes_smoothness": 0.531,
+    "cms_id": "face_ss1_12",
+    "item_id": "faceplate_S07_12",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "ED7337",
+    "eyes_color_hex": "1FFFFF",
+    "face_color": [
+      0.93011117,
+      0.45078585,
+      0.21586053,
+      1
+    ],
+    "eyes_color": [
+      0.12028252,
+      1.9726334,
+      4.5947924,
+      1
+    ],
+    "face_metallic": 0.7,
+    "face_smoothness": 0.4,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_ss2_07",
+    "item_id": "faceplate_S08_07",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "000000",
+    "eyes_color_hex": "FF2E2E",
+    "face_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "eyes_color": [
+      4.920917,
+      0.18034774,
+      0.18034774,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_ss2_12",
+    "item_id": "faceplate_S08_12",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "3DDCFF",
+    "eyes_color_hex": "D22EDA",
+    "face_color": [
+      0.23839766,
+      0.8631574,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0.822786,
+      0.1811643,
+      0.8549928,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.55,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_ss2_01",
+    "item_id": "faceplate_S08_01",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "6BFF00",
+    "eyes_color_hex": "EFFFE7",
+    "face_color": [
+      0.41788515,
+      1,
+      0,
+      1
+    ],
+    "eyes_color": [
+      0.9386859,
+      1,
+      0.90466136,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.55,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_ss2_02",
+    "item_id": "faceplate_S08_02",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "51FF1E",
+    "eyes_color_hex": "162B35",
+    "face_color": [
+      0.31854683,
+      1,
+      0.116970696,
+      1
+    ],
+    "eyes_color": [
+      0.086500466,
+      0.16826946,
+      0.2086369,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.55,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_ss2_03",
+    "item_id": "faceplate_S08_03",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "7AC220",
+    "eyes_color_hex": "40364A",
+    "face_color": [
+      0.47932023,
+      0.76052475,
+      0.12743773,
+      1
+    ],
+    "eyes_color": [
+      0.25015837,
+      0.21223079,
+      0.2917707,
+      1
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.4,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_ss2_04",
+    "item_id": "faceplate_S08_04",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "3C282B",
+    "eyes_color_hex": "FFFAE2",
+    "face_color": [
+      0.23455065,
+      0.1559265,
+      0.16826946,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.98225087,
+      0.8879232,
+      1
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.2,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_ss2_05",
+    "item_id": "faceplate_S08_05",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "6034CA",
+    "eyes_color_hex": "8E349C",
+    "face_color": [
+      0.37626222,
+      0.20507877,
+      0.79129815,
+      1
+    ],
+    "eyes_color": [
+      0.5583406,
+      0.20507877,
+      0.61049575,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_ss2_06",
+    "item_id": "faceplate_S08_06",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "E9A843",
+    "eyes_color_hex": "76706F",
+    "face_color": [
+      0.913099,
+      0.65837497,
+      0.26225072,
+      1
+    ],
+    "eyes_color": [
+      0.46207705,
+      0.43965724,
+      0.4341537,
+      1
+    ],
+    "face_metallic": 0.7,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0.7,
+    "eyes_smoothness": 0.5,
+    "cms_id": "face_ss2_08",
+    "item_id": "faceplate_S08_08",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "E20002",
+    "eyes_color_hex": "F4E700",
+    "face_color": [
+      0.8879232,
+      0,
+      0.009134057,
+      1
+    ],
+    "eyes_color": [
+      0.9559735,
+      0.90466136,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_ss2_09",
+    "item_id": "faceplate_S08_09",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "BCAB46",
+    "eyes_color_hex": "D0BC86",
+    "face_color": [
+      0.7379107,
+      0.67244333,
+      0.27467737,
+      1
+    ],
+    "eyes_color": [
+      0.8148468,
+      0.7379107,
+      0.52711535,
+      1
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0.8,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_ss2_10",
+    "item_id": "faceplate_S08_10",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "4A483C",
+    "eyes_color_hex": "F8F8F8",
+    "face_color": [
+      0.2917707,
+      0.2831488,
+      0.23455065,
+      1
+    ],
+    "eyes_color": [
+      0.9734455,
+      0.9734455,
+      0.9734455,
+      1
+    ],
+    "face_metallic": 0.3,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_ss2_11",
+    "item_id": "faceplate_S08_11",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFDE00",
+    "eyes_color_hex": "46EB00",
+    "face_color": [
+      1,
+      0.87136734,
+      0,
+      1
+    ],
+    "eyes_color": [
+      0.27467737,
+      0.92158204,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_ss2_13",
+    "item_id": "faceplate_S08_13",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "434343",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0.26225072,
+      0.26225072,
+      0.26225072,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_ss2_14",
+    "item_id": "faceplate_S08_14",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFF00",
+    "eyes_color_hex": "5D4336",
+    "face_color": [
+      1.4142135,
+      1.3143867,
+      0,
+      1
+    ],
+    "eyes_color": [
+      0.3662527,
+      0.26225072,
+      0.21223079,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.3,
+    "cms_id": "face_ss2_15",
+    "item_id": "faceplate_S08_15",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "9870A6",
+    "eyes_color_hex": "562965",
+    "face_color": [
+      0.597202,
+      0.43965724,
+      0.6514058,
+      1
+    ],
+    "eyes_color": [
+      0.33716366,
+      0.16202943,
+      0.3967553,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.3,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.5,
+    "cms_id": "face_ss2_16",
+    "item_id": "faceplate_S08_16",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "FF5B00",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.35640025,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.79,
+    "cms_id": "face_s09_01",
+    "item_id": "faceplate_s09_01",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "C06174",
+    "eyes_color_hex": "3D51C8",
+    "face_color": [
+      0.75294244,
+      0.3813261,
+      0.45641106,
+      1
+    ],
+    "eyes_color": [
+      0.23839766,
+      0.31854683,
+      0.78353804,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.7,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.5,
+    "cms_id": "face_s09_02",
+    "item_id": "faceplate_s09_02",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "E9B8C2",
+    "eyes_color_hex": "B54556",
+    "face_color": [
+      0.913099,
+      0.72305536,
+      0.76052475,
+      1
+    ],
+    "eyes_color": [
+      0.70837605,
+      0.27049786,
+      0.33716366,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.7,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.8,
+    "cms_id": "face_s09_03",
+    "item_id": "faceplate_s09_03",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "CA693C",
+    "eyes_color_hex": "9CD226",
+    "face_color": [
+      0.79129815,
+      0.4125427,
+      0.23455065,
+      1
+    ],
+    "eyes_color": [
+      0.61049575,
+      0.822786,
+      0.14995982,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s09_04",
+    "item_id": "faceplate_s09_04",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "8E3131",
+    "eyes_color_hex": "26252B",
+    "face_color": [
+      0.5583406,
+      0.19120172,
+      0.19120172,
+      1
+    ],
+    "eyes_color": [
+      0.14995982,
+      0.1441285,
+      0.16826946,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.7,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s09_05",
+    "item_id": "faceplate_s09_05",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "1DD2AB",
+    "eyes_color_hex": "ED7701",
+    "face_color": [
+      0.11443538,
+      0.822786,
+      0.67244333,
+      1
+    ],
+    "eyes_color": [
+      0.93011117,
+      0.46778384,
+      0.004024717,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0.8,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_s09_06",
+    "item_id": "faceplate_s09_06",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "E28AAD",
+    "eyes_color_hex": "1F1F1F",
+    "face_color": [
+      0.8879232,
+      0.5394797,
+      0.6795426,
+      1
+    ],
+    "eyes_color": [
+      0.12213881,
+      0.12213881,
+      0.12213881,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.7,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_s09_07",
+    "item_id": "faceplate_s09_07",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "70FF39",
+    "eyes_color_hex": "2B904E",
+    "face_color": [
+      0.43965724,
+      1,
+      0.22322798,
+      1
+    ],
+    "eyes_color": [
+      0.16826946,
+      0.5647117,
+      0.30498737,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.7,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_s09_08",
+    "item_id": "faceplate_s09_08",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "F8D0ED",
+    "eyes_color_hex": "D89F6B",
+    "face_color": [
+      0.9734455,
+      0.8148468,
+      0.93011117,
+      1
+    ],
+    "eyes_color": [
+      0.84687346,
+      0.62396055,
+      0.41788515,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.3,
+    "cms_id": "face_s09_09",
+    "item_id": "faceplate_s09_09",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "3B4A86",
+    "eyes_color_hex": "FFFFFF",
+    "face_color": [
+      0.23074007,
+      0.2917707,
+      0.52711535,
+      1
+    ],
+    "eyes_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s09_10",
+    "item_id": "faceplate_s09_10",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "C67A4C",
+    "eyes_color_hex": "0068FF",
+    "face_color": [
+      0.77582246,
+      0.47932023,
+      0.29613832,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0.4072403,
+      1,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s09_11",
+    "item_id": "faceplate_s09_11",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFF68E",
+    "eyes_color_hex": "5A92BC",
+    "face_color": [
+      1,
+      0.9646866,
+      0.5583406,
+      1
+    ],
+    "eyes_color": [
+      0.3515327,
+      0.57112503,
+      0.7379107,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.3,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.5,
+    "cms_id": "face_s09_12",
+    "item_id": "faceplate_s09_12",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "40D215",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0.25015837,
+      0.822786,
+      0.082282715,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s09_13",
+    "item_id": "faceplate_s09_13",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "72E528",
+    "eyes_color_hex": "FFFF00",
+    "face_color": [
+      0.44520125,
+      0.89626956,
+      0.1559265,
+      1
+    ],
+    "eyes_color": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s09_14",
+    "item_id": "faceplate_s09_14",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "2646D0",
+    "eyes_color_hex": "FFFF00",
+    "face_color": [
+      0.14995982,
+      0.27467737,
+      0.8148468,
+      1
+    ],
+    "eyes_color": [
+      3.0745099,
+      3.0745099,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.4,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s09_15",
+    "item_id": "faceplate_s09_15",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "458EAF",
+    "eyes_color_hex": "5600BE",
+    "face_color": [
+      0.27049786,
+      0.5583406,
+      0.68668544,
+      1
+    ],
+    "eyes_color": [
+      0.33716366,
+      0,
+      0.7454045,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s09_16",
+    "item_id": "faceplate_s09_16",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "B800D2",
+    "eyes_color_hex": "FFA67C",
+    "face_color": [
+      0.72305536,
+      0,
+      0.822786,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.6514058,
+      0.48514998,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.7,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s10_01",
+    "item_id": "faceplate_s10_01",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "00FF55",
+    "eyes_color_hex": "0F3014",
+    "face_color": [
+      0,
+      4.237095,
+      0.33275613,
+      1
+    ],
+    "eyes_color": [
+      0.057805434,
+      0.1878208,
+      0.07818743,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0.3,
+    "eyes_smoothness": 0.5,
+    "cms_id": "face_s10_02",
+    "item_id": "faceplate_s10_02",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFEFD2",
+    "eyes_color_hex": "B8631B",
+    "face_color": [
+      1,
+      0.9386859,
+      0.822786,
+      1
+    ],
+    "eyes_color": [
+      0.72305536,
+      0.38642952,
+      0.10702311,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.2,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s10_03",
+    "item_id": "faceplate_s10_03",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "1D1D1D",
+    "eyes_color_hex": "B800D8",
+    "face_color": [
+      0.11443538,
+      0.11443538,
+      0.11443538,
+      1
+    ],
+    "eyes_color": [
+      0.72305536,
+      0,
+      0.84687346,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s10_04",
+    "item_id": "faceplate_s10_04",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFFFF",
+    "eyes_color_hex": "5A8BD6",
+    "face_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0.3515327,
+      0.5457247,
+      0.83879924,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.7,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "face_s10_05",
+    "item_id": "faceplate_s10_05",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "0D1D0E",
+    "eyes_color_hex": "3EFF99",
+    "face_color": [
+      0.052860655,
+      0.11443538,
+      0.056128494,
+      1
+    ],
+    "eyes_color": [
+      0.24402116,
+      4.237095,
+      0.59896106,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s10_06",
+    "item_id": "faceplate_s10_06",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "9F4C20",
+    "eyes_color_hex": "B51710",
+    "face_color": [
+      0.62396055,
+      0.29613832,
+      0.12743773,
+      1
+    ],
+    "eyes_color": [
+      0.70837605,
+      0.09084173,
+      0.06301003,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.2,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "face_s10_07",
+    "item_id": "faceplate_s10_07",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "86807F",
+    "eyes_color_hex": "C1FF4D",
+    "face_color": [
+      0.52711535,
+      0.5028866,
+      0.49693304,
+      1
+    ],
+    "eyes_color": [
+      0.75654596,
+      3.2111173,
+      0.30261838,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_s10_08",
+    "item_id": "faceplate_s10_08",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "0D178B",
+    "eyes_color_hex": "AB420E",
+    "face_color": [
+      0.049706575,
+      0.088655606,
+      0.5457247,
+      1
+    ],
+    "eyes_color": [
+      0.67244333,
+      0.2581829,
+      0.05448028,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_s10_09",
+    "item_id": "faceplate_s10_09",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "0A0A0A",
+    "eyes_color_hex": "0A0A0A",
+    "face_color": [
+      0.038204376,
+      0.038204376,
+      0.038204376,
+      1
+    ],
+    "eyes_color": [
+      0.038204376,
+      0.038204376,
+      0.038204376,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "face_s10_10",
+    "item_id": "faceplate_s10_10",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF7B1A",
+    "eyes_color_hex": "CF2003",
+    "face_color": [
+      1,
+      0.48297796,
+      0.103124976,
+      1
+    ],
+    "eyes_color": [
+      0.81335783,
+      0.12562087,
+      0.012568221,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguy_s10_3_faceplate14",
+    "item_id": "CH_FallGuy_S10_3_Faceplate14",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "D13DFF",
+    "eyes_color_hex": "20E8DA",
+    "face_color": [
+      0.82132345,
+      0.24062502,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0.1254902,
+      0.9098039,
+      0.85490197,
+      1
+    ],
+    "face_metallic": 0.7128037,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguy_s10_3_faceplate18",
+    "item_id": "CH_FallGuy_S10_3_Faceplate18",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "050C2A",
+    "eyes_color_hex": "B94990",
+    "face_color": [
+      0.020977352,
+      0.047847603,
+      0.16372566,
+      1.0915043
+    ],
+    "eyes_color": [
+      0.7254875,
+      0.28792787,
+      0.5659069,
+      0.7254875
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguy_s10_3_faceplate19",
+    "item_id": "CH_FallGuy_S10_3_Faceplate19",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "202BAD",
+    "eyes_color_hex": "FF005A",
+    "face_color": [
+      0.1254902,
+      0.16848888,
+      0.6784314,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0,
+      0.35294116,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguy_faceplate04",
+    "item_id": "CH_FallGuy_Faceplate04",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "AD206B",
+    "eyes_color_hex": "FFFFFF",
+    "face_color": [
+      0.6784314,
+      0.1254902,
+      0.41822386,
+      1
+    ],
+    "eyes_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguy_faceplate05",
+    "item_id": "CH_FallGuy_Faceplate05",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "A021AE",
+    "eyes_color_hex": "253805",
+    "face_color": [
+      0.6293547,
+      0.12986329,
+      0.68125,
+      1
+    ],
+    "eyes_color": [
+      0.1433456,
+      0.21875,
+      0.018457036,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguy_faceplate06",
+    "item_id": "CH_FallGuy_Faceplate06",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "09B117",
+    "eyes_color_hex": "F76038",
+    "face_color": [
+      0.03529412,
+      0.69411767,
+      0.09019608,
+      1
+    ],
+    "eyes_color": [
+      0.96862745,
+      0.3764706,
+      0.21960784,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguy_faceplate11",
+    "item_id": "CH_FallGuy_Faceplate11",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF8DA1",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      1,
+      0.5544057,
+      0.6330401,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguy_faceplate12",
+    "item_id": "CH_FallGuy_Faceplate12",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFC4B0",
+    "eyes_color_hex": "783002",
+    "face_color": [
+      1,
+      0.76692045,
+      0.6904412,
+      1
+    ],
+    "eyes_color": [
+      0.46936274,
+      0.18638419,
+      0.0068016294,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguy_faceplate13",
+    "item_id": "CH_FallGuy_Faceplate13",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "BD1818",
+    "eyes_color_hex": "FFB100",
+    "face_color": [
+      0.7407476,
+      0.09375085,
+      0.09375085,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.69603527,
+      0,
+      1
+    ],
+    "face_metallic": 0.5,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.77607095,
+    "cms_id": "ch_fallguy_faceplate15",
+    "item_id": "CH_FallGuy_Faceplate15",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "2D635B",
+    "eyes_color_hex": "969DEF",
+    "face_color": [
+      0.17800781,
+      0.3875,
+      0.3579246,
+      1
+    ],
+    "eyes_color": [
+      0.5882353,
+      0.6169781,
+      0.9372549,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "ch_fallguy_faceplate01",
+    "item_id": "CH_FallGuy_Faceplate01",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "BC9037",
+    "eyes_color_hex": "381D09",
+    "face_color": [
+      0.7372549,
+      0.5647059,
+      0.21568628,
+      1
+    ],
+    "eyes_color": [
+      0.21960784,
+      0.11372549,
+      0.03529412,
+      1
+    ],
+    "face_metallic": 0.6,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "ch_fallguy_faceplate02",
+    "item_id": "CH_FallGuy_Faceplate02",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFF64",
+    "eyes_color_hex": "B02CB8",
+    "face_color": [
+      1.189384,
+      1.067166,
+      0.3902666,
+      1.6405295
+    ],
+    "eyes_color": [
+      0.68874884,
+      0.17347936,
+      0.72095317,
+      0.7254875
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.5496336,
+    "cms_id": "ch_fallguy_faceplate03",
+    "item_id": "CH_FallGuy_Faceplate03",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "9B61CA",
+    "eyes_color_hex": "FA19E8",
+    "face_color": [
+      0.60856104,
+      0.37951168,
+      0.79375,
+      1
+    ],
+    "eyes_color": [
+      0.98039216,
+      0.09803924,
+      0.9081891,
+      1
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguy_faceplate07",
+    "item_id": "CH_FallGuy_Faceplate07",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "F67058",
+    "eyes_color_hex": "532C09",
+    "face_color": [
+      0.96371,
+      0.43997082,
+      0.34439027,
+      1
+    ],
+    "eyes_color": [
+      0.3254902,
+      0.17240815,
+      0.035294116,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplategiraffe",
+    "item_id": "CH_FallGuys_FaceplateGiraffe",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFD4B0",
+    "eyes_color_hex": "FFBFE4",
+    "face_color": [
+      1,
+      0.8301898,
+      0.6887613,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.7480694,
+      0.89360267,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatelunarnewyear",
+    "item_id": "CH_FallGuys_FaceplateLunarNewYear",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF9AEF",
+    "eyes_color_hex": "FFFFFF",
+    "face_color": [
+      1,
+      0.6045234,
+      0.93562716,
+      1
+    ],
+    "eyes_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatesnake",
+    "item_id": "CH_FallGuys_FaceplateSnake",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "F1C094",
+    "eyes_color_hex": "0A5322",
+    "face_color": [
+      0.9469177,
+      0.75294477,
+      0.58108157,
+      1
+    ],
+    "eyes_color": [
+      0.03921568,
+      0.3254902,
+      0.13264157,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatetiger",
+    "item_id": "CH_FallGuys_FaceplateTiger",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "161560",
+    "eyes_color_hex": "439CD9",
+    "face_color": [
+      0.08445256,
+      0.08271485,
+      0.378125,
+      1
+    ],
+    "eyes_color": [
+      0.26274508,
+      0.6122261,
+      0.8509804,
+      1
+    ],
+    "face_metallic": 0.5,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0.5,
+    "eyes_smoothness": 0.5,
+    "cms_id": "ch_fallguys_faceplatereaper",
+    "item_id": "CH_FallGuys_FaceplateReaper",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "BE93D3",
+    "eyes_color_hex": "87E1FF",
+    "face_color": [
+      0.7467517,
+      0.5745117,
+      0.828125,
+      1
+    ],
+    "eyes_color": [
+      0.53125,
+      0.88235295,
+      1,
+      1
+    ],
+    "face_metallic": 0.5,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "ch_fallguys_faceplatewolf",
+    "item_id": "CH_FallGuys_FaceplateWolf",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "A3DDE2",
+    "eyes_color_hex": "FF87F3",
+    "face_color": [
+      0.64066404,
+      0.86572033,
+      0.8875,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.5294118,
+      0.9529411,
+      1
+    ],
+    "face_metallic": 0.5,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "ch_fallguys_faceplatecat",
+    "item_id": "CH_FallGuys_FaceplateCat",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "BFDF1C",
+    "eyes_color_hex": "0E460F",
+    "face_color": [
+      0.7485582,
+      0.8745098,
+      0.10980391,
+      1
+    ],
+    "eyes_color": [
+      0.055859376,
+      0.275,
+      0.058437515,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0.7,
+    "eyes_smoothness": 0.7,
+    "cms_id": "ch_fallguys_faceplateaubergine",
+    "item_id": "CH_FallGuys_FaceplateAubergine",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "F47FB5",
+    "eyes_color_hex": "E7AA2F",
+    "face_color": [
+      0.95625,
+      0.49904296,
+      0.7088204,
+      1
+    ],
+    "eyes_color": [
+      0.90625,
+      0.6683594,
+      0.18408203,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0.5,
+    "eyes_smoothness": 0.7,
+    "cms_id": "ch_fallguys_faceplatechainsaw",
+    "item_id": "CH_FallGuys_FaceplateChainsaw",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "DF6F1D",
+    "eyes_color_hex": "E6B50C",
+    "face_color": [
+      0.8745098,
+      0.43594003,
+      0.11372547,
+      1
+    ],
+    "eyes_color": [
+      0.9,
+      0.70951104,
+      0.04781252,
+      1
+    ],
+    "face_metallic": 0.5,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.7,
+    "cms_id": "ch_fallguys_faceplatefurnac",
+    "item_id": "CH_FallGuys_FaceplateFurnac",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "81160E",
+    "eyes_color_hex": "FF6816",
+    "face_color": [
+      0.50625,
+      0.08719785,
+      0.0553711,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.40684447,
+      0.084375024,
+      1
+    ],
+    "face_metallic": 0.5,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatefire",
+    "item_id": "CH_FallGuys_FaceplateFire",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "4082E6",
+    "eyes_color_hex": "98CFF2",
+    "face_color": [
+      0.25031248,
+      0.5101874,
+      0.9,
+      1
+    ],
+    "eyes_color": [
+      0.5967187,
+      0.8128437,
+      0.95,
+      1
+    ],
+    "face_metallic": 0.5,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplateice",
+    "item_id": "CH_FallGuys_FaceplateIce",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF8700",
+    "eyes_color_hex": "FFFFFF",
+    "face_color": [
+      1,
+      0.5312636,
+      0,
+      1
+    ],
+    "eyes_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplateleaf",
+    "item_id": "CH_FallGuys_FaceplateLeaf",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF4040",
+    "eyes_color_hex": "B9B9B9",
+    "face_color": [
+      1.012951,
+      0.2500723,
+      0.2500723,
+      1.1830086
+    ],
+    "eyes_color": [
+      0.7254875,
+      0.7254875,
+      0.7254875,
+      0.7254875
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.5496336,
+    "cms_id": "ch_fallguys_faceplateboujee",
+    "item_id": "CH_FallGuys_FaceplateBoujee",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "093827",
+    "eyes_color_hex": "EF96CF",
+    "face_color": [
+      0.035294116,
+      0.21960784,
+      0.15455595,
+      1
+    ],
+    "eyes_color": [
+      0.9375,
+      0.5888672,
+      0.81035155,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "ch_fallguys_faceplateghost",
+    "item_id": "CH_FallGuys_FaceplateGhost",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FDA4C4",
+    "eyes_color_hex": "3BD7F7",
+    "face_color": [
+      0.99375,
+      0.642832,
+      0.7666854,
+      1
+    ],
+    "eyes_color": [
+      0.2331055,
+      0.8419147,
+      0.96875,
+      1
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatehacker",
+    "item_id": "CH_FallGuys_FaceplateHacker",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "799BCE",
+    "eyes_color_hex": "233A69",
+    "face_color": [
+      0.47619137,
+      0.6082148,
+      0.80625,
+      1
+    ],
+    "eyes_color": [
+      0.1372549,
+      0.22768162,
+      0.4117647,
+      1
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatepenguin",
+    "item_id": "CH_FallGuys_FaceplatePenguin",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF396A",
+    "eyes_color_hex": "692347",
+    "face_color": [
+      1,
+      0.22187501,
+      0.41555706,
+      1
+    ],
+    "eyes_color": [
+      0.4125,
+      0.1379297,
+      0.27856332,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatesaurus",
+    "item_id": "CH_FallGuys_FaceplateSaurus",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "F4AC1B",
+    "eyes_color_hex": "FBED9F",
+    "face_color": [
+      0.95686275,
+      0.6745098,
+      0.105882354,
+      1
+    ],
+    "eyes_color": [
+      0.9843137,
+      0.92941177,
+      0.62352943,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatetoucan",
+    "item_id": "CH_FallGuys_FaceplateToucan",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "C65107",
+    "eyes_color_hex": "FFAB00",
+    "face_color": [
+      0.7764706,
+      0.31764707,
+      0.02745098,
+      1
+    ],
+    "eyes_color": [
+      2.7058823,
+      0.67058825,
+      0,
+      3
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatepumpkin",
+    "item_id": "CH_FallGuys_FaceplatePumpkin",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "185374",
+    "eyes_color_hex": "C97746",
+    "face_color": [
+      0.09267578,
+      0.32697922,
+      0.45625,
+      1
+    ],
+    "eyes_color": [
+      0.7875,
+      0.46604005,
+      0.2731641,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "ch_fallguys_faceplatescarecrow",
+    "item_id": "CH_FallGuys_FaceplateScarecrow",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "303136",
+    "eyes_color_hex": "FF43AA",
+    "face_color": [
+      0.1882353,
+      0.19215687,
+      0.21176471,
+      1
+    ],
+    "eyes_color": [
+      2.5500002,
+      0.2629687,
+      0.66656286,
+      3
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatevampire",
+    "item_id": "CH_FallGuys_FaceplateVampire",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFC600",
+    "eyes_color_hex": "FF3600",
+    "face_color": [
+      1,
+      0.7764706,
+      0,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.21176472,
+      0,
+      1
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.5,
+    "cms_id": "ch_fallguys_faceplatecerebus",
+    "item_id": "CH_FallGuys_FaceplateCerebus",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF8AC0",
+    "eyes_color_hex": "FF005A",
+    "face_color": [
+      1,
+      0.540625,
+      0.75139713,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0,
+      0.35294116,
+      1
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.5,
+    "cms_id": "ch_fallguys_faceplatefrog",
+    "item_id": "CH_FallGuys_FaceplateFrog",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "00E6E6",
+    "eyes_color_hex": "FFC600",
+    "face_color": [
+      0,
+      0.9019608,
+      0.9019608,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.77647066,
+      0,
+      1
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0.8,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatewrap",
+    "item_id": "CH_FallGuys_FaceplateWrap",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF1D1D",
+    "eyes_color_hex": "000000",
+    "face_color": [
+      1,
+      0.11372549,
+      0.11372549,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatedemonguy",
+    "item_id": "CH_FallGuys_FaceplateDemonGuy",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "9682FF",
+    "eyes_color_hex": "FA81B0",
+    "face_color": [
+      0.59018385,
+      0.509375,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0.98125,
+      0.505957,
+      0.6904826,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplatejackalope",
+    "item_id": "CH_FallGuys_FaceplateJackalope",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "0B0B0B",
+    "eyes_color_hex": "96FFDA",
+    "face_color": [
+      0.043137256,
+      0.043137256,
+      0.043137256,
+      1
+    ],
+    "eyes_color": [
+      0.58980393,
+      2.572549,
+      0.8533334,
+      3.2
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "ch_fallguys_faceplateunholy",
+    "item_id": "CH_FallGuys_FaceplateUnholy",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "837777",
+    "eyes_color_hex": "F2B522",
+    "face_color": [
+      0.5125,
+      0.46605468,
+      0.46605468,
+      1
+    ],
+    "eyes_color": [
+      0.95,
+      0.70988053,
+      0.13359375,
+      1
+    ],
+    "face_metallic": 0.5,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0.5,
+    "eyes_smoothness": 0.5,
+    "cms_id": "ch_fallguys_faceplatemetallic",
+    "item_id": "CH_FallGuys_FaceplateMetallic",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "257169",
+    "eyes_color_hex": "413424",
+    "face_color": [
+      0.14509805,
+      0.44313726,
+      0.41158018,
+      1
+    ],
+    "eyes_color": [
+      0.25625,
+      0.20236214,
+      0.14173828,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.5,
+    "cms_id": "ch_fallguys_faceplatesherriff",
+    "item_id": "CH_FallGuys_FaceplateSherriff",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FDED70",
+    "eyes_color_hex": "3CDBE7",
+    "face_color": [
+      0.99375,
+      0.9283525,
+      0.4378711,
+      1
+    ],
+    "eyes_color": [
+      0.23505858,
+      0.85887176,
+      0.90625,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.5,
+    "cms_id": "ch_fallguys_faceplatestackerhamster",
+    "item_id": "CH_FallGuys_FaceplateStackerHamster",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "48444C",
+    "eyes_color_hex": "FF3AFF",
+    "face_color": [
+      0.28235295,
+      0.26666668,
+      0.29803923,
+      1
+    ],
+    "eyes_color": [
+      1.5921569,
+      0.22745098,
+      1.6235294,
+      2
+    ],
+    "face_metallic": 0.5,
+    "face_smoothness": 0.3,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.25,
+    "cms_id": "dforestspirit",
+    "item_id": "DForestSpirit",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "588322",
+    "eyes_color_hex": "9AFFFF",
+    "face_color": [
+      0.34509805,
+      0.5137255,
+      0.13333334,
+      1
+    ],
+    "eyes_color": [
+      0.60588235,
+      1.4882352,
+      1.0117648,
+      1.5
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.4,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "forestspiritg",
+    "item_id": "ForestSpiritG",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "BFA57F",
+    "eyes_color_hex": "FFF800",
+    "face_color": [
+      0.7490196,
+      0.64705884,
+      0.49803922,
+      1
+    ],
+    "eyes_color": [
+      2.5,
+      0.97058827,
+      0,
+      2.5
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.564,
+    "cms_id": "toastedmarchmallow",
+    "item_id": "ToastedMarchmallow",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "7E19B4",
+    "eyes_color_hex": "00FFFF",
+    "face_color": [
+      0.49411765,
+      0.09803922,
+      0.7058824,
+      1
+    ],
+    "eyes_color": [
+      0,
+      1.7568628,
+      2,
+      2
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.7,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.2,
+    "cms_id": "ch_fallguys_faceplatecybersumo",
+    "item_id": "CH_FallGuys_FaceplateCyberSumo",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "DBCBC0",
+    "eyes_color_hex": "FF4A00",
+    "face_color": [
+      0.85882354,
+      0.79607844,
+      0.7529412,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0.2901961,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0.25,
+    "eyes_smoothness": 1,
+    "cms_id": "ch_fallguys_faceplategoldfish",
+    "item_id": "CH_FallGuys_FaceplateGoldfish",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "ED63AE",
+    "eyes_color_hex": "DEF0FF",
+    "face_color": [
+      0.92941177,
+      0.3882353,
+      0.68235296,
+      1
+    ],
+    "eyes_color": [
+      0.87058824,
+      0.9411765,
+      1,
+      1
+    ],
+    "face_metallic": 0.25,
+    "face_smoothness": 0.1,
+    "eyes_metallic": 0.75,
+    "eyes_smoothness": 0.5,
+    "cms_id": "ch_fallguys_faceplatevrenthusiast",
+    "item_id": "CH_FallGuys_FaceplateVREnthusiast",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "DFD231",
+    "eyes_color_hex": "DC3346",
+    "face_color": [
+      0.8745098,
+      0.8235294,
+      0.19215687,
+      1
+    ],
+    "eyes_color": [
+      0.8627451,
+      0.2,
+      0.27450982,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.1,
+    "eyes_metallic": 0.2,
+    "eyes_smoothness": 0.6,
+    "cms_id": "ch_fallguys_facebeachguardian",
+    "item_id": "CH_FallGuys_FaceBeachGuardian",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "1E130B",
+    "eyes_color_hex": "FFED00",
+    "face_color": [
+      0.11764706,
+      0.07450981,
+      0.043137256,
+      1
+    ],
+    "eyes_color": [
+      3,
+      0.92941177,
+      0,
+      3
+    ],
+    "face_metallic": 0.1,
+    "face_smoothness": 0.1,
+    "eyes_metallic": 0.75,
+    "eyes_smoothness": 0.75,
+    "cms_id": "ch_fallguys_facelavalegend",
+    "item_id": "CH_FallGuys_FaceLavaLegend",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "28F0EE",
+    "eyes_color_hex": "0E4E35",
+    "face_color": [
+      0.15686275,
+      0.9411765,
+      0.9313726,
+      1.25
+    ],
+    "eyes_color": [
+      0.05490196,
+      0.30588236,
+      0.20784314,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.1,
+    "eyes_metallic": 0.5,
+    "eyes_smoothness": 0.8,
+    "cms_id": "ch_fallguys_faceseaweed",
+    "item_id": "CH_FallGuys_FaceSeaweed",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFD100",
+    "eyes_color_hex": "AFBDE7",
+    "face_color": [
+      1,
+      0.81960785,
+      0,
+      1
+    ],
+    "eyes_color": [
+      0.6858824,
+      0.7419608,
+      0.90588236,
+      1.1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.1,
+    "eyes_metallic": 0.6,
+    "eyes_smoothness": 0.6,
+    "cms_id": "ch_fallguys_facebananafoil",
+    "item_id": "CH_FallGuys_FaceBananaFoil",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "847979",
+    "eyes_color_hex": "00FFFF",
+    "face_color": [
+      0.5176471,
+      0.4745098,
+      0.4745098,
+      1
+    ],
+    "eyes_color": [
+      0,
+      2.5,
+      2.5,
+      2.5
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.8,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "ch_fallguys_facechromeelectric",
+    "item_id": "CH_FallGuys_FaceChromeElectric",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "8E00C1",
+    "eyes_color_hex": "6BFF00",
+    "face_color": [
+      0.55529416,
+      0,
+      0.7576471,
+      1.2
+    ],
+    "eyes_color": [
+      0.41882357,
+      1.2,
+      0,
+      1.2
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.8,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.3,
+    "cms_id": "ch_fallguys_facepurpletrouble",
+    "item_id": "CH_FallGuys_FacePurpleTrouble",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "7F7F7F",
+    "eyes_color_hex": "7F7F7F",
+    "face_color": [
+      0.49803922,
+      0.49803922,
+      0.49803922,
+      1
+    ],
+    "eyes_color": [
+      0.49803922,
+      0.49803922,
+      0.49803922,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0.5,
+    "eyes_smoothness": 0.5,
+    "cms_id": "ch_fallguys_faceboringdullard",
+    "item_id": "CH_FallGuys_FaceBoringDullard",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "E67B29",
+    "eyes_color_hex": "FF6500",
+    "face_color": [
+      0.9019608,
+      0.48235294,
+      0.16078432,
+      1
+    ],
+    "eyes_color": [
+      1.1,
+      0.39686278,
+      0,
+      1.1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.8,
+    "eyes_metallic": 0.2,
+    "eyes_smoothness": 0.2,
+    "cms_id": "ch_fallguys_facegummyguy",
+    "item_id": "CH_FallGuys_FaceGummyGuy",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFF00",
+    "eyes_color_hex": "CECECE",
+    "face_color": [
+      1.044706,
+      1.2,
+      0,
+      1.2
+    ],
+    "eyes_color": [
+      0.80784315,
+      0.80784315,
+      0.80784315,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0.8,
+    "eyes_smoothness": 0.3,
+    "cms_id": "ch_fallguys_facehivizguy",
+    "item_id": "CH_FallGuys_FaceHiVizGuy",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "005DFF",
+    "eyes_color_hex": "00FFED",
+    "face_color": [
+      0,
+      0.3647059,
+      1,
+      1
+    ],
+    "eyes_color": [
+      0,
+      1,
+      0.92941177,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.9,
+    "eyes_metallic": 0.2,
+    "eyes_smoothness": 0.9,
+    "cms_id": "ch_fallguys_faceiceandslippery",
+    "item_id": "CH_FallGuys_FaceIceAndSlippery",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "EA71EA",
+    "eyes_color_hex": "1EA9B3",
+    "face_color": [
+      0.91764706,
+      0.44313726,
+      0.91764706,
+      1
+    ],
+    "eyes_color": [
+      0.11764706,
+      0.6627451,
+      0.7019608,
+      1
+    ],
+    "face_metallic": 0.2,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "ch_fallguys_faceilacice",
+    "item_id": "CH_FallGuys_FaceilacIce",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "2CED79",
+    "eyes_color_hex": "54C995",
+    "face_color": [
+      0.17333333,
+      0.92784315,
+      0.47411764,
+      1.3
+    ],
+    "eyes_color": [
+      0.32941177,
+      0.7882353,
+      0.58431375,
+      1
+    ],
+    "face_metallic": 0.9,
+    "face_smoothness": 0.7,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.5,
+    "cms_id": "ch_fallguys_facejadepearlescence",
+    "item_id": "CH_FallGuys_FaceJadePearlescence",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "14983B",
+    "eyes_color_hex": "DC1B1B",
+    "face_color": [
+      0.078431375,
+      0.59607846,
+      0.23137255,
+      1
+    ],
+    "eyes_color": [
+      0.8627451,
+      0.105882354,
+      0.105882354,
+      1
+    ],
+    "face_metallic": 0.6,
+    "face_smoothness": 0.8,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.8,
+    "cms_id": "ch_fallguys_facejollybauble",
+    "item_id": "CH_FallGuys_FaceJollyBauble",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF0000",
+    "eyes_color_hex": "AA8D0F",
+    "face_color": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "eyes_color": [
+      0.6666667,
+      0.5529412,
+      0.05882353,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0.6,
+    "eyes_smoothness": 0.6,
+    "cms_id": "ch_fallguys_facemoltenglow",
+    "item_id": "CH_FallGuys_FaceMoltenGlow",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "57542D",
+    "eyes_color_hex": "500909",
+    "face_color": [
+      0.34117648,
+      0.32941177,
+      0.1764706,
+      1
+    ],
+    "eyes_color": [
+      0.3137255,
+      0.03529412,
+      0.03529412,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.6,
+    "cms_id": "ch_fallguys_faceolive",
+    "item_id": "CH_FallGuys_FaceOlive",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "D3F1F4",
+    "eyes_color_hex": "9BCCC9",
+    "face_color": [
+      0.827451,
+      0.94509804,
+      0.95686275,
+      1
+    ],
+    "eyes_color": [
+      0.60784316,
+      0.8,
+      0.7882353,
+      1
+    ],
+    "face_metallic": 0.1,
+    "face_smoothness": 0.9,
+    "eyes_metallic": 0.3,
+    "eyes_smoothness": 0.3,
+    "cms_id": "ch_fallguys_facepearlescentdreams",
+    "item_id": "CH_FallGuys_FacePearlescentDreams",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF97F2",
+    "eyes_color_hex": "FF00A2",
+    "face_color": [
+      1,
+      0.5921569,
+      0.9490196,
+      1
+    ],
+    "eyes_color": [
+      1,
+      0,
+      0.63529414,
+      1
+    ],
+    "face_metallic": 0.5,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.5,
+    "cms_id": "ch_fallguys_facepinkparia",
+    "item_id": "CH_FallGuys_FacePinkParia",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF0000",
+    "eyes_color_hex": "0000FF",
+    "face_color": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "eyes_color": [
+      0,
+      0,
+      1.2,
+      1.2
+    ],
+    "face_metallic": 0.8,
+    "face_smoothness": 0.8,
+    "eyes_metallic": 0.8,
+    "eyes_smoothness": 0.8,
+    "cms_id": "ch_fallguys_faceredbluefoil",
+    "item_id": "CH_FallGuys_FaceRedBlueFoil",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "975B0A",
+    "eyes_color_hex": "723A22",
+    "face_color": [
+      0.5921569,
+      0.35686275,
+      0.039215688,
+      1
+    ],
+    "eyes_color": [
+      0.44705883,
+      0.22745098,
+      0.13333334,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.6,
+    "eyes_metallic": 0.3,
+    "eyes_smoothness": 0.3,
+    "cms_id": "ch_fallguys_facerustydusty",
+    "item_id": "CH_FallGuys_FaceRustyDusty",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "D4AE6D",
+    "eyes_color_hex": "856944",
+    "face_color": [
+      0.83137256,
+      0.68235296,
+      0.42745098,
+      1
+    ],
+    "eyes_color": [
+      0.52156866,
+      0.4117647,
+      0.26666668,
+      1
+    ],
+    "face_metallic": 0.3,
+    "face_smoothness": 0,
+    "eyes_metallic": 0.5,
+    "eyes_smoothness": 0,
+    "cms_id": "ch_fallguys_facesandstone",
+    "item_id": "CH_FallGuys_FaceSandstone",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "30D8DE",
+    "eyes_color_hex": "F73CA3",
+    "face_color": [
+      0.1882353,
+      0.84705883,
+      0.87058824,
+      1
+    ],
+    "eyes_color": [
+      0.96862745,
+      0.23529412,
+      0.6392157,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0.85,
+    "cms_id": "ch_fallguys_facevanillavinyl",
+    "item_id": "CH_FallGuys_FaceVanillaVinyl",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "000000",
+    "eyes_color_hex": "DABA17",
+    "face_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "eyes_color": [
+      0.85490197,
+      0.7294118,
+      0.09019608,
+      1
+    ],
+    "face_metallic": 0.3,
+    "face_smoothness": 0,
+    "eyes_metallic": 0.8,
+    "eyes_smoothness": 0.8,
+    "cms_id": "ch_fallguys_facevelveteengold",
+    "item_id": "CH_FallGuys_FaceVelveteenGold",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "0000FF",
+    "eyes_color_hex": "005EFF",
+    "face_color": [
+      0,
+      0,
+      1.2,
+      1.2
+    ],
+    "eyes_color": [
+      0,
+      0.36862746,
+      1,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0.8,
+    "eyes_smoothness": 0.8,
+    "cms_id": "ch_fallguys_faceveryblue",
+    "item_id": "CH_FallGuys_FaceVeryBlue",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "00FF00",
+    "eyes_color_hex": "43FF00",
+    "face_color": [
+      0,
+      1.2,
+      0,
+      1.2
+    ],
+    "eyes_color": [
+      0.2627451,
+      1,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0.8,
+    "eyes_smoothness": 0.8,
+    "cms_id": "ch_fallguys_faceverygreen",
+    "item_id": "CH_FallGuys_FaceVeryGreen",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FF0000",
+    "eyes_color_hex": "FF2600",
+    "face_color": [
+      1.2,
+      0,
+      0,
+      1.2
+    ],
+    "eyes_color": [
+      1,
+      0.14901961,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0.8,
+    "eyes_smoothness": 0.8,
+    "cms_id": "ch_fallguys_faceveryred",
+    "item_id": "CH_FallGuys_FaceVeryRed",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "FFFF00",
+    "eyes_color_hex": "FFD000",
+    "face_color": [
+      1.2,
+      1.0400001,
+      0,
+      1.2
+    ],
+    "eyes_color": [
+      1,
+      0.8156863,
+      0,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0,
+    "eyes_metallic": 0.8,
+    "eyes_smoothness": 0.8,
+    "cms_id": "ch_fallguys_faceveryyellow",
+    "item_id": "CH_FallGuys_FaceVeryYellow",
+    "cms_group": "costumes_faceplates"
+  },
+  {
+    "face_color_hex": "000000",
+    "eyes_color_hex": "8453CD",
+    "face_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "eyes_color": [
+      0.5176471,
+      0.3254902,
+      0.8039216,
+      1
+    ],
+    "face_metallic": 0,
+    "face_smoothness": 0.5,
+    "eyes_metallic": 0,
+    "eyes_smoothness": 0,
+    "cms_id": "ch_fallguys_facevoidspectre",
+    "item_id": "CH_FallGuys_FaceVoidSpectre",
+    "cms_group": "costumes_faceplates"
+  }
+]

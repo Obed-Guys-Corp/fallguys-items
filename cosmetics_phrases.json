@@ -1,0 +1,497 @@
+[
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_5_BadWolf",
+    "audio_event": "SFX_Phrase_S11_5_BadWolf",
+    "image_name": "phraseui_s11_5_baadwolf.png",
+    "cms_id": "phraseui_s11_5_baadwolf",
+    "item_id": "phraseui_s11_5_baadwolf",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_5_Clock",
+    "audio_event": "SFX_Phrase_S11_5_Clock",
+    "image_name": "phraseui_s11_5_clock.png",
+    "cms_id": "phraseui_s11_5_clock",
+    "item_id": "phraseui_s11_5_clock",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_5_Egg",
+    "audio_event": "SFX_Phrase_S11_5_Egg",
+    "image_name": "phraseui_s11_5_egg.png",
+    "cms_id": "phraseui_s11_5_egg",
+    "item_id": "phraseui_s11_5_egg",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_5_Fire",
+    "audio_event": "SFX_Phrase_S11_5_Fire",
+    "image_name": "phraseui_s11_5_fire.png",
+    "cms_id": "phraseui_s11_5_fire",
+    "item_id": "phraseui_s11_5_fire",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_5_FourLeafClover",
+    "audio_event": "SFX_Phrase_S11_5_FourLeafClover",
+    "image_name": "phraseui_s11_5_fourleafclover.png",
+    "cms_id": "phraseui_s11_5_fourleafclover",
+    "item_id": "phraseui_s11_5_fourleafclover",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_5_Goblin_Hat",
+    "audio_event": "SFX_Phrase_S11_5_Goblin_Hat",
+    "image_name": "phraseui_s11_5_goblin_hat.png",
+    "cms_id": "phraseui_s11_5_goblin_hat",
+    "item_id": "phraseui_s11_5_goblin_hat",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_5_Heart",
+    "audio_event": "SFX_Phrase_S11_5_Heart",
+    "image_name": "phraseui_s11_5_heart.png",
+    "cms_id": "phraseui_s11_5_heart",
+    "item_id": "phraseui_s11_5_heart",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_5_Store",
+    "audio_event": "SFX_Phrase_S11_5_Store",
+    "image_name": "phraseui_s11_5_store.png",
+    "cms_id": "phraseui_s11_5_store",
+    "item_id": "phraseui_s11_5_store",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_5_ToiletRoll",
+    "audio_event": "SFX_Phrase_S11_5_ToiletRoll",
+    "image_name": "phraseui_s11_5_toiletroll.png",
+    "cms_id": "phraseui_s11_5_toiletroll",
+    "item_id": "phraseui_s11_5_toiletroll",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_5_Trophy",
+    "audio_event": "SFX_Phrase_S11_5_Trophy",
+    "image_name": "phraseui_s11_5_trophy.png",
+    "cms_id": "phraseui_s11_5_trophy",
+    "item_id": "phraseui_s11_5_trophy",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_5_UnholyDragon",
+    "audio_event": "SFX_Phrase_S11_5_UnholyDragon",
+    "image_name": "phraseui_s11_5_unholudragon.png",
+    "cms_id": "phraseui_s11_5_unholudragon",
+    "item_id": "phraseui_s11_5_unholudragon",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_Check_This_Out",
+    "audio_event": "SFX_Phrase_Check_This_Out",
+    "image_name": "phrase_wheel_check_this_out.png",
+    "cms_id": "phrase_wheel_check_this_out",
+    "item_id": "Phrase_CheckThisOut_Option",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_Lets_Stick_Together",
+    "audio_event": "SFX_Phrase_Lets_Stick_Together",
+    "image_name": "phrase_wheel_good_job.png",
+    "cms_id": "phrase_wheel_good_job",
+    "item_id": "Phrase_GoodJob_Option",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_Hello",
+    "audio_event": "SFX_Phrase_Hello",
+    "image_name": "phrase_wheel_hello.png",
+    "cms_id": "phrase_wheel_hello",
+    "item_id": "Phrase_Hello_Option",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_On_My_Way",
+    "audio_event": "SFX_Phrase_On_My_Way",
+    "image_name": "phrase_wheel_on_my_way.png",
+    "cms_id": "phrase_wheel_on_my_way",
+    "item_id": "Phrase_OnMyWay_Option",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_Oops",
+    "audio_event": "SFX_Phrase_Oops",
+    "image_name": "phrase_wheel_oops.png",
+    "cms_id": "phrase_wheel_oops",
+    "item_id": "Phrase_Oops_Option",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_Over_Here",
+    "audio_event": "SFX_Phrase_Over_Here",
+    "image_name": "phrase_wheel_over_here.png",
+    "cms_id": "phrase_wheel_over_here",
+    "item_id": "Phrase_OverHere_Option",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_Thanks",
+    "audio_event": "SFX_Phrase_Thanks",
+    "image_name": "phrase_wheel_thanks.png",
+    "cms_id": "phrase_wheel_thanks",
+    "item_id": "Phrase_Thanks_Option",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_I_Need_Help",
+    "audio_event": "SFX_Phrase_I_Need_Help",
+    "image_name": "phrase_wheel_need_help.png",
+    "cms_id": "phrase_wheel_need_help",
+    "item_id": "Phrase_Wondering_Option",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_AppleCore",
+    "audio_event": "SFX_Phrase_S11_4_AppleCore",
+    "image_name": "phraseui_s11_4_applecore.png",
+    "cms_id": "phraseui_s11_4_applecore",
+    "item_id": "phraseui_s11_4_applecore",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_Axolotl",
+    "audio_event": "SFX_Phrase_S11_4_Axolotl",
+    "image_name": "phraseui_s11_4_axolotl.png",
+    "cms_id": "phraseui_s11_4_axolotl",
+    "item_id": "phraseui_s11_4_axolotl",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_BigBad",
+    "audio_event": "SFX_Phrase_S11_4_BigBad",
+    "image_name": "phraseui_s11_4_bigbad.png",
+    "cms_id": "phraseui_s11_4_bigbad",
+    "item_id": "phraseui_s11_4_bigbad",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_Boombox",
+    "audio_event": "SFX_Phrase_S11_4_Boombox",
+    "image_name": "phraseui_s11_4_boombox.png",
+    "cms_id": "phraseui_s11_4_boombox",
+    "item_id": "phraseui_s11_4_boombox",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_Doge",
+    "audio_event": "SFX_Phrase_S11_4_Doge",
+    "image_name": "phraseui_s11_4_doge.png",
+    "cms_id": "phraseui_s11_4_doge",
+    "item_id": "phraseui_s11_4_doge",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_Gator",
+    "audio_event": "SFX_Phrase_S11_4_Gator",
+    "image_name": "phraseui_s11_4_gator.png",
+    "cms_id": "phraseui_s11_4_gator",
+    "item_id": "phraseui_s11_4_gator",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_GrumpyCat",
+    "audio_event": "SFX_Phrase_S11_4_GrumpyCat",
+    "image_name": "phraseui_s11_4_grumpycat.png",
+    "cms_id": "phraseui_s11_4_grumpycat",
+    "item_id": "phraseui_s11_4_grumpycat",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_IdolSupreme",
+    "audio_event": "SFX_Phrase_S11_4_IdolSupreme",
+    "image_name": "phraseui_s11_4_idolsupreme.png",
+    "cms_id": "phraseui_s11_4_idolsupreme",
+    "item_id": "phraseui_s11_4_idolsupreme",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_LuckDragon",
+    "audio_event": "SFX_Phrase_S11_4_LuckDragon",
+    "image_name": "phraseui_s11_4_luckdragon.png",
+    "cms_id": "phraseui_s11_4_luckdragon",
+    "item_id": "phraseui_s11_4_luckdragon",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_PastelFox",
+    "audio_event": "SFX_Phrase_S11_4_PastelFox",
+    "image_name": "phraseui_s11_4_pastelfox.png",
+    "cms_id": "phraseui_s11_4_pastelfox",
+    "item_id": "phraseui_s11_4_pastelfox",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_PointyFinger",
+    "audio_event": "SFX_Phrase_S11_4_PointyFinger",
+    "image_name": "phraseui_s11_4_pointyfinger.png",
+    "cms_id": "phraseui_s11_4_pointyfinger",
+    "item_id": "phraseui_s11_4_pointyfinger",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_PowerUpHair",
+    "audio_event": "SFX_Phrase_S11_4_PowerUpHair",
+    "image_name": "phraseui_s11_4_poweruphair.png",
+    "cms_id": "phraseui_s11_4_poweruphair",
+    "item_id": "phraseui_s11_4_poweruphair",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_WreathNCrown",
+    "audio_event": "SFX_Phrase_S11_4_WreathNCrown",
+    "image_name": "phraseui_s11_4_wreathncrown.png",
+    "cms_id": "phraseui_s11_4_wreathncrown",
+    "item_id": "phraseui_s11_4_wreathncrown",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_Wizard",
+    "audio_event": "SFX_Phrase_S11_4_Wizard",
+    "image_name": "phraseui_s11_4_wizard.png",
+    "cms_id": "phraseui_s11_4_wizard",
+    "item_id": "phraseui_s11_4_wizard",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_Star",
+    "audio_event": "SFX_Phrase_S11_4_Star",
+    "image_name": "phraseui_s11_4_star.png",
+    "cms_id": "phraseui_s11_4_star",
+    "item_id": "phraseui_s11_4_star",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_SnowOwl",
+    "audio_event": "SFX_Phrase_S11_4_SnowOwl",
+    "image_name": "phraseui_s11_4_snowowl.png",
+    "cms_id": "phraseui_s11_4_snowowl",
+    "item_id": "phraseui_s11_4_snowowl",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_4_RainbowRunner",
+    "audio_event": "SFX_Phrase_S11_4_RainbowRunner",
+    "image_name": "phraseui_s11_4_rainbowrunner.png",
+    "cms_id": "phraseui_s11_4_rainbowrunner",
+    "item_id": "phraseui_s11_4_rainbowrunner",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_6_Smolface",
+    "audio_event": "SFX_Phrase_S11_6_Smolface",
+    "image_name": "phraseui_s11_6_smolface.png",
+    "cms_id": "phraseui_s11_6_smolface",
+    "item_id": "phraseui_s11_6_smolface",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_6_Acorn",
+    "audio_event": "SFX_Phrase_S11_6_Acorn",
+    "image_name": "phraseui_s11_6_acorn.png",
+    "cms_id": "phraseui_s11_6_acorn",
+    "item_id": "phraseui_s11_6_acorn",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_6_BeanScout",
+    "audio_event": "SFX_Phrase_S11_6_BeanScout",
+    "image_name": "phraseui_s11_6_beanscout.png",
+    "cms_id": "phraseui_s11_6_beanscout",
+    "item_id": "phraseui_s11_6_beanscout",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S11_6_Campfire",
+    "audio_event": "SFX_Phrase_S11_6_Campfire",
+    "image_name": "phraseui_s11_6_campfire.png",
+    "cms_id": "phraseui_s11_6_campfire",
+    "item_id": "phraseui_s11_6_campfire",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S18_VREnthusiast",
+    "audio_event": "SFX_Phrase_S18_VREnthusiast",
+    "image_name": "phraseui_s18_vrenthusiast.png",
+    "cms_id": "phraseui_s18_vrenthusiast",
+    "item_id": "phraseui_s18_vrenthusiast",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S18_Bathtime",
+    "audio_event": "SFX_Phrase_S18_Bathtime",
+    "image_name": "phraseui_s18_bathtime.png",
+    "cms_id": "phraseui_s18_bathtime",
+    "item_id": "phraseui_s18_bathtime",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S18_FGCrown",
+    "audio_event": "SFX_Phrase_S18_FGCrown",
+    "image_name": "phraseui_s18_crown.png",
+    "cms_id": "phraseui_s18_crown",
+    "item_id": "phraseui_s18_crown",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S19_StackerBirds",
+    "audio_event": "SFX_Phrase_S19_StackerBirds",
+    "image_name": "phraseui_s19_0_stackerbirds.png",
+    "cms_id": "phraseui_s19_0_stackerbirds",
+    "item_id": "phraseui_s19_0_stackerbirds",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S19_CoffeeMaker",
+    "audio_event": "SFX_Phrase_S19_CoffeeMaker",
+    "image_name": "phraseui_s19_0_coffeemaker.png",
+    "cms_id": "phraseui_s19_0_coffeemaker",
+    "item_id": "phraseui_s19_0_coffeemaker",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S19_Honk",
+    "audio_event": "SFX_Phrase_S19_Honk",
+    "image_name": "phraseui_s19_0_honk.png",
+    "cms_id": "phraseui_s19_0_honk",
+    "item_id": "phraseui_s19_0_honk",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S19_LifeGuard",
+    "audio_event": "SFX_Phrase_S19_LifeGuard",
+    "image_name": "phraseui_s19_0_lifeguard.png",
+    "cms_id": "phraseui_s19_0_lifeguard",
+    "item_id": "phraseui_s19_0_lifeguard",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S20_Slimed",
+    "audio_event": "SFX_Phrase_S20_Slimed",
+    "image_name": "phraseui_s20_0_slimed.png",
+    "cms_id": "phraseui_s20_0_slimed",
+    "item_id": "phraseui_s20_0_slimed",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S21_Sled",
+    "audio_event": "SFX_Phrase_S21_Sled",
+    "image_name": "phraseui_s21_0_sled.png",
+    "cms_id": "phraseui_s21_0_sled",
+    "item_id": "phraseui_s21_0_sled",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S21_0_LuckyShot",
+    "audio_event": "SFX_Phrase_S21_0_LuckyShot",
+    "image_name": "phraseui_s21_0_luckyshot.png",
+    "cms_id": "phraseui_s21_0_luckyshot",
+    "item_id": "phraseui_s21_0_luckyshot",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S21_0_RIP",
+    "audio_event": "SFX_Phrase_S21_0_RIP",
+    "image_name": "phraseui_s21_0_rip.png",
+    "cms_id": "phraseui_s21_0_rip",
+    "item_id": "phraseui_s21_0_rip",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S21_Roarsome",
+    "audio_event": "SFX_Phrase_S21_Roarsome",
+    "image_name": "phraseui_s21_0_roarsome.png",
+    "cms_id": "phraseui_s21_0_roarsome",
+    "item_id": "phraseui_s21_0_roarsome",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S21_Splash",
+    "audio_event": "SFX_Phrase_S21_Splash",
+    "image_name": "phraseui_s21_0_splash.png",
+    "cms_id": "phraseui_s21_0_splash",
+    "item_id": "phraseui_s21_0_splash",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S21_0_BuzzingBee",
+    "audio_event": "SFX_Phrase_S21_0_BuzzingBee",
+    "image_name": "phraseui_s21_0_buzzingbee.png",
+    "cms_id": "phraseui_s21_0_buzzingbee",
+    "item_id": "phraseui_s21_0_buzzingbee",
+    "cms_group": "cosmetics_phrases"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S21_0_Cool",
+    "audio_event": "SFX_Phrase_S21_0_Cool",
+    "image_name": "phraseui_s21_0_cool.png",
+    "cms_id": "phraseui_s21_0_cool",
+    "item_id": "phraseui_s21_0_cool",
+    "cms_group": "cosmetics_phrases"
+  }
+]

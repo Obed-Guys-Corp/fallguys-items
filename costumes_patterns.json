@@ -1,0 +1,2690 @@
+[
+  {
+    "image_name": "pattern_event_anniversary_01.png",
+    "cms_id": "pattern_event_anniversary_01",
+    "item_id": "pattern_event_anniversary_01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_event_reward_001.png",
+    "cms_id": "pattern_event_reward_001",
+    "item_id": "pattern_event_reward_001",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_event_reward_002.png",
+    "cms_id": "pattern_event_reward_002",
+    "item_id": "pattern_event_reward_002",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_event_toucan_001.png",
+    "cms_id": "pattern_event_toucan_001",
+    "item_id": "pattern_event_toucan_001",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_event_toucan_002.png",
+    "cms_id": "pattern_event_toucan_002",
+    "item_id": "pattern_event_toucan_002",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_001.png",
+    "cms_id": "pattern_generic_001",
+    "item_id": "SkinPattern_001",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_002.png",
+    "cms_id": "pattern_generic_002",
+    "item_id": "SkinPattern_002",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_003.png",
+    "cms_id": "pattern_generic_003",
+    "item_id": "SkinPattern_003",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_004.png",
+    "cms_id": "pattern_generic_004",
+    "item_id": "SkinPattern_004",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_005.png",
+    "cms_id": "pattern_generic_005",
+    "item_id": "SkinPattern_005",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_006.png",
+    "cms_id": "pattern_generic_006",
+    "item_id": "SkinPattern_006",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_007.png",
+    "cms_id": "pattern_generic_007",
+    "item_id": "SkinPattern_007",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_008.png",
+    "cms_id": "pattern_generic_008",
+    "item_id": "SkinPattern_008",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_009.png",
+    "cms_id": "pattern_generic_009",
+    "item_id": "SkinPattern_009",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_010.png",
+    "cms_id": "pattern_generic_010",
+    "item_id": "SkinPattern_010",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_011.png",
+    "cms_id": "pattern_generic_011",
+    "item_id": "SkinPattern_011",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_012.png",
+    "cms_id": "pattern_generic_012",
+    "item_id": "SkinPattern_012",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_013.png",
+    "cms_id": "pattern_generic_013",
+    "item_id": "SkinPattern_013",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_014.png",
+    "cms_id": "pattern_generic_014",
+    "item_id": "SkinPattern_014",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_015.png",
+    "cms_id": "pattern_generic_015",
+    "item_id": "SkinPattern_015",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_016.png",
+    "cms_id": "pattern_generic_016",
+    "item_id": "SkinPattern_016",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_017.png",
+    "cms_id": "pattern_generic_017",
+    "item_id": "SkinPattern_017",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_018.png",
+    "cms_id": "pattern_generic_018",
+    "item_id": "SkinPattern_018",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_019.png",
+    "cms_id": "pattern_generic_019",
+    "item_id": "SkinPattern_019",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_020.png",
+    "cms_id": "pattern_generic_020",
+    "item_id": "SkinPattern_020",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_021.png",
+    "cms_id": "pattern_generic_021",
+    "item_id": "SkinPattern_021",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_022.png",
+    "cms_id": "pattern_generic_022",
+    "item_id": "SkinPattern_022",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_023.png",
+    "cms_id": "pattern_generic_023",
+    "item_id": "SkinPattern_023",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_024.png",
+    "cms_id": "pattern_generic_024",
+    "item_id": "SkinPattern_024",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_025.png",
+    "cms_id": "pattern_generic_025",
+    "item_id": "SkinPattern_025",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_026.png",
+    "cms_id": "pattern_generic_026",
+    "item_id": "SkinPattern_026",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_027.png",
+    "cms_id": "pattern_generic_027",
+    "item_id": "SkinPattern_027",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_028.png",
+    "cms_id": "pattern_generic_028",
+    "item_id": "SkinPattern_028",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_029.png",
+    "cms_id": "pattern_generic_029",
+    "item_id": "SkinPattern_029",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_030.png",
+    "cms_id": "pattern_generic_030",
+    "item_id": "SkinPattern_030",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_031.png",
+    "cms_id": "pattern_generic_031",
+    "item_id": "SkinPattern_031",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_032.png",
+    "cms_id": "pattern_generic_032",
+    "item_id": "SkinPattern_032",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_033.png",
+    "cms_id": "pattern_generic_033",
+    "item_id": "SkinPattern_033",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_034.png",
+    "cms_id": "pattern_generic_034",
+    "item_id": "SkinPattern_034",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_035.png",
+    "cms_id": "pattern_generic_035",
+    "item_id": "SkinPattern_035",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_036.png",
+    "cms_id": "pattern_generic_036",
+    "item_id": "SkinPattern_036",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_037.png",
+    "cms_id": "pattern_generic_037",
+    "item_id": "SkinPattern_037",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_038.png",
+    "cms_id": "pattern_generic_038",
+    "item_id": "SkinPattern_038",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_039.png",
+    "cms_id": "pattern_generic_039",
+    "item_id": "SkinPattern_039",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_040.png",
+    "cms_id": "pattern_generic_040",
+    "item_id": "SkinPattern_040",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_041.png",
+    "cms_id": "pattern_generic_041",
+    "item_id": "SkinPattern_041",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_042.png",
+    "cms_id": "pattern_generic_042",
+    "item_id": "SkinPattern_042",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_043.png",
+    "cms_id": "pattern_generic_043",
+    "item_id": "SkinPattern_043",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_044.png",
+    "cms_id": "pattern_generic_044",
+    "item_id": "SkinPattern_044",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_045.png",
+    "cms_id": "pattern_generic_045",
+    "item_id": "SkinPattern_045",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_046.png",
+    "cms_id": "pattern_generic_046",
+    "item_id": "SkinPattern_046",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_047.png",
+    "cms_id": "pattern_generic_047",
+    "item_id": "SkinPattern_047",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_048.png",
+    "cms_id": "pattern_generic_048",
+    "item_id": "SkinPattern_048",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_049.png",
+    "cms_id": "pattern_generic_049",
+    "item_id": "SkinPattern_049",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_050.png",
+    "cms_id": "pattern_generic_050",
+    "item_id": "SkinPattern_050",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_051.png",
+    "cms_id": "pattern_generic_051",
+    "item_id": "SkinPattern_051",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_052.png",
+    "cms_id": "pattern_generic_052",
+    "item_id": "SkinPattern_052",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_053.png",
+    "cms_id": "pattern_generic_053",
+    "item_id": "SkinPattern_053",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_054.png",
+    "cms_id": "pattern_generic_054",
+    "item_id": "SkinPattern_054",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_055.png",
+    "cms_id": "pattern_generic_055",
+    "item_id": "SkinPattern_055",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_056.png",
+    "cms_id": "pattern_generic_056",
+    "item_id": "SkinPattern_056",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_057.png",
+    "cms_id": "pattern_generic_057",
+    "item_id": "SkinPattern_057",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_058.png",
+    "cms_id": "pattern_generic_058",
+    "item_id": "SkinPattern_058",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_059.png",
+    "cms_id": "pattern_generic_059",
+    "item_id": "SkinPattern_059",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_060.png",
+    "cms_id": "pattern_generic_060",
+    "item_id": "SkinPattern_060",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_061.png",
+    "cms_id": "pattern_generic_061",
+    "item_id": "SkinPattern_061",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_062.png",
+    "cms_id": "pattern_generic_062",
+    "item_id": "SkinPattern_062",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_063.png",
+    "cms_id": "pattern_generic_063",
+    "item_id": "SkinPattern_063",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_064.png",
+    "cms_id": "pattern_generic_064",
+    "item_id": "SkinPattern_064",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_065.png",
+    "cms_id": "pattern_generic_065",
+    "item_id": "SkinPattern_065",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_066.png",
+    "cms_id": "pattern_generic_066",
+    "item_id": "SkinPattern_066",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_067.png",
+    "cms_id": "pattern_generic_067",
+    "item_id": "SkinPattern_067",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_068.png",
+    "cms_id": "pattern_generic_068",
+    "item_id": "SkinPattern_068",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_069.png",
+    "cms_id": "pattern_generic_069",
+    "item_id": "SkinPattern_069",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_070.png",
+    "cms_id": "pattern_generic_070",
+    "item_id": "SkinPattern_070",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_071.png",
+    "cms_id": "pattern_generic_071",
+    "item_id": "SkinPattern_071",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_072.png",
+    "cms_id": "pattern_generic_072",
+    "item_id": "SkinPattern_072",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_073.png",
+    "cms_id": "pattern_generic_073",
+    "item_id": "SkinPattern_073",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_074.png",
+    "cms_id": "pattern_generic_074",
+    "item_id": "SkinPattern_074",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_075.png",
+    "cms_id": "pattern_generic_075",
+    "item_id": "SkinPattern_075",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_076.png",
+    "cms_id": "pattern_generic_076",
+    "item_id": "SkinPattern_076",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_077.png",
+    "cms_id": "pattern_generic_077",
+    "item_id": "SkinPattern_077",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_078.png",
+    "cms_id": "pattern_generic_078",
+    "item_id": "SkinPattern_078",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_079.png",
+    "cms_id": "pattern_generic_079",
+    "item_id": "SkinPattern_079",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_080.png",
+    "cms_id": "pattern_generic_080",
+    "item_id": "SkinPattern_080",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_081.png",
+    "cms_id": "pattern_generic_081",
+    "item_id": "SkinPattern_081",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_082.png",
+    "cms_id": "pattern_generic_082",
+    "item_id": "SkinPattern_082",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_083.png",
+    "cms_id": "pattern_generic_083",
+    "item_id": "SkinPattern_083",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_084.png",
+    "cms_id": "pattern_generic_084",
+    "item_id": "SkinPattern_084",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_085.png",
+    "cms_id": "pattern_generic_085",
+    "item_id": "SkinPattern_085",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_086.png",
+    "cms_id": "pattern_generic_086",
+    "item_id": "SkinPattern_086",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_087.png",
+    "cms_id": "pattern_generic_087",
+    "item_id": "SkinPattern_087",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_088.png",
+    "cms_id": "pattern_generic_088",
+    "item_id": "SkinPattern_088",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_089.png",
+    "cms_id": "pattern_generic_089",
+    "item_id": "SkinPattern_089",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_generic_090.png",
+    "cms_id": "pattern_generic_090",
+    "item_id": "SkinPattern_090",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_091.png",
+    "cms_id": "pattern_s4_091",
+    "item_id": "SkinPattern_091",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_092.png",
+    "cms_id": "pattern_s4_092",
+    "item_id": "SkinPattern_092",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_093.png",
+    "cms_id": "pattern_s4_093",
+    "item_id": "SkinPattern_093",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_094.png",
+    "cms_id": "pattern_s4_094",
+    "item_id": "SkinPattern_094",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_095.png",
+    "cms_id": "pattern_s4_095",
+    "item_id": "SkinPattern_095",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_096.png",
+    "cms_id": "pattern_s4_096",
+    "item_id": "SkinPattern_096",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_097.png",
+    "cms_id": "pattern_s4_097",
+    "item_id": "SkinPattern_097",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_098.png",
+    "cms_id": "pattern_s4_098",
+    "item_id": "SkinPattern_098",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_099.png",
+    "cms_id": "pattern_s4_099",
+    "item_id": "SkinPattern_099",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_100.png",
+    "cms_id": "pattern_s4_100",
+    "item_id": "SkinPattern_100",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_101.png",
+    "cms_id": "pattern_s4_101",
+    "item_id": "SkinPattern_101",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_103.png",
+    "cms_id": "pattern_s4_103",
+    "item_id": "SkinPattern_103",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_104.png",
+    "cms_id": "pattern_s4_104",
+    "item_id": "SkinPattern_104",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_105.png",
+    "cms_id": "pattern_s4_105",
+    "item_id": "SkinPattern_105",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s4_106.png",
+    "cms_id": "pattern_s4_106",
+    "item_id": "SkinPattern_106",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_crownrank_001.png",
+    "cms_id": "pattern_crownrank_001",
+    "item_id": "SkinPatternCrownrank_001",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_crownrank_002.png",
+    "cms_id": "pattern_crownrank_002",
+    "item_id": "SkinPatternCrownrank_002",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_crownrank_003.png",
+    "cms_id": "pattern_crownrank_003",
+    "item_id": "SkinPatternCrownrank_003",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_crownrank_004.png",
+    "cms_id": "pattern_crownrank_004",
+    "item_id": "SkinPatternCrownrank_004",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_crownrank_005.png",
+    "cms_id": "pattern_crownrank_005",
+    "item_id": "SkinPatternCrownrank_005",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_crownrank_006.png",
+    "cms_id": "pattern_crownrank_006",
+    "item_id": "SkinPatternCrownrank_006",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_crownrank_007.png",
+    "cms_id": "pattern_crownrank_007",
+    "item_id": "SkinPatternCrownrank_007",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_crownrank_008.png",
+    "cms_id": "pattern_crownrank_008",
+    "item_id": "SkinPatternCrownrank_008",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_crownrank_009.png",
+    "cms_id": "pattern_crownrank_009",
+    "item_id": "SkinPatternCrownrank_009",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_001.png",
+    "cms_id": "pattern_s5_001",
+    "item_id": "Pattern_S05_01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_002.png",
+    "cms_id": "pattern_s5_002",
+    "item_id": "Pattern_S05_02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_003.png",
+    "cms_id": "pattern_s5_003",
+    "item_id": "Pattern_S05_03",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_004.png",
+    "cms_id": "pattern_s5_004",
+    "item_id": "Pattern_S05_04",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_005.png",
+    "cms_id": "pattern_s5_005",
+    "item_id": "Pattern_S05_05",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_006.png",
+    "cms_id": "pattern_s5_006",
+    "item_id": "Pattern_S05_06",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_007.png",
+    "cms_id": "pattern_s5_007",
+    "item_id": "Pattern_S05_07",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_008.png",
+    "cms_id": "pattern_s5_008",
+    "item_id": "Pattern_S05_08",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_009.png",
+    "cms_id": "pattern_s5_009",
+    "item_id": "Pattern_S05_09",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_010.png",
+    "cms_id": "pattern_s5_010",
+    "item_id": "Pattern_S05_10",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_011.png",
+    "cms_id": "pattern_s5_011",
+    "item_id": "Pattern_S05_11",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_012.png",
+    "cms_id": "pattern_s5_012",
+    "item_id": "Pattern_S05_12",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_013.png",
+    "cms_id": "pattern_s5_013",
+    "item_id": "Pattern_S05_13",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_014.png",
+    "cms_id": "pattern_s5_014",
+    "item_id": "Pattern_S05_14",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_015.png",
+    "cms_id": "pattern_s5_015",
+    "item_id": "Pattern_S05_15",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_016.png",
+    "cms_id": "pattern_s5_016",
+    "item_id": "Pattern_S05_16",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s5_017.png",
+    "cms_id": "pattern_s5_017",
+    "item_id": "Pattern_S05_17",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_01.png",
+    "cms_id": "pattern_s6_01",
+    "item_id": "Pattern_S06_01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_02.png",
+    "cms_id": "pattern_s6_02",
+    "item_id": "Pattern_S06_02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_03.png",
+    "cms_id": "pattern_s6_03",
+    "item_id": "Pattern_S06_03",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_04.png",
+    "cms_id": "pattern_s6_04",
+    "item_id": "Pattern_S06_04",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_05.png",
+    "cms_id": "pattern_s6_05",
+    "item_id": "Pattern_S06_05",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_06.png",
+    "cms_id": "pattern_s6_06",
+    "item_id": "Pattern_S06_06",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_07.png",
+    "cms_id": "pattern_s6_07",
+    "item_id": "Pattern_S06_07",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_09.png",
+    "cms_id": "pattern_s6_09",
+    "item_id": "Pattern_S06_09",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_10.png",
+    "cms_id": "pattern_s6_10",
+    "item_id": "Pattern_S06_10",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_11.png",
+    "cms_id": "pattern_s6_11",
+    "item_id": "Pattern_S06_11",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_12.png",
+    "cms_id": "pattern_s6_12",
+    "item_id": "Pattern_S06_12",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_13.png",
+    "cms_id": "pattern_s6_13",
+    "item_id": "Pattern_S06_13",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_14.png",
+    "cms_id": "pattern_s6_14",
+    "item_id": "Pattern_S06_14",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_15.png",
+    "cms_id": "pattern_s6_15",
+    "item_id": "Pattern_S06_15",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_16.png",
+    "cms_id": "pattern_s6_16",
+    "item_id": "Pattern_S06_16",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_17.png",
+    "cms_id": "pattern_s6_17",
+    "item_id": "Pattern_S06_17",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_18.png",
+    "cms_id": "pattern_s6_18",
+    "item_id": "Pattern_S06_18",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_19.png",
+    "cms_id": "pattern_s6_19",
+    "item_id": "Pattern_S06_19",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_20.png",
+    "cms_id": "pattern_s6_20",
+    "item_id": "Pattern_S06_20",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_21.png",
+    "cms_id": "pattern_s6_21",
+    "item_id": "Pattern_S06_21",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_22.png",
+    "cms_id": "pattern_s6_22",
+    "item_id": "Pattern_S06_22",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_dove_01.png",
+    "cms_id": "pattern_s6_dove_01",
+    "item_id": "Pattern_S06_dove1",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_dove_02.png",
+    "cms_id": "pattern_s6_dove_02",
+    "item_id": "Pattern_S06_dove2",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_dove_03.png",
+    "cms_id": "pattern_s6_dove_03",
+    "item_id": "Pattern_S06_dove3",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s6_vulture_01.png",
+    "cms_id": "pattern_s6_vulture_01",
+    "item_id": "Pattern_S06_vulture",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_01.png",
+    "cms_id": "pattern_ss1_01",
+    "item_id": "Pattern_S07_01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_02.png",
+    "cms_id": "pattern_ss1_02",
+    "item_id": "Pattern_S07_02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_03.png",
+    "cms_id": "pattern_ss1_03",
+    "item_id": "Pattern_S07_03",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_04.png",
+    "cms_id": "pattern_ss1_04",
+    "item_id": "Pattern_S07_04",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_05.png",
+    "cms_id": "pattern_ss1_05",
+    "item_id": "Pattern_S07_05",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_06.png",
+    "cms_id": "pattern_ss1_06",
+    "item_id": "Pattern_S07_06",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_07.png",
+    "cms_id": "pattern_ss1_07",
+    "item_id": "Pattern_S07_07",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_08.png",
+    "cms_id": "pattern_ss1_08",
+    "item_id": "Pattern_S07_08",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_09.png",
+    "cms_id": "pattern_ss1_09",
+    "item_id": "Pattern_S07_09",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_10.png",
+    "cms_id": "pattern_ss1_10",
+    "item_id": "Pattern_S07_10",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_11.png",
+    "cms_id": "pattern_ss1_11",
+    "item_id": "Pattern_S07_11",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_12.png",
+    "cms_id": "pattern_ss1_12",
+    "item_id": "Pattern_S07_12",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_13.png",
+    "cms_id": "pattern_ss1_13",
+    "item_id": "Pattern_S07_13",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_14.png",
+    "cms_id": "pattern_ss1_14",
+    "item_id": "Pattern_S07_14",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_15.png",
+    "cms_id": "pattern_ss1_15",
+    "item_id": "Pattern_S07_15",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_16.png",
+    "cms_id": "pattern_ss1_16",
+    "item_id": "Pattern_S07_16",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_17.png",
+    "cms_id": "pattern_ss1_17",
+    "item_id": "Pattern_S07_17",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_18.png",
+    "cms_id": "pattern_ss1_18",
+    "item_id": "Pattern_S07_18",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_19.png",
+    "cms_id": "pattern_ss1_19",
+    "item_id": "Pattern_S07_19",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_20.png",
+    "cms_id": "pattern_ss1_20",
+    "item_id": "Pattern_S07_20",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_21.png",
+    "cms_id": "pattern_ss1_21",
+    "item_id": "Pattern_S07_21",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_22.png",
+    "cms_id": "pattern_ss1_22",
+    "item_id": "Pattern_S07_22",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_23.png",
+    "cms_id": "pattern_ss1_23",
+    "item_id": "Pattern_S07_23",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_24.png",
+    "cms_id": "pattern_ss1_24",
+    "item_id": "Pattern_S07_24",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_25.png",
+    "cms_id": "pattern_ss1_25",
+    "item_id": "Pattern_S07_25",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_eagle.png",
+    "cms_id": "pattern_ss1_eagle",
+    "item_id": "Pattern_S07_eagle",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_pelican.png",
+    "cms_id": "pattern_ss1_pelican",
+    "item_id": "Pattern_S07_pelican",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss1_1_bluejay.png",
+    "cms_id": "pattern_ss1_1_bluejay",
+    "item_id": "Pattern_S07_1_bluejay",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_01.png",
+    "cms_id": "pattern_ss02_01",
+    "item_id": "Pattern_S08_01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_02.png",
+    "cms_id": "pattern_ss02_02",
+    "item_id": "Pattern_S08_02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_03.png",
+    "cms_id": "pattern_ss02_03",
+    "item_id": "Pattern_S08_03",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_04.png",
+    "cms_id": "pattern_ss02_04",
+    "item_id": "Pattern_S08_04",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_05.png",
+    "cms_id": "pattern_ss02_05",
+    "item_id": "Pattern_S08_05",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_06.png",
+    "cms_id": "pattern_ss02_06",
+    "item_id": "Pattern_S08_06",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_07.png",
+    "cms_id": "pattern_ss02_07",
+    "item_id": "Pattern_S08_07",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_08.png",
+    "cms_id": "pattern_ss02_08",
+    "item_id": "Pattern_S08_08",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_09.png",
+    "cms_id": "pattern_ss02_09",
+    "item_id": "Pattern_S08_09",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_10.png",
+    "cms_id": "pattern_ss02_10",
+    "item_id": "Pattern_S08_10",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_11.png",
+    "cms_id": "pattern_ss02_11",
+    "item_id": "Pattern_S08_11",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_12.png",
+    "cms_id": "pattern_ss02_12",
+    "item_id": "Pattern_S08_12",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_13.png",
+    "cms_id": "pattern_ss02_13",
+    "item_id": "Pattern_S08_13",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_14.png",
+    "cms_id": "pattern_ss02_14",
+    "item_id": "Pattern_S08_14",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_15.png",
+    "cms_id": "pattern_ss02_15",
+    "item_id": "Pattern_S08_15",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_16.png",
+    "cms_id": "pattern_ss02_16",
+    "item_id": "Pattern_S08_16",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_17.png",
+    "cms_id": "pattern_ss02_17",
+    "item_id": "Pattern_S08_17",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_18.png",
+    "cms_id": "pattern_ss02_18",
+    "item_id": "Pattern_S08_18",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_19.png",
+    "cms_id": "pattern_ss02_19",
+    "item_id": "Pattern_S08_19",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_20.png",
+    "cms_id": "pattern_ss02_20",
+    "item_id": "Pattern_S08_20",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_21.png",
+    "cms_id": "pattern_ss02_21",
+    "item_id": "Pattern_S08_21",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_22.png",
+    "cms_id": "pattern_ss02_22",
+    "item_id": "Pattern_S08_22",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_23.png",
+    "cms_id": "pattern_ss02_23",
+    "item_id": "Pattern_S08_23",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_24.png",
+    "cms_id": "pattern_ss02_24",
+    "item_id": "Pattern_S08_24",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_25.png",
+    "cms_id": "pattern_ss02_25",
+    "item_id": "Pattern_S08_25",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_26.png",
+    "cms_id": "pattern_ss02_26",
+    "item_id": "Pattern_S08_26",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_27.png",
+    "cms_id": "pattern_ss02_27",
+    "item_id": "Pattern_S08_27",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_28.png",
+    "cms_id": "pattern_ss02_28",
+    "item_id": "Pattern_S08_28",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_29.png",
+    "cms_id": "pattern_ss02_29",
+    "item_id": "Pattern_S08_29",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_30.png",
+    "cms_id": "pattern_ss02_30",
+    "item_id": "Pattern_S08_30",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_31.png",
+    "cms_id": "pattern_ss02_31",
+    "item_id": "Pattern_S08_31",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_32.png",
+    "cms_id": "pattern_ss02_32",
+    "item_id": "Pattern_S08_32",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_33.png",
+    "cms_id": "pattern_ss02_33",
+    "item_id": "Pattern_S08_33",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_34.png",
+    "cms_id": "pattern_ss02_34",
+    "item_id": "Pattern_S08_34",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_osprey_01.png",
+    "cms_id": "pattern_ss02_osprey_01",
+    "item_id": "Pattern_S08_osprey_01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_parrot_01.png",
+    "cms_id": "pattern_ss02_parrot_01",
+    "item_id": "Pattern_S08_parrot_01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_01_duck_01.png",
+    "cms_id": "pattern_ss02_01_duck_01",
+    "item_id": "Pattern_S08_01_duck_01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_01_duck_02.png",
+    "cms_id": "pattern_ss02_01_duck_02",
+    "item_id": "Pattern_S08_01_duck_02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_ss02_02_potoo_01.png",
+    "cms_id": "pattern_ss02_02_potoo_01",
+    "item_id": "Pattern_S08_02_potoo_01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_01.png",
+    "cms_id": "pattern_s09_01",
+    "item_id": "Pattern_S09_01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_02.png",
+    "cms_id": "pattern_s09_02",
+    "item_id": "Pattern_S09_02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_03.png",
+    "cms_id": "pattern_s09_03",
+    "item_id": "Pattern_S09_03",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_04.png",
+    "cms_id": "pattern_s09_04",
+    "item_id": "Pattern_S09_04",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_05.png",
+    "cms_id": "pattern_s09_05",
+    "item_id": "Pattern_S09_05",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_06.png",
+    "cms_id": "pattern_s09_06",
+    "item_id": "Pattern_S09_06",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_07.png",
+    "cms_id": "pattern_s09_07",
+    "item_id": "Pattern_S09_07",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_08.png",
+    "cms_id": "pattern_s09_08",
+    "item_id": "Pattern_S09_08",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_09.png",
+    "cms_id": "pattern_s09_09",
+    "item_id": "Pattern_S09_09",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_10.png",
+    "cms_id": "pattern_s09_10",
+    "item_id": "Pattern_S09_10",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_11.png",
+    "cms_id": "pattern_s09_11",
+    "item_id": "Pattern_S09_11",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_12.png",
+    "cms_id": "pattern_s09_12",
+    "item_id": "Pattern_S09_12",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_13.png",
+    "cms_id": "pattern_s09_13",
+    "item_id": "Pattern_S09_13",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_14.png",
+    "cms_id": "pattern_s09_14",
+    "item_id": "Pattern_S09_14",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_15.png",
+    "cms_id": "pattern_s09_15",
+    "item_id": "Pattern_S09_15",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_16.png",
+    "cms_id": "pattern_s09_16",
+    "item_id": "Pattern_S09_16",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_17.png",
+    "cms_id": "pattern_s09_17",
+    "item_id": "Pattern_S09_17",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_18.png",
+    "cms_id": "pattern_s09_18",
+    "item_id": "Pattern_S09_18",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_19.png",
+    "cms_id": "pattern_s09_19",
+    "item_id": "Pattern_S09_19",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_20.png",
+    "cms_id": "pattern_s09_20",
+    "item_id": "Pattern_S09_20",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_21.png",
+    "cms_id": "pattern_s09_21",
+    "item_id": "Pattern_S09_21",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_22.png",
+    "cms_id": "pattern_s09_22",
+    "item_id": "Pattern_S09_22",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_23.png",
+    "cms_id": "pattern_s09_23",
+    "item_id": "Pattern_S09_23",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_24.png",
+    "cms_id": "pattern_s09_24",
+    "item_id": "Pattern_S09_24",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_25.png",
+    "cms_id": "pattern_s09_25",
+    "item_id": "Pattern_S09_25",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_26.png",
+    "cms_id": "pattern_s09_26",
+    "item_id": "Pattern_S09_26",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_27.png",
+    "cms_id": "pattern_s09_27",
+    "item_id": "Pattern_S09_27",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_28.png",
+    "cms_id": "pattern_s09_28",
+    "item_id": "Pattern_S09_28",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_29.png",
+    "cms_id": "pattern_s09_29",
+    "item_id": "Pattern_S09_29",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_30.png",
+    "cms_id": "pattern_s09_30",
+    "item_id": "Pattern_S09_30",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_auklet01.png",
+    "cms_id": "pattern_s09_auklet01",
+    "item_id": "Pattern_S09_auklet01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_auklet02.png",
+    "cms_id": "pattern_s09_auklet02",
+    "item_id": "Pattern_S09_auklet02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_garganry01.png",
+    "cms_id": "pattern_s09_garganry01",
+    "item_id": "Pattern_S09_garganry01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_godwit01.png",
+    "cms_id": "pattern_s09_godwit01",
+    "item_id": "Pattern_S09_godwit01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_grouse01.png",
+    "cms_id": "pattern_s09_grouse01",
+    "item_id": "Pattern_S09_grouse01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_grouse02.png",
+    "cms_id": "pattern_s09_grouse02",
+    "item_id": "Pattern_S09_grouse02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_turkey01.png",
+    "cms_id": "pattern_s09_turkey01",
+    "item_id": "Pattern_S09_turkey01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s09_turkey02.png",
+    "cms_id": "pattern_s09_turkey02",
+    "item_id": "Pattern_S09_turkey02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_01.png",
+    "cms_id": "pattern_s10_01",
+    "item_id": "pattern_s10_01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_02.png",
+    "cms_id": "pattern_s10_02",
+    "item_id": "pattern_s10_02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_03.png",
+    "cms_id": "pattern_s10_03",
+    "item_id": "pattern_s10_03",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_04.png",
+    "cms_id": "pattern_s10_04",
+    "item_id": "pattern_s10_04",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_05.png",
+    "cms_id": "pattern_s10_05",
+    "item_id": "pattern_s10_05",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_06.png",
+    "cms_id": "pattern_s10_06",
+    "item_id": "pattern_s10_06",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_07.png",
+    "cms_id": "pattern_s10_07",
+    "item_id": "pattern_s10_07",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_08.png",
+    "cms_id": "pattern_s10_08",
+    "item_id": "pattern_s10_08",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_09.png",
+    "cms_id": "pattern_s10_09",
+    "item_id": "pattern_s10_09",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_10.png",
+    "cms_id": "pattern_s10_10",
+    "item_id": "pattern_s10_10",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_11.png",
+    "cms_id": "pattern_s10_11",
+    "item_id": "pattern_s10_11",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_12.png",
+    "cms_id": "pattern_s10_12",
+    "item_id": "pattern_s10_12",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_13.png",
+    "cms_id": "pattern_s10_13",
+    "item_id": "pattern_s10_13",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_14.png",
+    "cms_id": "pattern_s10_14",
+    "item_id": "pattern_s10_14",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_15.png",
+    "cms_id": "pattern_s10_15",
+    "item_id": "pattern_s10_15",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_16.png",
+    "cms_id": "pattern_s10_16",
+    "item_id": "pattern_s10_16",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_17.png",
+    "cms_id": "pattern_s10_17",
+    "item_id": "pattern_s10_17",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_18.png",
+    "cms_id": "pattern_s10_18",
+    "item_id": "pattern_s10_18",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_19.png",
+    "cms_id": "pattern_s10_19",
+    "item_id": "pattern_s10_19",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_20.png",
+    "cms_id": "pattern_s10_20",
+    "item_id": "pattern_s10_20",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_21.png",
+    "cms_id": "pattern_s10_21",
+    "item_id": "pattern_s10_21",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_22.png",
+    "cms_id": "pattern_s10_22",
+    "item_id": "pattern_s10_22",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_23.png",
+    "cms_id": "pattern_s10_23",
+    "item_id": "pattern_s10_23",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_24.png",
+    "cms_id": "pattern_s10_24",
+    "item_id": "pattern_s10_24",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_25.png",
+    "cms_id": "pattern_s10_25",
+    "item_id": "pattern_s10_25",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_26.png",
+    "cms_id": "pattern_s10_26",
+    "item_id": "pattern_s10_26",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_27.png",
+    "cms_id": "pattern_s10_27",
+    "item_id": "pattern_s10_27",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_28.png",
+    "cms_id": "pattern_s10_28",
+    "item_id": "pattern_s10_28",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_29.png",
+    "cms_id": "pattern_s10_29",
+    "item_id": "pattern_s10_29",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_30.png",
+    "cms_id": "pattern_s10_30",
+    "item_id": "pattern_s10_30",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_icterid01.png",
+    "cms_id": "pattern_s10_icterid01",
+    "item_id": "pattern_s10_icterid01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_sternidae01.png",
+    "cms_id": "pattern_s10_sternidae01",
+    "item_id": "pattern_s10_sternidae01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_2_tern01.png",
+    "cms_id": "pattern_s10_2_tern01",
+    "item_id": "pattern_s10_2_Tern01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_2_tern02.png",
+    "cms_id": "pattern_s10_2_tern02",
+    "item_id": "pattern_s10_2_Tern02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_comicnook.png",
+    "cms_id": "pattern_s10_3_comicnook",
+    "item_id": "pattern_10_3_ComicBook",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_crocoguy.png",
+    "cms_id": "pattern_s10_3_crocoguy",
+    "item_id": "pattern_10_3_CrocoGuy",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_greasers.png",
+    "cms_id": "pattern_s10_3_greasers",
+    "item_id": "pattern_10_3_Greasers",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_kittycubes.png",
+    "cms_id": "pattern_s10_3_kittycubes",
+    "item_id": "pattern_10_3_KittyCubes",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_radioactive.png",
+    "cms_id": "pattern_s10_3_radioactive",
+    "item_id": "pattern_10_3_Radioactive",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_rhinomaster.png",
+    "cms_id": "pattern_s10_3_rhinomaster",
+    "item_id": "pattern_10_3_RhinoMaster",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_skunkpattern.png",
+    "cms_id": "pattern_s10_3_skunkpattern",
+    "item_id": "pattern_10_3_SkunkPattern",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_slimed.png",
+    "cms_id": "pattern_s10_3_slimed",
+    "item_id": "pattern_10_3_Slimed",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_spookysweets.png",
+    "cms_id": "pattern_s10_3_spookysweets",
+    "item_id": "pattern_10_3_SpookySweets",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_bulb01.png",
+    "cms_id": "pattern_s10_3_bulb01",
+    "item_id": "pattern_10_3_Bulb01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_bulb02.png",
+    "cms_id": "pattern_s10_3_bulb02",
+    "item_id": "pattern_10_3_Bulb02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_starling01.png",
+    "cms_id": "pattern_s10_3_starling01",
+    "item_id": "pattern_10_3_Starling01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_starling02.png",
+    "cms_id": "pattern_s10_3_starling02",
+    "item_id": "pattern_10_3_Starling02",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_starling03.png",
+    "cms_id": "pattern_s10_3_starling03",
+    "item_id": "pattern_10_3_Starling03",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_3_turkey03.png",
+    "cms_id": "pattern_s10_3_turkey03",
+    "item_id": "pattern_10_3_Turkey03",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_4_bakedbeans.png",
+    "cms_id": "pattern_s10_4_bakedbeans",
+    "item_id": "pattern_s10_4_bakedbeans",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_4_bandedgradient.png",
+    "cms_id": "pattern_s10_4_bandedgradient",
+    "item_id": "pattern_s10_4_bandedgradient",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_4_chillipepper.png",
+    "cms_id": "pattern_s10_4_chillipepper",
+    "item_id": "pattern_s10_4_chillipepper",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_4_openwide.png",
+    "cms_id": "pattern_s10_4_openwide",
+    "item_id": "pattern_s10_4_openwide",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_4_pizzaparty.png",
+    "cms_id": "pattern_s10_4_pizzaparty",
+    "item_id": "pattern_s10_4_pizzaparty",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_4_rockon.png",
+    "cms_id": "pattern_s10_4_rockon",
+    "item_id": "pattern_s10_4_rockon",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_4_snakesandladders.png",
+    "cms_id": "pattern_s10_4_snakesandladders",
+    "item_id": "pattern_s10_4_snakesandladders",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_4_sunbird01.png",
+    "cms_id": "pattern_s10_4_sunbird01",
+    "item_id": "pattern_s10_4_sunbird01",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_5_christmasjumper.png",
+    "cms_id": "pattern_s10_5_christmasjumper",
+    "item_id": "pattern_s10_5_christmasjumper",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_5_cosywinter.png",
+    "cms_id": "pattern_s10_5_cosywinter",
+    "item_id": "pattern_s10_5_cosywinter",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_5_gingerbreadman.png",
+    "cms_id": "pattern_s10_5_gingerbreadman",
+    "item_id": "pattern_s10_5_gingerbreadman",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_5_tictactoe.png",
+    "cms_id": "pattern_s10_5_tictactoe",
+    "item_id": "pattern_s10_5_tictactoe",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_5_vortex.png",
+    "cms_id": "pattern_s10_5_vortex",
+    "item_id": "pattern_s10_5_vortex",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_5_wintersweets.png",
+    "cms_id": "pattern_s10_5_wintersweets",
+    "item_id": "pattern_s10_5_wintersweets",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_disco.png",
+    "cms_id": "pattern_s10_6_disco",
+    "item_id": "pattern_s10_6_disco",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_giraffespots.png",
+    "cms_id": "pattern_s10_6_giraffespots",
+    "item_id": "pattern_s10_6_giraffespots",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_kaleidoscope.png",
+    "cms_id": "pattern_s10_6_kaleidoscope",
+    "item_id": "pattern_s10_6_kaleidoscope",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_lunarnewyeardragon.png",
+    "cms_id": "pattern_s10_6_lunarnewyeardragon",
+    "item_id": "pattern_s10_6_lunarnewyeardragon",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_matryoshkadoll.png",
+    "cms_id": "pattern_s10_6_matryoshkadoll",
+    "item_id": "pattern_s10_6_matryoshkadoll",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_monstermash.png",
+    "cms_id": "pattern_s10_6_monstermash",
+    "item_id": "pattern_s10_6_monstermash",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_officebean.png",
+    "cms_id": "pattern_s10_6_officebean",
+    "item_id": "pattern_s10_6_officebean",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_snakeskin.png",
+    "cms_id": "pattern_s10_6_snakeskin",
+    "item_id": "pattern_s10_6_snakeskin",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_splattersmile.png",
+    "cms_id": "pattern_s10_6_splattersmile",
+    "item_id": "pattern_s10_6_splattersmile",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_valentinesfastfood.png",
+    "cms_id": "pattern_s10_6_valentinesfastfood",
+    "item_id": "pattern_s10_6_valentinesfastfood",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_whirlpoolswirl.png",
+    "cms_id": "pattern_s10_6_whirlpoolswirl",
+    "item_id": "pattern_s10_6_whirlpoolswirl",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_6_wildtigerstripes.png",
+    "cms_id": "pattern_s10_6_wildtigerstripes",
+    "item_id": "pattern_s10_6_wildtigerstripes",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_7_caricature.png",
+    "cms_id": "pattern_s10_7_caricature",
+    "item_id": "pattern_s10_7_caricature",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_7_chemistry.png",
+    "cms_id": "pattern_s10_7_chemistry",
+    "item_id": "pattern_s10_7_chemistry",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_7_dotsandboxes.png",
+    "cms_id": "pattern_s10_7_dotsandboxes",
+    "item_id": "pattern_s10_7_dotsandboxes",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_7_sunandmoonandstars.png",
+    "cms_id": "pattern_s10_7_sunandmoonandstars",
+    "item_id": "pattern_s10_7_sunandmoonandstars",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_7_ukivoe.png",
+    "cms_id": "pattern_s10_7_ukivoe",
+    "item_id": "pattern_s10_7_ukivoe",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_8_astrology.png",
+    "cms_id": "pattern_s10_8_astrology",
+    "item_id": "pattern_s10_8_astrology",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_8_augury.png",
+    "cms_id": "pattern_s10_8_augury",
+    "item_id": "pattern_s10_8_augury",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_8_egyptian.png",
+    "cms_id": "pattern_s10_8_egyptian",
+    "item_id": "pattern_s10_8_egyptian",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_8_eldritcheyes.png",
+    "cms_id": "pattern_s10_8_eldritcheyes",
+    "item_id": "pattern_s10_8_eldritcheyes",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_8_funguy.png",
+    "cms_id": "pattern_s10_8_funguy",
+    "item_id": "pattern_s10_8_funguy",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_8_squiggletime.png",
+    "cms_id": "pattern_s10_8_squiggletime",
+    "item_id": "pattern_s10_8_squiggletime",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_9_dinosaur.png",
+    "cms_id": "pattern_s10_9_dinosaur",
+    "item_id": "pattern_s10_9_dinosaur",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_9_feathers.png",
+    "cms_id": "pattern_s10_9_feathers",
+    "item_id": "pattern_s10_9_feathers",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_9_leopard.png",
+    "cms_id": "pattern_s10_9_leopard",
+    "item_id": "pattern_s10_9_leopard",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_9_music.png",
+    "cms_id": "pattern_s10_9_music",
+    "item_id": "pattern_s10_9_music",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s10_9_ordered.png",
+    "cms_id": "pattern_s10_9_ordered",
+    "item_id": "pattern_s10_9_ordered",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_abstractwarped.png",
+    "cms_id": "pattern_s11_abstractwarped",
+    "item_id": "pattern_s11_abstractwarped",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_crownsgalore.png",
+    "cms_id": "pattern_s11_crownsgalore",
+    "item_id": "pattern_s11_crownsgalore",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_densefur.png",
+    "cms_id": "pattern_s11_densefur",
+    "item_id": "pattern_s11_densefur",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_houndstooth.png",
+    "cms_id": "pattern_s11_houndstooth",
+    "item_id": "pattern_s11_houndstooth",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_technology.png",
+    "cms_id": "pattern_s11_technology",
+    "item_id": "pattern_s11_technology",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_1_blastballmaster.png",
+    "cms_id": "pattern_s11_1_blastballmaster",
+    "item_id": "pattern_s11_1_blastballmaster",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_1_exclamationmarks.png",
+    "cms_id": "pattern_s11_1_exclamationmarks",
+    "item_id": "pattern_s11_1_exclamationmarks",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_1_littleflames.png",
+    "cms_id": "pattern_s11_1_littleflames",
+    "item_id": "pattern_s11_1_littleflames",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_1_paddedcloth.png",
+    "cms_id": "pattern_s11_1_paddedcloth",
+    "item_id": "pattern_s11_1_paddedcloth",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_1_recycled.png",
+    "cms_id": "pattern_s11_1_recycled",
+    "item_id": "pattern_s11_1_recycled",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_1_shorts.png",
+    "cms_id": "pattern_s11_1_shorts",
+    "item_id": "pattern_s11_1_shorts",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_1_waterswirls.png",
+    "cms_id": "pattern_s11_1_waterswirls",
+    "item_id": "pattern_s11_1_waterswirls",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_2_artdecotriangles.png",
+    "cms_id": "pattern_s11_2_artdecotriangles",
+    "item_id": "pattern_s11_2_artdecotriangles",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_2_biohazard.png",
+    "cms_id": "pattern_s11_2_biohazard",
+    "item_id": "pattern_s11_2_biohazard",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_2_lookabout.png",
+    "cms_id": "pattern_s11_2_lookabout",
+    "item_id": "pattern_s11_2_lookabout",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_2_magicwand.png",
+    "cms_id": "pattern_s11_2_magicwand",
+    "item_id": "pattern_s11_2_magicwand",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_2_pumpkinface.png",
+    "cms_id": "pattern_s11_2_pumpkinface",
+    "item_id": "pattern_s11_2_pumpkinface",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_2_splatterhearts.png",
+    "cms_id": "pattern_s11_2_splatterhearts",
+    "item_id": "pattern_s11_2_splatterhearts",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_3_horoscope.png",
+    "cms_id": "pattern_s11_3_horoscope",
+    "item_id": "pattern_s11_3_horoscope",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_3_lederhosen.png",
+    "cms_id": "pattern_s11_3_lederhosen",
+    "item_id": "pattern_s11_3_lederhosen",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_3_meander.png",
+    "cms_id": "pattern_s11_3_meander",
+    "item_id": "pattern_s11_3_meander",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_3_melonbrand.png",
+    "cms_id": "pattern_s11_3_melonbrand",
+    "item_id": "pattern_s11_3_melonbrand",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_3_swordandboard.png",
+    "cms_id": "pattern_s11_3_swordandboard",
+    "item_id": "pattern_s11_3_swordandboard",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_3_thanksgiving.png",
+    "cms_id": "pattern_s11_3_thanksgiving",
+    "item_id": "pattern_s11_3_thanksgiving",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_4_egg.png",
+    "cms_id": "pattern_s11_4_egg",
+    "item_id": "pattern_s11_4_egg",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_4_fallingleaves.png",
+    "cms_id": "pattern_s11_4_fallingleaves",
+    "item_id": "pattern_s11_4_fallingleaves",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_4_magicrunes.png",
+    "cms_id": "pattern_s11_4_magicrunes",
+    "item_id": "pattern_s11_4_magicrunes",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_4_potions.png",
+    "cms_id": "pattern_s11_4_potions",
+    "item_id": "pattern_s11_4_potions",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_4_varsitybomber.png",
+    "cms_id": "pattern_s11_4_varsitybomber",
+    "item_id": "pattern_s11_4_varsitybomber",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_4_warpaint.png",
+    "cms_id": "pattern_s11_4_warpaint",
+    "item_id": "pattern_s11_4_warpaint",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_4_ip_buzzard.png",
+    "cms_id": "pattern_s11_4_ip_buzzard",
+    "item_id": "pattern_s11_4_ip_buzzard",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_5_cactiguy.png",
+    "cms_id": "pattern_s11_5_cactiguy",
+    "item_id": "pattern_s11_5_cactiguy",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_5_cupidheartsfade.png",
+    "cms_id": "pattern_s11_5_cupidheartsfade",
+    "item_id": "pattern_s11_5_cupidheartsfade",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_5_dressgloves.png",
+    "cms_id": "pattern_s11_5_dressgloves",
+    "item_id": "pattern_s11_5_dressgloves",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_5_horizontalstripes.png",
+    "cms_id": "pattern_s11_5_horizontalstripes",
+    "item_id": "pattern_s11_5_horizontalstripes",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_5_jeans.png",
+    "cms_id": "pattern_s11_5_jeans",
+    "item_id": "pattern_s11_5_jeans",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_5_suspenders.png",
+    "cms_id": "pattern_s11_5_suspenders",
+    "item_id": "pattern_s11_5_suspenders",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_5_ip_rosellachars.png",
+    "cms_id": "pattern_s11_5_ip_rosellachars",
+    "item_id": "pattern_s11_5_ip_rosellachars",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_6_jazzercisesuit.png",
+    "cms_id": "pattern_s11_6_jazzercisesuit",
+    "item_id": "pattern_s11_6_jazzercisesuit",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_6_memphis.png",
+    "cms_id": "pattern_s11_6_memphis",
+    "item_id": "pattern_s11_6_memphis",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_6_midnightstars.png",
+    "cms_id": "pattern_s11_6_midnightstars",
+    "item_id": "pattern_s11_6_midnightstars",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_6_pineforest.png",
+    "cms_id": "pattern_s11_6_pineforest",
+    "item_id": "pattern_s11_6_pineforest",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s11_6_ip_huntersmark.png",
+    "cms_id": "pattern_s11_6_ip_huntersmark",
+    "item_id": "pattern_s11_6_ip_huntersmark",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s18_geishaflowers.png",
+    "cms_id": "pattern_s18_geishaflowers",
+    "item_id": "pattern_s18_geishaflowers",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s18_headphones.png",
+    "cms_id": "pattern_s18_headphones",
+    "item_id": "pattern_s18_headphones",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s18_noodles.png",
+    "cms_id": "pattern_s18_noodles",
+    "item_id": "pattern_s18_noodles",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s18_reptile.png",
+    "cms_id": "pattern_s18_reptile",
+    "item_id": "pattern_s18_reptile",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s18_trousers.png",
+    "cms_id": "pattern_s18_trousers",
+    "item_id": "pattern_s18_trousers",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s19_5thanniversary.png",
+    "cms_id": "pattern_s19_5thanniversary",
+    "item_id": "pattern_s19_5thanniversary",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s19_bananawater.png",
+    "cms_id": "pattern_s19_bananawater",
+    "item_id": "pattern_s19_bananawater",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s19_lifeguard.png",
+    "cms_id": "pattern_s19_lifeguard",
+    "item_id": "pattern_s19_lifeguard",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s19_seawaves.png",
+    "cms_id": "pattern_s19_seawaves",
+    "item_id": "pattern_s19_seawaves",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s19_warpaint2.png",
+    "cms_id": "pattern_s19_warpaint2",
+    "item_id": "pattern_s19_warpaint2",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s20_cutepumpkins.png",
+    "cms_id": "pattern_s20_cutepumpkins",
+    "item_id": "pattern_s20_cutepumpkins",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s20_cyborgpumpkin.png",
+    "cms_id": "pattern_s20_cyborgpumpkin",
+    "item_id": "pattern_s20_cyborgpumpkin",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s20_dayofthedead.png",
+    "cms_id": "pattern_s20_dayofthedead",
+    "item_id": "pattern_s20_dayofthedead",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s20_monsters.png",
+    "cms_id": "pattern_s20_monsters",
+    "item_id": "pattern_s20_monsters",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s20_scarymouth.png",
+    "cms_id": "pattern_s20_scarymouth",
+    "item_id": "pattern_s20_scarymouth",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_balloonanimals.png",
+    "cms_id": "pattern_s21_balloonanimals",
+    "item_id": "pattern_s21_balloonanimals",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_basketfallpro.png",
+    "cms_id": "pattern_s21_basketfallpro",
+    "item_id": "pattern_s21_basketfallpro",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_bats.png",
+    "cms_id": "pattern_s21_bats",
+    "item_id": "pattern_s21_bats",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_biker.png",
+    "cms_id": "pattern_s21_biker",
+    "item_id": "pattern_s21_biker",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_brickwork.png",
+    "cms_id": "pattern_s21_brickwork",
+    "item_id": "pattern_s21_brickwork",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_butterflies.png",
+    "cms_id": "pattern_s21_butterflies",
+    "item_id": "pattern_s21_butterflies",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_carrots.png",
+    "cms_id": "pattern_s21_carrots",
+    "item_id": "pattern_s21_carrots",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_chickeneggs.png",
+    "cms_id": "pattern_s21_chickeneggs",
+    "item_id": "pattern_s21_chickeneggs",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_comet.png",
+    "cms_id": "pattern_s21_comet",
+    "item_id": "pattern_s21_comet",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_cosypegwin.png",
+    "cms_id": "pattern_s21_cosypegwin",
+    "item_id": "pattern_s21_cosypegwin",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_crackedcells.png",
+    "cms_id": "pattern_s21_crackedcells",
+    "item_id": "pattern_s21_crackedcells",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_easter.png",
+    "cms_id": "pattern_s21_easter",
+    "item_id": "pattern_s21_easter",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_easteregg.png",
+    "cms_id": "pattern_s21_easteregg",
+    "item_id": "pattern_s21_easteregg",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_fullsend.png",
+    "cms_id": "pattern_s21_fullsend",
+    "item_id": "pattern_s21_fullsend",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_glitchcrown.png",
+    "cms_id": "pattern_s21_glitchcrown",
+    "item_id": "pattern_s21_glitchcrown",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_hearthands.png",
+    "cms_id": "pattern_s21_hearthands",
+    "item_id": "pattern_s21_hearthands",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_lifelemons.png",
+    "cms_id": "pattern_s21_lifelemons",
+    "item_id": "pattern_s21_lifelemons",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_navigator.png",
+    "cms_id": "pattern_s21_navigator",
+    "item_id": "pattern_s21_navigator",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_orderedstripes.png",
+    "cms_id": "pattern_s21_orderedstripes",
+    "item_id": "pattern_s21_orderedstripes",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_popbang.png",
+    "cms_id": "pattern_s21_popbang",
+    "item_id": "pattern_s21_popbang",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_puppytime.png",
+    "cms_id": "pattern_s21_puppytime",
+    "item_id": "pattern_s21_puppytime",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_qrguy.png",
+    "cms_id": "pattern_s21_qrguy",
+    "item_id": "pattern_s21_qrguy",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_santahats.png",
+    "cms_id": "pattern_s21_santahats",
+    "item_id": "pattern_s21_santahats",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_seashells.png",
+    "cms_id": "pattern_s21_seashells",
+    "item_id": "pattern_s21_seashells",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_speedsuit.png",
+    "cms_id": "pattern_s21_speedsuit",
+    "item_id": "pattern_s21_speedsuit",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_sports.png",
+    "cms_id": "pattern_s21_sports",
+    "item_id": "pattern_s21_sports",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_squigglyconcentric.png",
+    "cms_id": "pattern_s21_squigglyconcentric",
+    "item_id": "pattern_s21_squigglyconcentric",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_sweatbands.png",
+    "cms_id": "pattern_s21_sweatbands",
+    "item_id": "pattern_s21_sweatbands",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_techundersuit.png",
+    "cms_id": "pattern_s21_techundersuit",
+    "item_id": "pattern_s21_techundersuit",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_waspy.png",
+    "cms_id": "pattern_s21_waspy",
+    "item_id": "pattern_s21_waspy",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_wavy.png",
+    "cms_id": "pattern_s21_wavy",
+    "item_id": "pattern_s21_wavy",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_whichway.png",
+    "cms_id": "pattern_s21_whichway",
+    "item_id": "pattern_s21_whichway",
+    "cms_group": "costumes_patterns"
+  },
+  {
+    "image_name": "pattern_s21_wrestlingbelt.png",
+    "cms_id": "pattern_s21_wrestlingbelt",
+    "item_id": "pattern_s21_wrestlingbelt",
+    "cms_group": "costumes_patterns"
+  }
+]

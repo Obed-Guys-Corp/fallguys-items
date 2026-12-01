@@ -1,0 +1,6534 @@
+[
+  {
+    "primary_color_hex": "FF799B",
+    "secondary_color_hex": "49EBFF",
+    "primary_color": [
+      1,
+      0.4745098,
+      0.60849065,
+      1
+    ],
+    "secondary_color": [
+      0.28773582,
+      0.9196419,
+      1,
+      1
+    ],
+    "primary_metallic": 0.173,
+    "primary_smoothness": 0.416,
+    "secondary_metallic": 0.164,
+    "secondary_smoothness": 0.422,
+    "cms_id": "colour_generic_001",
+    "item_id": "Colour_001",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "B77C4E",
+    "secondary_color_hex": "F1ECE6",
+    "primary_color": [
+      0.7169812,
+      0.4880175,
+      0.3077608,
+      1
+    ],
+    "secondary_color": [
+      0.9433962,
+      0.9270122,
+      0.90334636,
+      1
+    ],
+    "primary_metallic": 0.307,
+    "primary_smoothness": 0.407,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.2,
+    "cms_id": "colour_generic_002",
+    "item_id": "Colour_002",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF7100",
+    "secondary_color_hex": "26F5ED",
+    "primary_color": [
+      1,
+      0.44493127,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.14901958,
+      0.9607843,
+      0.9276418,
+      1
+    ],
+    "primary_metallic": 0.099,
+    "primary_smoothness": 0.649,
+    "secondary_metallic": 0.35,
+    "secondary_smoothness": 0.368,
+    "cms_id": "colour_generic_003",
+    "item_id": "Colour_003",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "14FF62",
+    "secondary_color_hex": "5B2A2F",
+    "primary_color": [
+      0.07843137,
+      1,
+      0.38558942,
+      1
+    ],
+    "secondary_color": [
+      0.3584906,
+      0.16402636,
+      0.18563351,
+      1
+    ],
+    "primary_metallic": 0.033,
+    "primary_smoothness": 0.186,
+    "secondary_metallic": 0.511,
+    "secondary_smoothness": 0.628,
+    "cms_id": "colour_generic_004",
+    "item_id": "Colour_004",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FA3774",
+    "secondary_color_hex": "FCFF3D",
+    "primary_color": [
+      0.9811321,
+      0.21751513,
+      0.45324558,
+      1
+    ],
+    "secondary_color": [
+      0.98984224,
+      1,
+      0.24056602,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "colour_generic_005",
+    "item_id": "Colour_005",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "0A1926",
+    "secondary_color_hex": "E9E6D4",
+    "primary_color": [
+      0.039159846,
+      0.09970925,
+      0.1509434,
+      1
+    ],
+    "secondary_color": [
+      0.9150943,
+      0.9004491,
+      0.8330811,
+      1
+    ],
+    "primary_metallic": 0.762,
+    "primary_smoothness": 0.498,
+    "secondary_metallic": 0.25,
+    "secondary_smoothness": 0.25,
+    "cms_id": "colour_generic_006",
+    "item_id": "Colour_006",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F8FF53",
+    "secondary_color_hex": "00FF4A",
+    "primary_color": [
+      0.9709731,
+      1,
+      0.3254717,
+      1
+    ],
+    "secondary_color": [
+      0,
+      1,
+      0.29017854,
+      1
+    ],
+    "primary_metallic": 0.307,
+    "primary_smoothness": 0.606,
+    "secondary_metallic": 0.554,
+    "secondary_smoothness": 0.588,
+    "cms_id": "colour_generic_007",
+    "item_id": "Colour_007",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "EEE4D9",
+    "secondary_color_hex": "FF4993",
+    "primary_color": [
+      0.9339623,
+      0.8943129,
+      0.8502581,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.28627455,
+      0.5767309,
+      1
+    ],
+    "primary_metallic": 0.197,
+    "primary_smoothness": 0.212,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_generic_008",
+    "item_id": "Colour_008",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF6200",
+    "secondary_color_hex": "FFC700",
+    "primary_color": [
+      1,
+      0.38597694,
+      0,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.7812411,
+      0,
+      1
+    ],
+    "primary_metallic": 0.251,
+    "primary_smoothness": 0.498,
+    "secondary_metallic": 0.142,
+    "secondary_smoothness": 0.569,
+    "cms_id": "colour_generic_009",
+    "item_id": "Colour_009",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "5DC9EE",
+    "secondary_color_hex": "DE56F2",
+    "primary_color": [
+      0.3647059,
+      0.7882353,
+      0.93333334,
+      1
+    ],
+    "secondary_color": [
+      0.87058824,
+      0.3372549,
+      0.9490196,
+      1
+    ],
+    "primary_metallic": 0.242,
+    "primary_smoothness": 0.238,
+    "secondary_metallic": 0.545,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_generic_010",
+    "item_id": "Colour_010",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "03EC65",
+    "secondary_color_hex": "FF2D3D",
+    "primary_color": [
+      0.011764723,
+      0.9254902,
+      0.3968296,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.17647058,
+      0.23956437,
+      1
+    ],
+    "primary_metallic": 0.333,
+    "primary_smoothness": 0.506,
+    "secondary_metallic": 0.55,
+    "secondary_smoothness": 0.329,
+    "cms_id": "colour_generic_011",
+    "item_id": "Colour_011",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "83A9C5",
+    "secondary_color_hex": "13161A",
+    "primary_color": [
+      0.51450694,
+      0.6625514,
+      0.7735849,
+      1
+    ],
+    "secondary_color": [
+      0.07489321,
+      0.08529014,
+      0.103773594,
+      1
+    ],
+    "primary_metallic": 0.77,
+    "primary_smoothness": 0.628,
+    "secondary_metallic": 0.255,
+    "secondary_smoothness": 0.251,
+    "cms_id": "colour_generic_012",
+    "item_id": "Colour_012",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "19161F",
+    "secondary_color_hex": "39373F",
+    "primary_color": [
+      0.0966091,
+      0.08503916,
+      0.122641504,
+      1
+    ],
+    "secondary_color": [
+      0.2230331,
+      0.21635813,
+      0.24528301,
+      1
+    ],
+    "primary_metallic": 0.606,
+    "primary_smoothness": 0.593,
+    "secondary_metallic": 0.099,
+    "secondary_smoothness": 0.091,
+    "cms_id": "colour_generic_013",
+    "item_id": "Colour_013",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F5DDE4",
+    "secondary_color_hex": "FF002C",
+    "primary_color": [
+      0.9622642,
+      0.86694556,
+      0.895798,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0,
+      0.17433167,
+      1
+    ],
+    "primary_metallic": 0.372,
+    "primary_smoothness": 0.48,
+    "secondary_metallic": 0.77,
+    "secondary_smoothness": 0.632,
+    "cms_id": "colour_generic_014",
+    "item_id": "Colour_014",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "D6CBC1",
+    "secondary_color_hex": "9A4436",
+    "primary_color": [
+      0.8396226,
+      0.7962295,
+      0.75645244,
+      1
+    ],
+    "secondary_color": [
+      0.6037736,
+      0.26680475,
+      0.21359916,
+      1
+    ],
+    "primary_metallic": 0.155,
+    "primary_smoothness": 0.168,
+    "secondary_metallic": 0.628,
+    "secondary_smoothness": 0.427,
+    "cms_id": "colour_generic_015",
+    "item_id": "Colour_015",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "241F1F",
+    "secondary_color_hex": "FD3291",
+    "primary_color": [
+      0.14150941,
+      0.120817,
+      0.120817,
+      1
+    ],
+    "secondary_color": [
+      0.99215686,
+      0.19607843,
+      0.5686275,
+      1
+    ],
+    "primary_metallic": 0.286,
+    "primary_smoothness": 0.532,
+    "secondary_metallic": 0.294,
+    "secondary_smoothness": 0.29,
+    "cms_id": "colour_generic_016",
+    "item_id": "Colour_016",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "ECD2B5",
+    "secondary_color_hex": "CC5650",
+    "primary_color": [
+      0.9245283,
+      0.82480717,
+      0.71084017,
+      1
+    ],
+    "secondary_color": [
+      0.8018868,
+      0.33806702,
+      0.31394622,
+      1
+    ],
+    "primary_metallic": 0.363,
+    "primary_smoothness": 0.19,
+    "secondary_metallic": 0.351,
+    "secondary_smoothness": 0.22,
+    "cms_id": "colour_generic_017",
+    "item_id": "Colour_017",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "784341",
+    "secondary_color_hex": "5DCECF",
+    "primary_color": [
+      0.4716981,
+      0.2639674,
+      0.25587398,
+      1
+    ],
+    "secondary_color": [
+      0.36356357,
+      0.8069364,
+      0.8113208,
+      1
+    ],
+    "primary_metallic": 0.374,
+    "primary_smoothness": 0.445,
+    "secondary_metallic": 0.463,
+    "secondary_smoothness": 0.29,
+    "cms_id": "colour_generic_018",
+    "item_id": "Colour_018",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "4CF16A",
+    "secondary_color_hex": "EC23FF",
+    "primary_color": [
+      0.2980392,
+      0.94509804,
+      0.41686955,
+      1
+    ],
+    "secondary_color": [
+      0.92454046,
+      0.13679248,
+      1,
+      1
+    ],
+    "primary_metallic": 0.428,
+    "primary_smoothness": 0.19,
+    "secondary_metallic": 0.363,
+    "secondary_smoothness": 0.327,
+    "cms_id": "colour_generic_019",
+    "item_id": "Colour_019",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "3492FF",
+    "secondary_color_hex": "FFA810",
+    "primary_color": [
+      0.2028302,
+      0.5718752,
+      1,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.6595606,
+      0.062745094,
+      1
+    ],
+    "primary_metallic": 0.398,
+    "primary_smoothness": 0.26,
+    "secondary_metallic": 0.675,
+    "secondary_smoothness": 0.482,
+    "cms_id": "colour_generic_020",
+    "item_id": "Colour_020",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "3E2B4B",
+    "secondary_color_hex": "FF75C1",
+    "primary_color": [
+      0.2433428,
+      0.16967781,
+      0.2924528,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.4575472,
+      0.7573236,
+      1
+    ],
+    "primary_metallic": 0.351,
+    "primary_smoothness": 0.18,
+    "secondary_metallic": 0.369,
+    "secondary_smoothness": 0.489,
+    "cms_id": "colour_generic_021",
+    "item_id": "Colour_021",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "29262E",
+    "secondary_color_hex": "B3FF42",
+    "primary_color": [
+      0.16047527,
+      0.14796191,
+      0.1792453,
+      1
+    ],
+    "secondary_color": [
+      0.70069975,
+      1,
+      0.2588235,
+      1
+    ],
+    "primary_metallic": 0.428,
+    "primary_smoothness": 0.292,
+    "secondary_metallic": 0.66,
+    "secondary_smoothness": 0.38,
+    "cms_id": "colour_generic_022",
+    "item_id": "Colour_022",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "08E8FD",
+    "secondary_color_hex": "28222E",
+    "primary_color": [
+      0.03137256,
+      0.9102125,
+      0.99215686,
+      1
+    ],
+    "secondary_color": [
+      0.15683964,
+      0.13443397,
+      0.1792453,
+      1
+    ],
+    "primary_metallic": 0.428,
+    "primary_smoothness": 0.18,
+    "secondary_metallic": 0.354,
+    "secondary_smoothness": 0.487,
+    "cms_id": "colour_generic_023",
+    "item_id": "Colour_023",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "1E69DD",
+    "secondary_color_hex": "FA374C",
+    "primary_color": [
+      0.118725546,
+      0.41134852,
+      0.8679245,
+      1
+    ],
+    "secondary_color": [
+      0.98039216,
+      0.21568625,
+      0.29856786,
+      1
+    ],
+    "primary_metallic": 0.351,
+    "primary_smoothness": 0.18,
+    "secondary_metallic": 0.233,
+    "secondary_smoothness": 0.357,
+    "cms_id": "colour_generic_028",
+    "item_id": "Colour_028",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "01A669",
+    "secondary_color_hex": "FF5404",
+    "primary_color": [
+      0.003070495,
+      0.6509434,
+      0.41083428,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.32909977,
+      0.015686274,
+      1
+    ],
+    "primary_metallic": 0.398,
+    "primary_smoothness": 0.248,
+    "secondary_metallic": 0.41,
+    "secondary_smoothness": 0.363,
+    "cms_id": "colour_generic_029",
+    "item_id": "Colour_029",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F5F2DF",
+    "secondary_color_hex": "FF8F00",
+    "primary_color": [
+      0.9622642,
+      0.94789076,
+      0.87602353,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.5588887,
+      0,
+      1
+    ],
+    "primary_metallic": 0.304,
+    "primary_smoothness": 0.28,
+    "secondary_metallic": 0.628,
+    "secondary_smoothness": 0.487,
+    "cms_id": "colour_generic_030",
+    "item_id": "Colour_030",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "111724",
+    "secondary_color_hex": "133067",
+    "primary_color": [
+      0.066082224,
+      0.089653224,
+      0.14150941,
+      1
+    ],
+    "secondary_color": [
+      0.074626215,
+      0.18711348,
+      0.4056604,
+      1
+    ],
+    "primary_metallic": 0.256,
+    "primary_smoothness": 0.221,
+    "secondary_metallic": 0.363,
+    "secondary_smoothness": 0.428,
+    "cms_id": "colour_generic_031",
+    "item_id": "Colour_031",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "4F1C2D",
+    "secondary_color_hex": "FF4A28",
+    "primary_color": [
+      0.31132078,
+      0.110137075,
+      0.17719834,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.28950202,
+      0.15566039,
+      1
+    ],
+    "primary_metallic": 0.387,
+    "primary_smoothness": 0.18,
+    "secondary_metallic": 0.433,
+    "secondary_smoothness": 0.416,
+    "cms_id": "colour_generic_032",
+    "item_id": "Colour_032",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "71F3CA",
+    "secondary_color_hex": "FFBDE8",
+    "primary_color": [
+      0.4431373,
+      0.9529412,
+      0.7939899,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.7411765,
+      0.9095123,
+      1
+    ],
+    "primary_metallic": 0.398,
+    "primary_smoothness": 0.292,
+    "secondary_metallic": 0.392,
+    "secondary_smoothness": 0.197,
+    "cms_id": "colour_generic_033",
+    "item_id": "Colour_033",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "3EA4CA",
+    "secondary_color_hex": "1F3E59",
+    "primary_color": [
+      0.24313726,
+      0.6431373,
+      0.7921569,
+      1
+    ],
+    "secondary_color": [
+      0.12019401,
+      0.24118316,
+      0.3490566,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.18,
+    "secondary_metallic": 0.511,
+    "secondary_smoothness": 0.431,
+    "cms_id": "colour_generic_034",
+    "item_id": "Colour_034",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "138C37",
+    "secondary_color_hex": "FA870F",
+    "primary_color": [
+      0.07484871,
+      0.5471698,
+      0.21750648,
+      1
+    ],
+    "secondary_color": [
+      0.9811321,
+      0.5282654,
+      0.06016379,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.445,
+    "secondary_metallic": 0.679,
+    "secondary_smoothness": 0.635,
+    "cms_id": "colour_generic_035",
+    "item_id": "Colour_035",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "195498",
+    "secondary_color_hex": "FFC51B",
+    "primary_color": [
+      0.09812209,
+      0.32771525,
+      0.5943396,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.7725491,
+      0.10588236,
+      1
+    ],
+    "primary_metallic": 0.591,
+    "primary_smoothness": 0.306,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "colour_generic_036",
+    "item_id": "Colour_036",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "1B1726",
+    "secondary_color_hex": "66727D",
+    "primary_color": [
+      0.10498003,
+      0.091847636,
+      0.1509434,
+      1
+    ],
+    "secondary_color": [
+      0.40032038,
+      0.44809753,
+      0.49056602,
+      1
+    ],
+    "primary_metallic": 0.386,
+    "primary_smoothness": 0.18,
+    "secondary_metallic": 0.956,
+    "secondary_smoothness": 0.489,
+    "cms_id": "colour_generic_037",
+    "item_id": "Colour_037",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "A09BCC",
+    "secondary_color_hex": "BAB5D6",
+    "primary_color": [
+      0.6270855,
+      0.60784316,
+      0.8,
+      1
+    ],
+    "secondary_color": [
+      0.72927284,
+      0.70980394,
+      0.8392157,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.18,
+    "secondary_metallic": 0.587,
+    "secondary_smoothness": 0.546,
+    "cms_id": "colour_generic_038",
+    "item_id": "Colour_038",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "D1176D",
+    "secondary_color_hex": "18C8C8",
+    "primary_color": [
+      0.8207547,
+      0.08904416,
+      0.4283881,
+      1
+    ],
+    "secondary_color": [
+      0.09233712,
+      0.7830189,
+      0.7830189,
+      1
+    ],
+    "primary_metallic": 0.433,
+    "primary_smoothness": 0.274,
+    "secondary_metallic": 0.481,
+    "secondary_smoothness": 0.398,
+    "cms_id": "colour_generic_039",
+    "item_id": "Colour_039",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF820D",
+    "secondary_color_hex": "F5DDB1",
+    "primary_color": [
+      1,
+      0.50959665,
+      0.051886797,
+      1
+    ],
+    "secondary_color": [
+      0.9622642,
+      0.8654004,
+      0.6944642,
+      1
+    ],
+    "primary_metallic": 0.256,
+    "primary_smoothness": 0.215,
+    "secondary_metallic": 0.304,
+    "secondary_smoothness": 0.297,
+    "cms_id": "colour_generic_040",
+    "item_id": "Colour_040",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "3BCA34",
+    "secondary_color_hex": "A6FA42",
+    "primary_color": [
+      0.22987315,
+      0.7924528,
+      0.20558919,
+      1
+    ],
+    "secondary_color": [
+      0.6522225,
+      0.98039216,
+      0.25882357,
+      1
+    ],
+    "primary_metallic": 0.515,
+    "primary_smoothness": 0.387,
+    "secondary_metallic": 0.518,
+    "secondary_smoothness": 0.394,
+    "cms_id": "colour_generic_041",
+    "item_id": "Colour_041",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "ECDE1C",
+    "secondary_color_hex": "1696F5",
+    "primary_color": [
+      0.9245283,
+      0.8709851,
+      0.10902455,
+      1
+    ],
+    "secondary_color": [
+      0.086240634,
+      0.58789545,
+      0.9622642,
+      1
+    ],
+    "primary_metallic": 0.241,
+    "primary_smoothness": 0.31,
+    "secondary_metallic": 0.251,
+    "secondary_smoothness": 0.31,
+    "cms_id": "colour_generic_042",
+    "item_id": "Colour_042",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "BC30E9",
+    "secondary_color_hex": "11BCBA",
+    "primary_color": [
+      0.7372549,
+      0.18823531,
+      0.91372555,
+      1
+    ],
+    "secondary_color": [
+      0.06594872,
+      0.735849,
+      0.7292895,
+      1
+    ],
+    "primary_metallic": 0.27,
+    "primary_smoothness": 0.333,
+    "secondary_metallic": 0.255,
+    "secondary_smoothness": 0.339,
+    "cms_id": "colour_generic_043",
+    "item_id": "Colour_043",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "32AFF8",
+    "secondary_color_hex": "EEEEEC",
+    "primary_color": [
+      0.19607843,
+      0.6862745,
+      0.972549,
+      1
+    ],
+    "secondary_color": [
+      0.93333334,
+      0.93333334,
+      0.9254902,
+      1
+    ],
+    "primary_metallic": 0.423,
+    "primary_smoothness": 0.18,
+    "secondary_metallic": 0.131,
+    "secondary_smoothness": 0.321,
+    "cms_id": "colour_generic_044",
+    "item_id": "Colour_044",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFB601",
+    "secondary_color_hex": "EEEEEC",
+    "primary_color": [
+      1,
+      0.71425545,
+      0.0047169924,
+      1
+    ],
+    "secondary_color": [
+      0.93333334,
+      0.93333334,
+      0.9254902,
+      1
+    ],
+    "primary_metallic": 0.374,
+    "primary_smoothness": 0.209,
+    "secondary_metallic": 0.131,
+    "secondary_smoothness": 0.292,
+    "cms_id": "colour_generic_045",
+    "item_id": "Colour_045",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FA2C42",
+    "secondary_color_hex": "EEEEEC",
+    "primary_color": [
+      0.98039216,
+      0.17254902,
+      0.25834367,
+      1
+    ],
+    "secondary_color": [
+      0.93333334,
+      0.93333334,
+      0.9254902,
+      1
+    ],
+    "primary_metallic": 0.423,
+    "primary_smoothness": 0.255,
+    "secondary_metallic": 0.131,
+    "secondary_smoothness": 0.321,
+    "cms_id": "colour_generic_046",
+    "item_id": "Colour_046",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "32E900",
+    "secondary_color_hex": "EEEEEC",
+    "primary_color": [
+      0.19672866,
+      0.9137255,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.93333334,
+      0.93333334,
+      0.9254902,
+      1
+    ],
+    "primary_metallic": 0.423,
+    "primary_smoothness": 0.18,
+    "secondary_metallic": 0.131,
+    "secondary_smoothness": 0.321,
+    "cms_id": "colour_generic_047",
+    "item_id": "Colour_047",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "4D2C25",
+    "secondary_color_hex": "FFCF00",
+    "primary_color": [
+      0.3018868,
+      0.17136477,
+      0.14667143,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.8107188,
+      0,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.256,
+    "secondary_metallic": 0.234,
+    "secondary_smoothness": 0.487,
+    "cms_id": "colour_generic_048",
+    "item_id": "Colour_048",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "D6765E",
+    "secondary_color_hex": "985341",
+    "primary_color": [
+      0.8396226,
+      0.46258456,
+      0.368325,
+      1
+    ],
+    "secondary_color": [
+      0.5943396,
+      0.3247015,
+      0.25511748,
+      1
+    ],
+    "primary_metallic": 0.35,
+    "primary_smoothness": 0.285,
+    "secondary_metallic": 0.321,
+    "secondary_smoothness": 0.38,
+    "cms_id": "colour_generic_049",
+    "item_id": "Colour_049",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "82454C",
+    "secondary_color_hex": "4F2C30",
+    "primary_color": [
+      0.509434,
+      0.27153793,
+      0.2967693,
+      1
+    ],
+    "secondary_color": [
+      0.31132078,
+      0.17181383,
+      0.18689565,
+      1
+    ],
+    "primary_metallic": 0.54,
+    "primary_smoothness": 0.18,
+    "secondary_metallic": 0.54,
+    "secondary_smoothness": 0.445,
+    "cms_id": "colour_generic_050",
+    "item_id": "Colour_050",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FCD5FF",
+    "secondary_color_hex": "267AE7",
+    "primary_color": [
+      0.98754,
+      0.8349056,
+      1,
+      1
+    ],
+    "secondary_color": [
+      0.14951938,
+      0.47685748,
+      0.9056604,
+      1
+    ],
+    "primary_metallic": 0.463,
+    "primary_smoothness": 0.18,
+    "secondary_metallic": 0.358,
+    "secondary_smoothness": 0.457,
+    "cms_id": "colour_generic_051",
+    "item_id": "Colour_051",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FDD3F6",
+    "secondary_color_hex": "FF1C9B",
+    "primary_color": [
+      0.990566,
+      0.82702917,
+      0.9656197,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.109803915,
+      0.60964996,
+      1
+    ],
+    "primary_metallic": 0.304,
+    "primary_smoothness": 0.156,
+    "secondary_metallic": 0.409,
+    "secondary_smoothness": 0.46,
+    "cms_id": "colour_generic_052",
+    "item_id": "Colour_052",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "B3FF81",
+    "secondary_color_hex": "00CF76",
+    "primary_color": [
+      0.7013603,
+      1,
+      0.504717,
+      1
+    ],
+    "secondary_color": [
+      0,
+      0.8117647,
+      0.46136847,
+      1
+    ],
+    "primary_metallic": 0.41,
+    "primary_smoothness": 0.31,
+    "secondary_metallic": 0.304,
+    "secondary_smoothness": 0.433,
+    "cms_id": "colour_generic_053",
+    "item_id": "Colour_053",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "CEA1F5",
+    "secondary_color_hex": "3DDBFF",
+    "primary_color": [
+      0.8081498,
+      0.6309185,
+      0.9622642,
+      1
+    ],
+    "secondary_color": [
+      0.24056602,
+      0.8587986,
+      1,
+      1
+    ],
+    "primary_metallic": 0.416,
+    "primary_smoothness": 0.328,
+    "secondary_metallic": 0.431,
+    "secondary_smoothness": 0.343,
+    "cms_id": "colour_generic_054",
+    "item_id": "Colour_054",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF9992",
+    "secondary_color_hex": "FF6481",
+    "primary_color": [
+      1,
+      0.60013306,
+      0.5707547,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.3915094,
+      0.50403863,
+      1
+    ],
+    "primary_metallic": 0.204,
+    "primary_smoothness": 0.416,
+    "secondary_metallic": 0.197,
+    "secondary_smoothness": 0.438,
+    "cms_id": "colour_generic_055",
+    "item_id": "Colour_055",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF8FC7",
+    "secondary_color_hex": "F1EEEB",
+    "primary_color": [
+      1,
+      0.5613208,
+      0.7806604,
+      1
+    ],
+    "secondary_color": [
+      0.9433962,
+      0.93227124,
+      0.9211463,
+      1
+    ],
+    "primary_metallic": 0.227,
+    "primary_smoothness": 0.268,
+    "secondary_metallic": 0.309,
+    "secondary_smoothness": 0.297,
+    "cms_id": "colour_generic_056",
+    "item_id": "Colour_056",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "5DFFFD",
+    "secondary_color_hex": "FF963D",
+    "primary_color": [
+      0.36320752,
+      1,
+      0.9939353,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.58848405,
+      0.24056602,
+      1
+    ],
+    "primary_metallic": 0.528,
+    "primary_smoothness": 0.339,
+    "secondary_metallic": 0.298,
+    "secondary_smoothness": 0.375,
+    "cms_id": "colour_generic_057",
+    "item_id": "Colour_057",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "291D1F",
+    "secondary_color_hex": "FF5400",
+    "primary_color": [
+      0.16037738,
+      0.11271807,
+      0.123344935,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.33053565,
+      0,
+      1
+    ],
+    "primary_metallic": 0.131,
+    "primary_smoothness": 0.144,
+    "secondary_metallic": 0.717,
+    "secondary_smoothness": 0.723,
+    "cms_id": "colour_generic_058",
+    "item_id": "Colour_058",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "6A6E6F",
+    "secondary_color_hex": "B1B7B7",
+    "primary_color": [
+      0.41553935,
+      0.4302777,
+      0.4339623,
+      1
+    ],
+    "secondary_color": [
+      0.6933073,
+      0.7169812,
+      0.7169812,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "colour_generic_059",
+    "item_id": "Colour_059",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FAF7F7",
+    "secondary_color_hex": "E9DBDB",
+    "primary_color": [
+      0.9811321,
+      0.96724814,
+      0.96724814,
+      1
+    ],
+    "secondary_color": [
+      0.9150943,
+      0.85898006,
+      0.85898006,
+      1
+    ],
+    "primary_metallic": 0.029,
+    "primary_smoothness": 0.022,
+    "secondary_metallic": 0.268,
+    "secondary_smoothness": 0.38,
+    "cms_id": "colour_generic_060",
+    "item_id": "Colour_060",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "A60AA6",
+    "secondary_color_hex": "F6E901",
+    "primary_color": [
+      0.6514058,
+      0.038204376,
+      0.6514058,
+      1
+    ],
+    "secondary_color": [
+      0.9646866,
+      0.913099,
+      0.002124689,
+      1
+    ],
+    "primary_metallic": 0.173,
+    "primary_smoothness": 0.416,
+    "secondary_metallic": 0.164,
+    "secondary_smoothness": 0.422,
+    "cms_id": "colour_generic_061",
+    "item_id": "Colour_061",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "A60AA6",
+    "secondary_color_hex": "F427F4",
+    "primary_color": [
+      0.6514058,
+      0.038204376,
+      0.6514058,
+      1
+    ],
+    "secondary_color": [
+      0.9559735,
+      0.15292618,
+      0.9559735,
+      1
+    ],
+    "primary_metallic": 0.112,
+    "primary_smoothness": 0.293,
+    "secondary_metallic": 0.239,
+    "secondary_smoothness": 0.444,
+    "cms_id": "colour_generic_062",
+    "item_id": "Colour_062",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "D6D6D2",
+    "secondary_color_hex": "010205",
+    "primary_color": [
+      0.83879924,
+      0.83879924,
+      0.822786,
+      1
+    ],
+    "secondary_color": [
+      0.0033465356,
+      0.009134057,
+      0.020288562,
+      1
+    ],
+    "primary_metallic": 0.112,
+    "primary_smoothness": 0.402,
+    "secondary_metallic": 0.29,
+    "secondary_smoothness": 0.438,
+    "cms_id": "colour_generic_063",
+    "item_id": "Colour_063",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "515D69",
+    "secondary_color_hex": "F68011",
+    "primary_color": [
+      0.31854683,
+      0.3662527,
+      0.4125427,
+      1
+    ],
+    "secondary_color": [
+      0.9646866,
+      0.5028866,
+      0.06662595,
+      1
+    ],
+    "primary_metallic": 0.674,
+    "primary_smoothness": 0.469,
+    "secondary_metallic": 0.167,
+    "secondary_smoothness": 0.354,
+    "cms_id": "colour_generic_064",
+    "item_id": "Colour_064",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FA5F0D",
+    "secondary_color_hex": "0C0916",
+    "primary_color": [
+      0.98225087,
+      0.37123778,
+      0.051269468,
+      1
+    ],
+    "secondary_color": [
+      0.045186214,
+      0.035601325,
+      0.084376216,
+      1
+    ],
+    "primary_metallic": 0.39,
+    "primary_smoothness": 0.541,
+    "secondary_metallic": 0.245,
+    "secondary_smoothness": 0.257,
+    "cms_id": "colour_generic_065",
+    "item_id": "Colour_065",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "010205",
+    "secondary_color_hex": "4CEFFF",
+    "primary_color": [
+      0.0033465356,
+      0.009134057,
+      0.020288562,
+      1
+    ],
+    "secondary_color": [
+      0.29613832,
+      0.9386859,
+      1,
+      1
+    ],
+    "primary_metallic": 0.595,
+    "primary_smoothness": 0.354,
+    "secondary_metallic": 0.22,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_generic_066",
+    "item_id": "Colour_066",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "BA050C",
+    "secondary_color_hex": "FF8E00",
+    "primary_color": [
+      0.730461,
+      0.020288562,
+      0.045186214,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.5583406,
+      0,
+      1
+    ],
+    "primary_metallic": 0.173,
+    "primary_smoothness": 0.185,
+    "secondary_metallic": 0.63,
+    "secondary_smoothness": 0.487,
+    "cms_id": "colour_generic_067",
+    "item_id": "Colour_067",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FD7D01",
+    "secondary_color_hex": "0957F4",
+    "primary_color": [
+      0.9911022,
+      0.4910209,
+      0.005181517,
+      1
+    ],
+    "secondary_color": [
+      0.03433981,
+      0.34191445,
+      0.9559735,
+      1
+    ],
+    "primary_metallic": 0.029,
+    "primary_smoothness": 0.022,
+    "secondary_metallic": 0.268,
+    "secondary_smoothness": 0.38,
+    "cms_id": "colour_generic_068",
+    "item_id": "Colour_068",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "DE6C2B",
+    "secondary_color_hex": "13AF6C",
+    "primary_color": [
+      0.87136734,
+      0.42326775,
+      0.16826946,
+      1
+    ],
+    "secondary_color": [
+      0.07421358,
+      0.68668544,
+      0.42326775,
+      1
+    ],
+    "primary_metallic": 0.469,
+    "primary_smoothness": 0.469,
+    "secondary_metallic": 0.293,
+    "secondary_smoothness": 0.3,
+    "cms_id": "colour_generic_069",
+    "item_id": "Colour_069",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F60814",
+    "secondary_color_hex": "AF070C",
+    "primary_color": [
+      0.9646866,
+      0.033104774,
+      0.07818743,
+      1
+    ],
+    "secondary_color": [
+      0.68668544,
+      0.027320892,
+      0.045186214,
+      1
+    ],
+    "primary_metallic": 0.197,
+    "primary_smoothness": 0.402,
+    "secondary_metallic": 0.215,
+    "secondary_smoothness": 0.191,
+    "cms_id": "colour_generic_070",
+    "item_id": "Colour_070",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "00F286",
+    "secondary_color_hex": "FF27F8",
+    "primary_color": [
+      0,
+      0.9473069,
+      0.52711535,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.15292618,
+      0.9734455,
+      1
+    ],
+    "primary_metallic": 0.354,
+    "primary_smoothness": 0.432,
+    "secondary_metallic": 0.354,
+    "secondary_smoothness": 0.426,
+    "cms_id": "colour_generic_071",
+    "item_id": "Colour_071",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFDF3B",
+    "secondary_color_hex": "FF27F8",
+    "primary_color": [
+      1.1353015,
+      0.87376606,
+      0.23181549,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.15292618,
+      0.9734455,
+      1
+    ],
+    "primary_metallic": 0.217,
+    "primary_smoothness": 0.438,
+    "secondary_metallic": 0.354,
+    "secondary_smoothness": 0.426,
+    "cms_id": "colour_generic_072",
+    "item_id": "Colour_072",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "BAFFFF",
+    "secondary_color_hex": "086DEF",
+    "primary_color": [
+      0.73111033,
+      1.0699176,
+      1.1353015,
+      1
+    ],
+    "secondary_color": [
+      0.03189604,
+      0.42869055,
+      0.9386859,
+      1
+    ],
+    "primary_metallic": 0.498,
+    "primary_smoothness": 0.396,
+    "secondary_metallic": 0.354,
+    "secondary_smoothness": 0.426,
+    "cms_id": "colour_generic_073",
+    "item_id": "Colour_073",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "CA3A12",
+    "secondary_color_hex": "A30A00",
+    "primary_color": [
+      0.7924528,
+      0.22938462,
+      0.0710217,
+      1
+    ],
+    "secondary_color": [
+      0.6392157,
+      0.039969165,
+      0,
+      1
+    ],
+    "primary_metallic": 0.187,
+    "primary_smoothness": 0.283,
+    "secondary_metallic": 0.181,
+    "secondary_smoothness": 0.342,
+    "cms_id": "colour_generic_074",
+    "item_id": "Colour_074",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFA314",
+    "secondary_color_hex": "FA390D",
+    "primary_color": [
+      1.2552952,
+      0.6407952,
+      0.07697568,
+      1
+    ],
+    "secondary_color": [
+      0.9811321,
+      0.22236091,
+      0.0509078,
+      1
+    ],
+    "primary_metallic": 0.241,
+    "primary_smoothness": 0.324,
+    "secondary_metallic": 0.247,
+    "secondary_smoothness": 0.444,
+    "cms_id": "colour_generic_075",
+    "item_id": "Colour_075",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "DD002B",
+    "secondary_color_hex": "FF007B",
+    "primary_color": [
+      0.8666667,
+      0,
+      0.16913033,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0,
+      0.4828682,
+      1
+    ],
+    "primary_metallic": 0.306,
+    "primary_smoothness": 0.324,
+    "secondary_metallic": 0.39,
+    "secondary_smoothness": 0.438,
+    "cms_id": "colour_generic_076",
+    "item_id": "Colour_076",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "67FD3D",
+    "secondary_color_hex": "FA6C29",
+    "primary_color": [
+      0.40197787,
+      0.9911022,
+      0.23839766,
+      1
+    ],
+    "secondary_color": [
+      0.9811321,
+      0.4254073,
+      0.16197933,
+      1
+    ],
+    "primary_metallic": 0.306,
+    "primary_smoothness": 0.324,
+    "secondary_metallic": 0.354,
+    "secondary_smoothness": 0.498,
+    "cms_id": "colour_generic_077",
+    "item_id": "Colour_077",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "E7D0B8",
+    "secondary_color_hex": "DC2BED",
+    "primary_color": [
+      0.90466136,
+      0.8148468,
+      0.72305536,
+      1
+    ],
+    "secondary_color": [
+      0.8631574,
+      0.16826946,
+      0.93011117,
+      1
+    ],
+    "primary_metallic": 0.169,
+    "primary_smoothness": 0.139,
+    "secondary_metallic": 0.318,
+    "secondary_smoothness": 0.516,
+    "cms_id": "colour_generic_078",
+    "item_id": "Colour_078",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "01FF8E",
+    "secondary_color_hex": "DDFF1D",
+    "primary_color": [
+      0.0047214497,
+      1.000945,
+      0.5575994,
+      1
+    ],
+    "secondary_color": [
+      0.86782205,
+      1.1353015,
+      0.112935744,
+      1
+    ],
+    "primary_metallic": 0.288,
+    "primary_smoothness": 0.42,
+    "secondary_metallic": 0.33,
+    "secondary_smoothness": 0.432,
+    "cms_id": "colour_generic_079",
+    "item_id": "Colour_079",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F6EB4D",
+    "secondary_color_hex": "00A6FD",
+    "primary_color": [
+      0.9646866,
+      0.92158204,
+      0.30054384,
+      1
+    ],
+    "secondary_color": [
+      0,
+      0.6514058,
+      0.9911022,
+      1
+    ],
+    "primary_metallic": 0.342,
+    "primary_smoothness": 0.42,
+    "secondary_metallic": 0.33,
+    "secondary_smoothness": 0.426,
+    "cms_id": "colour_generic_080",
+    "item_id": "Colour_080",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F4FFD2",
+    "secondary_color_hex": "8BF879",
+    "primary_color": [
+      0.9559735,
+      1,
+      0.822786,
+      1
+    ],
+    "secondary_color": [
+      0.5457247,
+      0.9734455,
+      0.47353154,
+      1
+    ],
+    "primary_metallic": 0.271,
+    "primary_smoothness": 0.271,
+    "secondary_metallic": 0.516,
+    "secondary_smoothness": 0.45,
+    "cms_id": "colour_generic_081",
+    "item_id": "Colour_081",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "541805",
+    "secondary_color_hex": "FF27F8",
+    "primary_color": [
+      0.3301887,
+      0.09379281,
+      0.02024743,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.15292618,
+      0.9734455,
+      1
+    ],
+    "primary_metallic": 0.312,
+    "primary_smoothness": 0.564,
+    "secondary_metallic": 0.211,
+    "secondary_smoothness": 0.241,
+    "cms_id": "colour_generic_082",
+    "item_id": "Colour_082",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "6D0A29",
+    "secondary_color_hex": "6DA6CE",
+    "primary_color": [
+      0.42869055,
+      0.039546248,
+      0.16202943,
+      1
+    ],
+    "secondary_color": [
+      0.42869055,
+      0.6514058,
+      0.8069525,
+      1
+    ],
+    "primary_metallic": 0.229,
+    "primary_smoothness": 0.396,
+    "secondary_metallic": 0.241,
+    "secondary_smoothness": 0.39,
+    "cms_id": "colour_generic_083",
+    "item_id": "Colour_083",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "260752",
+    "secondary_color_hex": "FFFF4C",
+    "primary_color": [
+      0.14901961,
+      0.028746877,
+      0.3207547,
+      1
+    ],
+    "secondary_color": [
+      1.4980392,
+      1.1294118,
+      0.29803923,
+      1
+    ],
+    "primary_metallic": 0.229,
+    "primary_smoothness": 0.396,
+    "secondary_metallic": 0.241,
+    "secondary_smoothness": 0.39,
+    "cms_id": "colour_generic_084",
+    "item_id": "Colour_084",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "A4EFFF",
+    "secondary_color_hex": "7B15D4",
+    "primary_color": [
+      0.6444799,
+      0.9386859,
+      1,
+      1
+    ],
+    "secondary_color": [
+      0.48170993,
+      0.08223567,
+      0.8301887,
+      1
+    ],
+    "primary_metallic": 0.366,
+    "primary_smoothness": 0.354,
+    "secondary_metallic": 0.157,
+    "secondary_smoothness": 0.181,
+    "cms_id": "colour_generic_085",
+    "item_id": "Colour_085",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "020204",
+    "secondary_color_hex": "FFFF00",
+    "primary_color": [
+      0.009721218,
+      0.0074990317,
+      0.015996292,
+      1
+    ],
+    "secondary_color": [
+      2.79544,
+      2.5466313,
+      0,
+      1
+    ],
+    "primary_metallic": 0.139,
+    "primary_smoothness": 0.516,
+    "secondary_metallic": 0.146,
+    "secondary_smoothness": 0.462,
+    "cms_id": "colour_s4_086",
+    "item_id": "Colour_086",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "020204",
+    "secondary_color_hex": "00FF4E",
+    "primary_color": [
+      0.009721218,
+      0.0074990317,
+      0.015996292,
+      1
+    ],
+    "secondary_color": [
+      0,
+      2.79544,
+      0.30735207,
+      1
+    ],
+    "primary_metallic": 0.139,
+    "primary_smoothness": 0.516,
+    "secondary_metallic": 0.146,
+    "secondary_smoothness": 0.462,
+    "cms_id": "colour_s4_087",
+    "item_id": "Colour_087",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "020204",
+    "secondary_color_hex": "FF1488",
+    "primary_color": [
+      0.009721218,
+      0.0074990317,
+      0.015996292,
+      1
+    ],
+    "secondary_color": [
+      2.9960785,
+      0.078431375,
+      0.53333336,
+      1
+    ],
+    "primary_metallic": 0.139,
+    "primary_smoothness": 0.516,
+    "secondary_metallic": 0.146,
+    "secondary_smoothness": 0.462,
+    "cms_id": "colour_s4_088",
+    "item_id": "Colour_088",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "020204",
+    "secondary_color_hex": "FFA300",
+    "primary_color": [
+      0.009721218,
+      0.0074990317,
+      0.015996292,
+      1
+    ],
+    "secondary_color": [
+      3.6886053,
+      0.63729835,
+      0,
+      1
+    ],
+    "primary_metallic": 0.139,
+    "primary_smoothness": 0.516,
+    "secondary_metallic": 0.146,
+    "secondary_smoothness": 0.462,
+    "cms_id": "colour_s4_089",
+    "item_id": "Colour_089",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "020204",
+    "secondary_color_hex": "FF00FF",
+    "primary_color": [
+      0.009721218,
+      0.0074990317,
+      0.015996292,
+      1
+    ],
+    "secondary_color": [
+      1.3611305,
+      0,
+      1.39772,
+      1
+    ],
+    "primary_metallic": 0.139,
+    "primary_smoothness": 0.516,
+    "secondary_metallic": 0.146,
+    "secondary_smoothness": 0.462,
+    "cms_id": "colour_s4_090",
+    "item_id": "Colour_090",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "020204",
+    "secondary_color_hex": "00FFFF",
+    "primary_color": [
+      0.009721218,
+      0.0074990317,
+      0.015996292,
+      1
+    ],
+    "secondary_color": [
+      0,
+      1.6001186,
+      3.4339623,
+      1
+    ],
+    "primary_metallic": 0.139,
+    "primary_smoothness": 0.516,
+    "secondary_metallic": 0.146,
+    "secondary_smoothness": 0.462,
+    "cms_id": "colour_s4_091",
+    "item_id": "Colour_091",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "BB2AFF",
+    "secondary_color_hex": "FFFF52",
+    "primary_color": [
+      0.73206353,
+      0.16637807,
+      1.0592737,
+      1
+    ],
+    "secondary_color": [
+      1.4142135,
+      1.1868302,
+      0.32166424,
+      1
+    ],
+    "primary_metallic": 0.181,
+    "primary_smoothness": 0.181,
+    "secondary_metallic": 0.193,
+    "secondary_smoothness": 0.193,
+    "cms_id": "colour_s4_092",
+    "item_id": "Colour_092",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F1EFED",
+    "secondary_color_hex": "7796F9",
+    "primary_color": [
+      0.9433962,
+      0.93672127,
+      0.93004626,
+      1
+    ],
+    "secondary_color": [
+      0.4651389,
+      0.58872384,
+      0.97633123,
+      1
+    ],
+    "primary_metallic": 0.061,
+    "primary_smoothness": 0.701,
+    "secondary_metallic": 0.964,
+    "secondary_smoothness": 0.438,
+    "cms_id": "colour_s4_093",
+    "item_id": "Colour_093",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "00FFF0",
+    "secondary_color_hex": "CC44FF",
+    "primary_color": [
+      0,
+      1.4980392,
+      0.9411765,
+      1
+    ],
+    "secondary_color": [
+      0.79861474,
+      0.2662049,
+      1.3532083,
+      1
+    ],
+    "primary_metallic": 0.001,
+    "primary_smoothness": 0.097,
+    "secondary_metallic": 0.097,
+    "secondary_smoothness": 0.277,
+    "cms_id": "colour_s4_094",
+    "item_id": "Colour_094",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "8FEF2F",
+    "secondary_color_hex": "0C430E",
+    "primary_color": [
+      0.56005,
+      0.9366354,
+      0.18346466,
+      1
+    ],
+    "secondary_color": [
+      0.048593808,
+      0.26415092,
+      0.0541209,
+      1
+    ],
+    "primary_metallic": 0.522,
+    "primary_smoothness": 0.217,
+    "secondary_metallic": 0.504,
+    "secondary_smoothness": 0.199,
+    "cms_id": "colour_s4_095",
+    "item_id": "Colour_095",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "0046F4",
+    "secondary_color_hex": "FFFFFF",
+    "primary_color": [
+      0,
+      0.27628425,
+      0.95686275,
+      1
+    ],
+    "secondary_color": [
+      1.3041189,
+      1.2699797,
+      1.2358404,
+      1
+    ],
+    "primary_metallic": 0.247,
+    "primary_smoothness": 0.241,
+    "secondary_metallic": 0.265,
+    "secondary_smoothness": 0.247,
+    "cms_id": "colour_s4_096",
+    "item_id": "Colour_096",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "7796F9",
+    "secondary_color_hex": "00C2FF",
+    "primary_color": [
+      0.46666667,
+      0.5882353,
+      0.9764706,
+      1
+    ],
+    "secondary_color": [
+      0,
+      0.75950086,
+      2.9960785,
+      1
+    ],
+    "primary_metallic": 0.874,
+    "primary_smoothness": 0.558,
+    "secondary_metallic": 0.085,
+    "secondary_smoothness": 0.079,
+    "cms_id": "colour_s4_097",
+    "item_id": "Colour_097",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "7796F9",
+    "secondary_color_hex": "FF0A1F",
+    "primary_color": [
+      0.46666667,
+      0.5882353,
+      0.9764706,
+      1
+    ],
+    "secondary_color": [
+      2.6082377,
+      0.040967084,
+      0.12290125,
+      1
+    ],
+    "primary_metallic": 0.874,
+    "primary_smoothness": 0.558,
+    "secondary_metallic": 0.085,
+    "secondary_smoothness": 0.079,
+    "cms_id": "colour_s4_098",
+    "item_id": "Colour_098",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "22404D",
+    "secondary_color_hex": "C7FF8F",
+    "primary_color": [
+      0.13514099,
+      0.25226316,
+      0.30181488,
+      1
+    ],
+    "secondary_color": [
+      0.7816446,
+      2.026486,
+      0.55969614,
+      1
+    ],
+    "primary_metallic": 0.827,
+    "primary_smoothness": 0.312,
+    "secondary_metallic": 0.085,
+    "secondary_smoothness": 0.079,
+    "cms_id": "colour_s4_099",
+    "item_id": "Colour_099",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "4F0B49",
+    "secondary_color_hex": "00FFFF",
+    "primary_color": [
+      0.31132078,
+      0.04258634,
+      0.2857271,
+      1
+    ],
+    "secondary_color": [
+      0,
+      1.9965369,
+      2.1185474,
+      1
+    ],
+    "primary_metallic": 0.348,
+    "primary_smoothness": 0.468,
+    "secondary_metallic": 0.085,
+    "secondary_smoothness": 0.079,
+    "cms_id": "colour_s4_100",
+    "item_id": "Colour_100",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF1B13",
+    "secondary_color_hex": "FF9C19",
+    "primary_color": [
+      1,
+      0.10702311,
+      0.07421358,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.61049575,
+      0.09758736,
+      1
+    ],
+    "primary_metallic": 0.173,
+    "primary_smoothness": 0.416,
+    "secondary_metallic": 0.164,
+    "secondary_smoothness": 0.422,
+    "cms_id": "colour_s5_001",
+    "item_id": "Colour_101",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "002EA1",
+    "secondary_color_hex": "06DADE",
+    "primary_color": [
+      0.001214108,
+      0.1811643,
+      0.63075733,
+      1
+    ],
+    "secondary_color": [
+      0.025186857,
+      0.8549928,
+      0.87136734,
+      1
+    ],
+    "primary_metallic": 0.173,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0.164,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_s5_002",
+    "item_id": "Colour_102",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "268600",
+    "secondary_color_hex": "BFE74D",
+    "primary_color": [
+      0.14901961,
+      0.5254902,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.7498508,
+      0.9056604,
+      0.3033108,
+      1
+    ],
+    "primary_metallic": 0.173,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0.164,
+    "secondary_smoothness": 0.4,
+    "cms_id": "colour_s5_003",
+    "item_id": "Colour_103",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "EEA025",
+    "secondary_color_hex": "AF4915",
+    "primary_color": [
+      0.9339623,
+      0.628945,
+      0.14538093,
+      1
+    ],
+    "secondary_color": [
+      0.68668544,
+      0.2874409,
+      0.082282715,
+      1
+    ],
+    "primary_metallic": 0.173,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0.27,
+    "secondary_smoothness": 0.59,
+    "cms_id": "colour_s5_004",
+    "item_id": "Colour_104",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "C60C0D",
+    "secondary_color_hex": "E53129",
+    "primary_color": [
+      0.77582246,
+      0.046665095,
+      0.051269468,
+      1
+    ],
+    "secondary_color": [
+      0.89626956,
+      0.19120172,
+      0.16202943,
+      1
+    ],
+    "primary_metallic": 0.173,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0.27,
+    "secondary_smoothness": 0.19,
+    "cms_id": "colour_s5_005",
+    "item_id": "Colour_105",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "01E6FF",
+    "secondary_color_hex": "DB5D22",
+    "primary_color": [
+      0.005132615,
+      0.9000155,
+      1.0881118,
+      1
+    ],
+    "secondary_color": [
+      0.8603976,
+      0.36488065,
+      0.13514099,
+      1
+    ],
+    "primary_metallic": 0.52,
+    "primary_smoothness": 0.39,
+    "secondary_metallic": 0.38,
+    "secondary_smoothness": 0.38,
+    "cms_id": "colour_s5_006",
+    "item_id": "Colour_106",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFB103",
+    "secondary_color_hex": "8DB5BE",
+    "primary_color": [
+      1.216786,
+      0.6943962,
+      0.012741215,
+      1
+    ],
+    "secondary_color": [
+      0.5520116,
+      0.70837605,
+      0.7454045,
+      1
+    ],
+    "primary_metallic": 0.21,
+    "primary_smoothness": 0.25,
+    "secondary_metallic": 0.6,
+    "secondary_smoothness": 0.49,
+    "cms_id": "colour_s5_007",
+    "item_id": "Colour_107",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "731306",
+    "secondary_color_hex": "15D000",
+    "primary_color": [
+      0.4528302,
+      0.07539345,
+      0.023495909,
+      1
+    ],
+    "secondary_color": [
+      0.082282715,
+      0.8148468,
+      0,
+      1
+    ],
+    "primary_metallic": 0.26,
+    "primary_smoothness": 0.33,
+    "secondary_metallic": 0.62,
+    "secondary_smoothness": 0.49,
+    "cms_id": "colour_s5_008",
+    "item_id": "Colour_108",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF4E12",
+    "secondary_color_hex": "FFFF08",
+    "primary_color": [
+      1.0090526,
+      0.30631956,
+      0.072075196,
+      1
+    ],
+    "secondary_color": [
+      2.1185474,
+      1.0426359,
+      0.03327561,
+      1
+    ],
+    "primary_metallic": 0.32,
+    "primary_smoothness": 0.35,
+    "secondary_metallic": 0.15,
+    "secondary_smoothness": 0.15,
+    "cms_id": "colour_s5_009",
+    "item_id": "Colour_109",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "A1633E",
+    "secondary_color_hex": "12FFFF",
+    "primary_color": [
+      0.6320754,
+      0.38854048,
+      0.24150053,
+      1
+    ],
+    "secondary_color": [
+      0.07132784,
+      2.2349389,
+      2.270603,
+      1
+    ],
+    "primary_metallic": 0.32,
+    "primary_smoothness": 0.35,
+    "secondary_metallic": 0.15,
+    "secondary_smoothness": 0.15,
+    "cms_id": "colour_s5_010",
+    "item_id": "Colour_110",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "8DB5BE",
+    "secondary_color_hex": "058DE5",
+    "primary_color": [
+      0.5520116,
+      0.70837605,
+      0.7454045,
+      1
+    ],
+    "secondary_color": [
+      0.021137413,
+      0.5519291,
+      0.8962264,
+      1
+    ],
+    "primary_metallic": 0.6,
+    "primary_smoothness": 0.49,
+    "secondary_metallic": 0.15,
+    "secondary_smoothness": 0.15,
+    "cms_id": "colour_s5_011",
+    "item_id": "Colour_111",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF2A44",
+    "secondary_color_hex": "FF8123",
+    "primary_color": [
+      1.0592737,
+      0.16637807,
+      0.2662049,
+      1
+    ],
+    "secondary_color": [
+      1.319565,
+      0.5052389,
+      0.13671169,
+      1
+    ],
+    "primary_metallic": 0.24,
+    "primary_smoothness": 0.52,
+    "secondary_metallic": 0.15,
+    "secondary_smoothness": 0.52,
+    "cms_id": "colour_s5_012",
+    "item_id": "Colour_112",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF8804",
+    "secondary_color_hex": "FF3240",
+    "primary_color": [
+      1.4980392,
+      0.53333336,
+      0.015686275,
+      1
+    ],
+    "secondary_color": [
+      1.5275698,
+      0.194549,
+      0.24943852,
+      1
+    ],
+    "primary_metallic": 0.24,
+    "primary_smoothness": 0.26,
+    "secondary_metallic": 0.46,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_s5_013",
+    "item_id": "Colour_113",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFAF01",
+    "secondary_color_hex": "FF0F00",
+    "primary_color": [
+      1.1261748,
+      0.6847143,
+      0.0045046997,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.05951124,
+      0,
+      1
+    ],
+    "primary_metallic": 0.6,
+    "primary_smoothness": 0.51,
+    "secondary_metallic": 0.24,
+    "secondary_smoothness": 0.52,
+    "cms_id": "colour_s5_014",
+    "item_id": "Colour_114",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "058973",
+    "secondary_color_hex": "6BF481",
+    "primary_color": [
+      0.018018799,
+      0.5360592,
+      0.45046994,
+      1
+    ],
+    "secondary_color": [
+      0.41893706,
+      0.9549963,
+      0.5045263,
+      1
+    ],
+    "primary_metallic": 0.66,
+    "primary_smoothness": 0.51,
+    "secondary_metallic": 0.24,
+    "secondary_smoothness": 0.29,
+    "cms_id": "colour_s5_015",
+    "item_id": "Colour_115",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F18B43",
+    "secondary_color_hex": "B238C8",
+    "primary_color": [
+      0.9433962,
+      0.54427886,
+      0.26254895,
+      1
+    ],
+    "secondary_color": [
+      0.69681656,
+      0.21791564,
+      0.7830189,
+      1
+    ],
+    "primary_metallic": 0.23,
+    "primary_smoothness": 0.42,
+    "secondary_metallic": 0.21,
+    "secondary_smoothness": 0.41,
+    "cms_id": "colour_s5_016",
+    "item_id": "Colour_116",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "7422D2",
+    "secondary_color_hex": "FF242E",
+    "primary_color": [
+      0.45641106,
+      0.13286836,
+      0.822786,
+      1
+    ],
+    "secondary_color": [
+      1.107356,
+      0.14103118,
+      0.18058819,
+      1
+    ],
+    "primary_metallic": 0.23,
+    "primary_smoothness": 0.41,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.15,
+    "cms_id": "colour_s5_017",
+    "item_id": "Colour_117",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "EB5E14",
+    "secondary_color_hex": "84DD03",
+    "primary_color": [
+      0.9221513,
+      0.36692932,
+      0.07724828,
+      1
+    ],
+    "secondary_color": [
+      0.5180404,
+      0.8649023,
+      0.013514099,
+      1
+    ],
+    "primary_metallic": 0.13,
+    "primary_smoothness": 0.26,
+    "secondary_metallic": 0.28,
+    "secondary_smoothness": 0.59,
+    "cms_id": "colour_s5_018",
+    "item_id": "Colour_118",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "06DADE",
+    "secondary_color_hex": "FF0F00",
+    "primary_color": [
+      0.025186857,
+      0.8549928,
+      0.87136734,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.05951124,
+      0,
+      1
+    ],
+    "primary_metallic": 0.21,
+    "primary_smoothness": 0.43,
+    "secondary_metallic": 0.19,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_s5_019",
+    "item_id": "Colour_119",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FD3D44",
+    "secondary_color_hex": "FF7581",
+    "primary_color": [
+      0.990566,
+      0.23829652,
+      0.2677972,
+      1
+    ],
+    "secondary_color": [
+      1.4947188,
+      0.45828646,
+      0.506978,
+      1
+    ],
+    "primary_metallic": 0.21,
+    "primary_smoothness": 0.39,
+    "secondary_metallic": 0.3,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_s5_020",
+    "item_id": "Colour_120",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "A49390",
+    "secondary_color_hex": "0F0D22",
+    "primary_color": [
+      0.6415094,
+      0.5761372,
+      0.5628337,
+      1
+    ],
+    "secondary_color": [
+      0.06020581,
+      0.052331798,
+      0.13207549,
+      1
+    ],
+    "primary_metallic": 0.66,
+    "primary_smoothness": 0.529,
+    "secondary_metallic": 0.164,
+    "secondary_smoothness": 0.381,
+    "cms_id": "colour_event_dove_002",
+    "item_id": "Colour_121",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFD329",
+    "secondary_color_hex": "B03B32",
+    "primary_color": [
+      1,
+      0.82549024,
+      0.16037738,
+      1
+    ],
+    "secondary_color": [
+      0.6886792,
+      0.22990079,
+      0.19490923,
+      1
+    ],
+    "primary_metallic": 0.211,
+    "primary_smoothness": 0.289,
+    "secondary_metallic": 0.164,
+    "secondary_smoothness": 0.381,
+    "cms_id": "colour_event_dove_001",
+    "item_id": "Colour_122",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "3E0052",
+    "secondary_color_hex": "000000",
+    "primary_color": [
+      0.24405247,
+      0,
+      0.3207547,
+      1
+    ],
+    "secondary_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "primary_metallic": 0.265,
+    "primary_smoothness": 0.433,
+    "secondary_metallic": 0.075,
+    "secondary_smoothness": 0.275,
+    "cms_id": "colour_event_vulture_01",
+    "item_id": "Colour_Event_Vulture_01",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "0D4D12",
+    "secondary_color_hex": "FF8800",
+    "primary_color": [
+      0.049706575,
+      0.30054384,
+      0.07036011,
+      1
+    ],
+    "secondary_color": [
+      1.1353015,
+      0.5349588,
+      0,
+      1
+    ],
+    "primary_metallic": 0.2,
+    "primary_smoothness": 0.3,
+    "secondary_metallic": 0.7,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_crownrank_001",
+    "item_id": "Colour_Crownrank_01",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "0B447C",
+    "secondary_color_hex": "FF8800",
+    "primary_color": [
+      0.043735042,
+      0.26635566,
+      0.48514998,
+      1
+    ],
+    "secondary_color": [
+      1.1353015,
+      0.5349588,
+      0,
+      1
+    ],
+    "primary_metallic": 0.3,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0.7,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_crownrank_002",
+    "item_id": "Colour_Crownrank_02",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "302D2D",
+    "secondary_color_hex": "FF8800",
+    "primary_color": [
+      0.1878208,
+      0.17464745,
+      0.17788847,
+      1
+    ],
+    "secondary_color": [
+      1.1353015,
+      0.5349588,
+      0,
+      1
+    ],
+    "primary_metallic": 0.25,
+    "primary_smoothness": 0.35,
+    "secondary_metallic": 0.7,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_crownrank_003",
+    "item_id": "Colour_Crownrank_03",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "76045D",
+    "secondary_color_hex": "FF8800",
+    "primary_color": [
+      0.46207705,
+      0.015208514,
+      0.3662527,
+      1
+    ],
+    "secondary_color": [
+      1.1353015,
+      0.5349588,
+      0,
+      1
+    ],
+    "primary_metallic": 0.3,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0.7,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_crownrank_004",
+    "item_id": "Colour_Crownrank_04",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "113C85",
+    "secondary_color_hex": "FF88AD",
+    "primary_color": [
+      0.06662595,
+      0.23455065,
+      0.5209957,
+      1
+    ],
+    "secondary_color": [
+      1.1353015,
+      0.5349588,
+      0.67761445,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0.7,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_crownrank_005",
+    "item_id": "Colour_Crownrank_05",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF8800",
+    "secondary_color_hex": "030001",
+    "primary_color": [
+      1.1353015,
+      0.5349588,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.012983031,
+      0.0018211621,
+      0.004024717,
+      1
+    ],
+    "primary_metallic": 0.7,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0.342,
+    "secondary_smoothness": 0.348,
+    "cms_id": "colour_crownrank_006",
+    "item_id": "Colour_Crownrank_06",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "BE0003",
+    "secondary_color_hex": "FF8800",
+    "primary_color": [
+      0.7454045,
+      0,
+      0.013702081,
+      1
+    ],
+    "secondary_color": [
+      1.1353015,
+      0.5349588,
+      0,
+      1
+    ],
+    "primary_metallic": 0.6,
+    "primary_smoothness": 0.3,
+    "secondary_metallic": 0.7,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_crownrank_007",
+    "item_id": "Colour_Crownrank_07",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF8800",
+    "secondary_color_hex": "FFFFF5",
+    "primary_color": [
+      1.1353015,
+      0.5349588,
+      0,
+      1
+    ],
+    "secondary_color": [
+      1.3132082,
+      1.1000698,
+      0.962561,
+      1
+    ],
+    "primary_metallic": 0.7,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0.462,
+    "secondary_smoothness": 0.241,
+    "cms_id": "colour_crownrank_008",
+    "item_id": "Colour_Crownrank_08",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "060E2B",
+    "secondary_color_hex": "00E1FF",
+    "primary_color": [
+      0.023529412,
+      0.05490196,
+      0.16862746,
+      1
+    ],
+    "secondary_color": [
+      0,
+      0.88117474,
+      4.5487666,
+      1
+    ],
+    "primary_metallic": 0.8,
+    "primary_smoothness": 0.559,
+    "secondary_metallic": 0.159,
+    "secondary_smoothness": 0.38,
+    "cms_id": "colour_event_oriole_01",
+    "item_id": "Colour_Event_Oriole_01",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "EE7A7F",
+    "secondary_color_hex": "FFEF34",
+    "primary_color": [
+      0.9339623,
+      0.4801976,
+      0.4961191,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.9389572,
+      0.20392156,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.438,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.433,
+    "cms_id": "colour_s6_001",
+    "item_id": "colour_s06_001",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F11818",
+    "secondary_color_hex": "379F6A",
+    "primary_color": [
+      0.9433962,
+      0.09344962,
+      0.09344962,
+      1
+    ],
+    "secondary_color": [
+      0.21440013,
+      0.6226415,
+      0.4157992,
+      1
+    ],
+    "primary_metallic": 0.201,
+    "primary_smoothness": 0.722,
+    "secondary_metallic": 0.127,
+    "secondary_smoothness": 0.228,
+    "cms_id": "colour_s6_002",
+    "item_id": "colour_s06_002",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FA0D59",
+    "secondary_color_hex": "7B00FD",
+    "primary_color": [
+      0.9811321,
+      0.0509078,
+      0.34745708,
+      1
+    ],
+    "secondary_color": [
+      0.48112005,
+      0,
+      0.99215686,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.427,
+    "secondary_metallic": 0.212,
+    "secondary_smoothness": 0.427,
+    "cms_id": "colour_s6_003",
+    "item_id": "colour_s06_003",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "BFBFBF",
+    "secondary_color_hex": "BEA2BF",
+    "primary_color": [
+      0.7490196,
+      0.7490196,
+      0.7490196,
+      1
+    ],
+    "secondary_color": [
+      0.74509805,
+      0.63529414,
+      0.7490196,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.228,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.233,
+    "cms_id": "colour_s6_004",
+    "item_id": "colour_s06_004",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FDD5FF",
+    "secondary_color_hex": "A0CBFF",
+    "primary_color": [
+      0.9936502,
+      0.8349056,
+      1,
+      1
+    ],
+    "secondary_color": [
+      0.6273585,
+      0.79616195,
+      1,
+      1
+    ],
+    "primary_metallic": 0.091,
+    "primary_smoothness": 0.401,
+    "secondary_metallic": 0.081,
+    "secondary_smoothness": 0.385,
+    "cms_id": "colour_s6_005",
+    "item_id": "colour_s06_005",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "AA7AB4",
+    "secondary_color_hex": "068974",
+    "primary_color": [
+      0.66796666,
+      0.4772606,
+      0.7075472,
+      1
+    ],
+    "secondary_color": [
+      0.022828398,
+      0.5377358,
+      0.45526722,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.207,
+    "secondary_metallic": 0.191,
+    "secondary_smoothness": 0.412,
+    "cms_id": "colour_s6_006",
+    "item_id": "colour_s06_006",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFFF1F",
+    "secondary_color_hex": "3AEFFD",
+    "primary_color": [
+      1.139689,
+      1.0766232,
+      0.121626884,
+      1
+    ],
+    "secondary_color": [
+      0.22895159,
+      0.93616486,
+      0.990566,
+      1
+    ],
+    "primary_metallic": 0.222,
+    "primary_smoothness": 0.774,
+    "secondary_metallic": 0.357,
+    "secondary_smoothness": 0.174,
+    "cms_id": "colour_s6_007",
+    "item_id": "colour_s06_007",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "79FF3E",
+    "secondary_color_hex": "FFE60C",
+    "primary_color": [
+      0.47551894,
+      1.1353015,
+      0.24370345,
+      1
+    ],
+    "secondary_color": [
+      1.3041189,
+      0.90127593,
+      0.047794934,
+      1
+    ],
+    "primary_metallic": 0.128,
+    "primary_smoothness": 0.322,
+    "secondary_metallic": 0.112,
+    "secondary_smoothness": 0.364,
+    "cms_id": "colour_s6_008",
+    "item_id": "colour_s06_008",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "2EF831",
+    "secondary_color_hex": "F3ABE1",
+    "primary_color": [
+      0.1787558,
+      0.9716981,
+      0.19095497,
+      1
+    ],
+    "secondary_color": [
+      0.9528302,
+      0.66967785,
+      0.8828033,
+      1
+    ],
+    "primary_metallic": 0.611,
+    "primary_smoothness": 0.527,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.511,
+    "cms_id": "colour_s6_009",
+    "item_id": "colour_s06_009",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "15FFDB",
+    "secondary_color_hex": "75FF2C",
+    "primary_color": [
+      0.0814726,
+      1.1514796,
+      0.86078405,
+      1
+    ],
+    "secondary_color": [
+      0.45724723,
+      1.2631937,
+      0.17279541,
+      1
+    ],
+    "primary_metallic": 0.189,
+    "primary_smoothness": 0.475,
+    "secondary_metallic": 0.19,
+    "secondary_smoothness": 0.469,
+    "cms_id": "colour_s6_010",
+    "item_id": "colour_s06_010",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "05FF99",
+    "secondary_color_hex": "FDFDFD",
+    "primary_color": [
+      0.019111821,
+      1.216786,
+      0.5988371,
+      1
+    ],
+    "secondary_color": [
+      0.9911022,
+      0.9911022,
+      0.9911022,
+      1
+    ],
+    "primary_metallic": 0.096,
+    "primary_smoothness": 0.433,
+    "secondary_metallic": 0.091,
+    "secondary_smoothness": 0.317,
+    "cms_id": "colour_s6_011",
+    "item_id": "colour_s06_011",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "149C70",
+    "secondary_color_hex": "FFFF3E",
+    "primary_color": [
+      0.078097194,
+      0.6132076,
+      0.43922076,
+      1
+    ],
+    "secondary_color": [
+      1.1486983,
+      1.0946419,
+      0.24325377,
+      1
+    ],
+    "primary_metallic": 0.254,
+    "primary_smoothness": 0.506,
+    "secondary_metallic": 0.039,
+    "secondary_smoothness": 0.433,
+    "cms_id": "colour_s6_012",
+    "item_id": "colour_s06_012",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "00DBD0",
+    "secondary_color_hex": "53FFAE",
+    "primary_color": [
+      0,
+      0.85882354,
+      0.815925,
+      1
+    ],
+    "secondary_color": [
+      0.3254717,
+      1,
+      0.68346155,
+      1
+    ],
+    "primary_metallic": 0.086,
+    "primary_smoothness": 0.38,
+    "secondary_metallic": 0.123,
+    "secondary_smoothness": 0.448,
+    "cms_id": "colour_s6_013",
+    "item_id": "colour_s06_013",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "2A9CFF",
+    "secondary_color_hex": "CC98D9",
+    "primary_color": [
+      0.16509432,
+      0.6103262,
+      1,
+      1
+    ],
+    "secondary_color": [
+      0.80114895,
+      0.59674263,
+      0.8490566,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.564,
+    "secondary_metallic": 0.026,
+    "secondary_smoothness": 0.296,
+    "cms_id": "colour_s6_014",
+    "item_id": "colour_s06_014",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "B3FEFF",
+    "secondary_color_hex": "FFCEA7",
+    "primary_color": [
+      0.7027331,
+      0.99553853,
+      1.1171654,
+      1
+    ],
+    "secondary_color": [
+      1.1261748,
+      0.8063412,
+      0.65318143,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.238,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.233,
+    "cms_id": "colour_s6_015",
+    "item_id": "colour_s06_015",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "8BFFFF",
+    "secondary_color_hex": "FFFFFF",
+    "primary_color": [
+      0.5450686,
+      1.0540997,
+      1.1486983,
+      1
+    ],
+    "secondary_color": [
+      1.2546189,
+      1.0001444,
+      1.2546189,
+      1
+    ],
+    "primary_metallic": 0.564,
+    "primary_smoothness": 0.38,
+    "secondary_metallic": 0.091,
+    "secondary_smoothness": 0.104,
+    "cms_id": "colour_s6_016",
+    "item_id": "colour_s06_016",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFB8B8",
+    "secondary_color_hex": "FFC888",
+    "primary_color": [
+      1,
+      0.7216981,
+      0.7216981,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.7860481,
+      0.53333336,
+      1
+    ],
+    "primary_metallic": 0.38,
+    "primary_smoothness": 0.459,
+    "secondary_metallic": 0.154,
+    "secondary_smoothness": 0.338,
+    "cms_id": "colour_s6_017",
+    "item_id": "colour_s06_017",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FDC182",
+    "secondary_color_hex": "FDFDFD",
+    "primary_color": [
+      0.99215686,
+      0.7567881,
+      0.50980395,
+      1
+    ],
+    "secondary_color": [
+      0.9911022,
+      0.9911022,
+      0.9911022,
+      1
+    ],
+    "primary_metallic": 0.233,
+    "primary_smoothness": 0.254,
+    "secondary_metallic": 0.233,
+    "secondary_smoothness": 0.249,
+    "cms_id": "colour_s6_018",
+    "item_id": "colour_s06_018",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "05101A",
+    "secondary_color_hex": "5C0EAB",
+    "primary_color": [
+      0.018111428,
+      0.060942512,
+      0.103773594,
+      1
+    ],
+    "secondary_color": [
+      0.3595841,
+      0.054901954,
+      0.67058825,
+      1
+    ],
+    "primary_metallic": 0.165,
+    "primary_smoothness": 0.275,
+    "secondary_metallic": 0.706,
+    "secondary_smoothness": 0.569,
+    "cms_id": "colour_s6_019",
+    "item_id": "colour_s06_019",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "40FF00",
+    "secondary_color_hex": "FF0053",
+    "primary_color": [
+      0.25177526,
+      1,
+      0,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0,
+      0.3256111,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.45,
+    "secondary_metallic": 0.26,
+    "secondary_smoothness": 0.52,
+    "cms_id": "colour_ss1_01",
+    "item_id": "colour_S07_01",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "E20C06",
+    "secondary_color_hex": "248CDB",
+    "primary_color": [
+      0.8862745,
+      0.047518864,
+      0.023529422,
+      1
+    ],
+    "secondary_color": [
+      0.1397126,
+      0.5485014,
+      0.85897386,
+      1
+    ],
+    "primary_metallic": 0.17,
+    "primary_smoothness": 0.23,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.49,
+    "cms_id": "colour_ss1_02",
+    "item_id": "colour_S07_02",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "40FFFF",
+    "secondary_color_hex": "E00886",
+    "primary_color": [
+      0.24964744,
+      1.343341,
+      1.4562767,
+      1
+    ],
+    "secondary_color": [
+      0.87841636,
+      0.031532895,
+      0.52704984,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.26,
+    "secondary_smoothness": 0.51,
+    "cms_id": "colour_ss1_03",
+    "item_id": "colour_S07_03",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "E51A50",
+    "secondary_color_hex": "0E4AFF",
+    "primary_color": [
+      0.8962264,
+      0.10145957,
+      0.31449014,
+      1
+    ],
+    "secondary_color": [
+      0.054727513,
+      0.29203293,
+      1.1602234,
+      1
+    ],
+    "primary_metallic": 0.48,
+    "primary_smoothness": 0.48,
+    "secondary_metallic": 0.13,
+    "secondary_smoothness": 0.13,
+    "cms_id": "colour_ss1_04",
+    "item_id": "colour_S07_04",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "EEE3CA",
+    "secondary_color_hex": "DD1B08",
+    "primary_color": [
+      0.9339623,
+      0.88864875,
+      0.79298687,
+      1
+    ],
+    "secondary_color": [
+      0.8679245,
+      0.10588261,
+      0.032751843,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.46,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.46,
+    "cms_id": "colour_ss1_05",
+    "item_id": "colour_S07_05",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F85825",
+    "secondary_color_hex": "FCA318",
+    "primary_color": [
+      0.9716981,
+      0.34645367,
+      0.14667141,
+      1
+    ],
+    "secondary_color": [
+      0.9865292,
+      0.63966733,
+      0.09459869,
+      1
+    ],
+    "primary_metallic": 0.2,
+    "primary_smoothness": 0.41,
+    "secondary_metallic": 0.39,
+    "secondary_smoothness": 0.56,
+    "cms_id": "colour_ss1_06",
+    "item_id": "colour_S07_06",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "448AFF",
+    "secondary_color_hex": "FF174E",
+    "primary_color": [
+      0.26577726,
+      0.54056394,
+      1.0856326,
+      1
+    ],
+    "secondary_color": [
+      1.1708884,
+      0.08836894,
+      0.3050796,
+      1
+    ],
+    "primary_metallic": 0.43,
+    "primary_smoothness": 0.43,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "colour_ss1_07",
+    "item_id": "colour_S07_07",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "B2AAA0",
+    "secondary_color_hex": "264CB7",
+    "primary_color": [
+      0.6981132,
+      0.6655126,
+      0.6256675,
+      1
+    ],
+    "secondary_color": [
+      0.14880742,
+      0.2979028,
+      0.7169812,
+      1
+    ],
+    "primary_metallic": 0.19396535,
+    "primary_smoothness": 0.416,
+    "secondary_metallic": 0.028753642,
+    "secondary_smoothness": 0.446,
+    "cms_id": "colour_ss1_08",
+    "item_id": "colour_S07_08",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "E62A54",
+    "secondary_color_hex": "8C7A8E",
+    "primary_color": [
+      0.9019608,
+      0.16470586,
+      0.3302584,
+      1
+    ],
+    "secondary_color": [
+      0.5495733,
+      0.47749814,
+      0.5585827,
+      1
+    ],
+    "primary_metallic": 0.578,
+    "primary_smoothness": 0.284,
+    "secondary_metallic": 0.163,
+    "secondary_smoothness": 0.218,
+    "cms_id": "colour_ss1_09",
+    "item_id": "colour_S07_09",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "8DAEB0",
+    "secondary_color_hex": "EA8C5D",
+    "primary_color": [
+      0.55215096,
+      0.68250275,
+      0.689302,
+      1
+    ],
+    "secondary_color": [
+      0.91895866,
+      0.5495733,
+      0.36488065,
+      1
+    ],
+    "primary_metallic": 0.254,
+    "primary_smoothness": 0.296,
+    "secondary_metallic": 0.621,
+    "secondary_smoothness": 0.488,
+    "cms_id": "colour_ss1_10",
+    "item_id": "colour_S07_10",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "291916",
+    "secondary_color_hex": "C4001E",
+    "primary_color": [
+      0.16037738,
+      0.09851273,
+      0.08775366,
+      1
+    ],
+    "secondary_color": [
+      0.7703036,
+      0,
+      0.11712218,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.398,
+    "secondary_metallic": 0.055,
+    "secondary_smoothness": 0.193,
+    "cms_id": "colour_ss1_11",
+    "item_id": "colour_S07_11",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "3DDCFF",
+    "secondary_color_hex": "D22EDA",
+    "primary_color": [
+      0.23839766,
+      0.8631574,
+      1,
+      1
+    ],
+    "secondary_color": [
+      0.822786,
+      0.1811643,
+      0.8549928,
+      1
+    ],
+    "primary_metallic": 0.9773872,
+    "primary_smoothness": 0.56823355,
+    "secondary_metallic": 0.67217845,
+    "secondary_smoothness": 0.02344716,
+    "cms_id": "colour_ss2_01",
+    "item_id": "colour_S08_01",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "6BFF00",
+    "secondary_color_hex": "72B800",
+    "primary_color": [
+      0.41788515,
+      1,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.44520125,
+      0.72305536,
+      0,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.55,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.65,
+    "cms_id": "colour_ss2_02",
+    "item_id": "colour_S08_02",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "51FF1E",
+    "secondary_color_hex": "33637A",
+    "primary_color": [
+      0.31854683,
+      1,
+      0.116970696,
+      1
+    ],
+    "secondary_color": [
+      0.19806935,
+      0.38642952,
+      0.47932023,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.55,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.3,
+    "cms_id": "colour_ss2_03",
+    "item_id": "colour_S08_03",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "40364A",
+    "secondary_color_hex": "7AC220",
+    "primary_color": [
+      0.25015837,
+      0.21223079,
+      0.2917707,
+      1
+    ],
+    "secondary_color": [
+      0.47932023,
+      0.76052475,
+      0.12743773,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.4,
+    "cms_id": "colour_ss2_04",
+    "item_id": "colour_S08_04",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFE2E7",
+    "secondary_color_hex": "DA97E0",
+    "primary_color": [
+      1,
+      0.8879232,
+      0.90466136,
+      1
+    ],
+    "secondary_color": [
+      0.8549928,
+      0.590619,
+      0.8796226,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_ss2_05",
+    "item_id": "colour_S08_05",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "6034CA",
+    "secondary_color_hex": "8E349C",
+    "primary_color": [
+      0.37626222,
+      0.20507877,
+      0.79129815,
+      1
+    ],
+    "secondary_color": [
+      0.5583406,
+      0.20507877,
+      0.61049575,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_ss2_06",
+    "item_id": "colour_S08_06",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "ED7337",
+    "secondary_color_hex": "433F3E",
+    "primary_color": [
+      0.93011117,
+      0.45078585,
+      0.21586053,
+      1
+    ],
+    "secondary_color": [
+      0.26225072,
+      0.2462014,
+      0.2422812,
+      1
+    ],
+    "primary_metallic": 0.7,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.2,
+    "cms_id": "colour_ss2_07",
+    "item_id": "colour_S08_07",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "E9A843",
+    "secondary_color_hex": "76706F",
+    "primary_color": [
+      0.913099,
+      0.65837497,
+      0.26225072,
+      1
+    ],
+    "secondary_color": [
+      0.46207705,
+      0.43965724,
+      0.4341537,
+      1
+    ],
+    "primary_metallic": 0.7,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0.7,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_ss2_08",
+    "item_id": "colour_S08_08",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "E20002",
+    "secondary_color_hex": "F4E700",
+    "primary_color": [
+      0.8879232,
+      0,
+      0.009134057,
+      1
+    ],
+    "secondary_color": [
+      0.9559735,
+      0.90466136,
+      0,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_ss2_09",
+    "item_id": "colour_S08_09",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "BCAB46",
+    "secondary_color_hex": "D0BC86",
+    "primary_color": [
+      0.7379107,
+      0.67244333,
+      0.27467737,
+      1
+    ],
+    "secondary_color": [
+      0.8148468,
+      0.7379107,
+      0.52711535,
+      1
+    ],
+    "primary_metallic": 0.8,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_ss2_10",
+    "item_id": "colour_S08_10",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "4A483C",
+    "secondary_color_hex": "F8F8F8",
+    "primary_color": [
+      0.2917707,
+      0.2831488,
+      0.23455065,
+      1
+    ],
+    "secondary_color": [
+      0.9734455,
+      0.9734455,
+      0.9734455,
+      1
+    ],
+    "primary_metallic": 0.3,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_ss2_11",
+    "item_id": "colour_S08_11",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "000000",
+    "secondary_color_hex": "850000",
+    "primary_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.5209957,
+      0,
+      0,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_ss2_12",
+    "item_id": "colour_S08_12",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFDE00",
+    "secondary_color_hex": "46EB00",
+    "primary_color": [
+      1,
+      0.87136734,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.27467737,
+      0.92158204,
+      0,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_ss2_13",
+    "item_id": "colour_S08_13",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "BEBEBE",
+    "secondary_color_hex": "939393",
+    "primary_color": [
+      0.7454045,
+      0.7454045,
+      0.7454045,
+      1
+    ],
+    "secondary_color": [
+      0.57758063,
+      0.57758063,
+      0.57758063,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.4,
+    "cms_id": "colour_ss2_14",
+    "item_id": "colour_S08_14",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFE300",
+    "secondary_color_hex": "5D4336",
+    "primary_color": [
+      1,
+      0.89164263,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.3662527,
+      0.26225072,
+      0.21223079,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.3,
+    "cms_id": "colour_ss2_15",
+    "item_id": "colour_S08_15",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "9870A6",
+    "secondary_color_hex": "724182",
+    "primary_color": [
+      0.597202,
+      0.43965724,
+      0.6514058,
+      1
+    ],
+    "secondary_color": [
+      0.44520125,
+      0.25415218,
+      0.50888145,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.3,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_ss2_16",
+    "item_id": "colour_S08_16",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F4E7FF",
+    "secondary_color_hex": "FF5B00",
+    "primary_color": [
+      0.9559735,
+      0.90466136,
+      1,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.35640025,
+      0,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_s09_01",
+    "item_id": "colour_s09_01",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "3D51C8",
+    "secondary_color_hex": "C06174",
+    "primary_color": [
+      0.23839766,
+      0.31854683,
+      0.78353804,
+      1
+    ],
+    "secondary_color": [
+      0.75294244,
+      0.3813261,
+      0.45641106,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.7,
+    "cms_id": "colour_s09_02",
+    "item_id": "colour_s09_02",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "E9B8C2",
+    "secondary_color_hex": "B54556",
+    "primary_color": [
+      0.913099,
+      0.72305536,
+      0.76052475,
+      1
+    ],
+    "secondary_color": [
+      0.70837605,
+      0.27049786,
+      0.33716366,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.7,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.8,
+    "cms_id": "colour_s09_03",
+    "item_id": "colour_s09_03",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "CA693C",
+    "secondary_color_hex": "9CD226",
+    "primary_color": [
+      0.79129815,
+      0.4125427,
+      0.23455065,
+      1
+    ],
+    "secondary_color": [
+      0.61049575,
+      0.822786,
+      0.14995982,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.7,
+    "cms_id": "colour_s09_04",
+    "item_id": "colour_s09_04",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "26252B",
+    "secondary_color_hex": "8E3131",
+    "primary_color": [
+      0.14995982,
+      0.1441285,
+      0.16826946,
+      1
+    ],
+    "secondary_color": [
+      0.5583406,
+      0.19120172,
+      0.19120172,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.7,
+    "cms_id": "colour_s09_05",
+    "item_id": "colour_s09_05",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "1DD2AB",
+    "secondary_color_hex": "ED7701",
+    "primary_color": [
+      0.11443538,
+      0.822786,
+      0.67244333,
+      1
+    ],
+    "secondary_color": [
+      0.93011117,
+      0.46778384,
+      0.004024717,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_s09_06",
+    "item_id": "colour_s09_06",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFFFFF",
+    "secondary_color_hex": "009AFF",
+    "primary_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "secondary_color": [
+      0,
+      0.60382754,
+      1,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_s09_07",
+    "item_id": "colour_s09_07",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "70FF39",
+    "secondary_color_hex": "39FF7C",
+    "primary_color": [
+      0.43965724,
+      1,
+      0.22322798,
+      1
+    ],
+    "secondary_color": [
+      0.22322798,
+      1,
+      0.48514998,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.55,
+    "cms_id": "colour_s09_08",
+    "item_id": "colour_s09_08",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F8D0ED",
+    "secondary_color_hex": "D89F6B",
+    "primary_color": [
+      0.9734455,
+      0.8148468,
+      0.93011117,
+      1
+    ],
+    "secondary_color": [
+      0.84687346,
+      0.62396055,
+      0.41788515,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.3,
+    "cms_id": "colour_s09_09",
+    "item_id": "colour_s09_09",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "3B4A86",
+    "secondary_color_hex": "FFFFFF",
+    "primary_color": [
+      0.23074007,
+      0.2917707,
+      0.52711535,
+      1
+    ],
+    "secondary_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_s09_10",
+    "item_id": "colour_s09_10",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "723D2D",
+    "secondary_color_hex": "C67A4C",
+    "primary_color": [
+      0.44520125,
+      0.23839766,
+      0.17788847,
+      1
+    ],
+    "secondary_color": [
+      0.77582246,
+      0.47932023,
+      0.29613832,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_s09_11",
+    "item_id": "colour_s09_11",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFF68E",
+    "secondary_color_hex": "5A92BC",
+    "primary_color": [
+      1,
+      0.9646866,
+      0.5583406,
+      1
+    ],
+    "secondary_color": [
+      0.3515327,
+      0.57112503,
+      0.7379107,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.3,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_s09_12",
+    "item_id": "colour_s09_12",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFFFFF",
+    "secondary_color_hex": "40D215",
+    "primary_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "secondary_color": [
+      0.25015837,
+      0.822786,
+      0.082282715,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_s09_13",
+    "item_id": "colour_s09_13",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFFF00",
+    "secondary_color_hex": "72E528",
+    "primary_color": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.44520125,
+      0.89626956,
+      0.1559265,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_s09_14",
+    "item_id": "colour_s09_14",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "2646D0",
+    "secondary_color_hex": "FFFF00",
+    "primary_color": [
+      0.14995982,
+      0.27467737,
+      0.8148468,
+      1
+    ],
+    "secondary_color": [
+      3.0431373,
+      3.0431373,
+      0,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.7,
+    "cms_id": "colour_s09_15",
+    "item_id": "colour_s09_15",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "458EAF",
+    "secondary_color_hex": "5600BE",
+    "primary_color": [
+      0.27049786,
+      0.5583406,
+      0.68668544,
+      1
+    ],
+    "secondary_color": [
+      0.33716366,
+      0,
+      0.7454045,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.7,
+    "cms_id": "colour_s09_16",
+    "item_id": "colour_s09_16",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "79CA82",
+    "secondary_color_hex": "9776BE",
+    "primary_color": [
+      0.47353154,
+      0.79129815,
+      0.50888145,
+      1
+    ],
+    "secondary_color": [
+      0.590619,
+      0.46207705,
+      0.7454045,
+      1
+    ],
+    "primary_metallic": 0.8,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0.7,
+    "secondary_smoothness": 0.7,
+    "cms_id": "colour_s09_17",
+    "item_id": "colour_s09_17",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "9B0EC8",
+    "secondary_color_hex": "799689",
+    "primary_color": [
+      0.6079163,
+      0.056561194,
+      0.7831665,
+      1
+    ],
+    "secondary_color": [
+      0.47291434,
+      0.5873168,
+      0.53586537,
+      1
+    ],
+    "primary_metallic": 0.89278615,
+    "primary_smoothness": 0.76435673,
+    "secondary_metallic": 0.7495547,
+    "secondary_smoothness": 0.40098494,
+    "cms_id": "colour_s09_18",
+    "item_id": "colour_s09_18",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "B800D2",
+    "secondary_color_hex": "FFA67C",
+    "primary_color": [
+      0.72305536,
+      0,
+      0.822786,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.6514058,
+      0.48514998,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.7,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.7,
+    "cms_id": "colour_s10_01",
+    "item_id": "colour_s10_01",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "9A938E",
+    "secondary_color_hex": "C2C2C2",
+    "primary_color": [
+      0.60382754,
+      0.57758063,
+      0.5583406,
+      1
+    ],
+    "secondary_color": [
+      0.76052475,
+      0.76052475,
+      0.76052475,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.4,
+    "cms_id": "colour_s10_02",
+    "item_id": "colour_s10_02",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "B8631B",
+    "secondary_color_hex": "FFEFD2",
+    "primary_color": [
+      0.72305536,
+      0.38642952,
+      0.10702311,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.9386859,
+      0.822786,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.2,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.2,
+    "cms_id": "colour_s10_03",
+    "item_id": "colour_s10_03",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "1D1D1D",
+    "secondary_color_hex": "4979E9",
+    "primary_color": [
+      0.11443538,
+      0.11443538,
+      0.11443538,
+      1
+    ],
+    "secondary_color": [
+      0.2874409,
+      0.47353154,
+      0.913099,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.2,
+    "cms_id": "colour_s10_04",
+    "item_id": "colour_s10_04",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFFFFF",
+    "secondary_color_hex": "679DED",
+    "primary_color": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "secondary_color": [
+      0.40197787,
+      0.61720675,
+      0.93011117,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.7,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.7,
+    "cms_id": "colour_s10_05",
+    "item_id": "colour_s10_05",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "0D1D0E",
+    "secondary_color_hex": "5EFF7C",
+    "primary_color": [
+      0.052860655,
+      0.11443538,
+      0.056128494,
+      1
+    ],
+    "secondary_color": [
+      0.3693854,
+      1.7207954,
+      0.4865076,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "colour_s10_06",
+    "item_id": "colour_s10_06",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "9F4C20",
+    "secondary_color_hex": "B51710",
+    "primary_color": [
+      0.62396055,
+      0.29613832,
+      0.12743773,
+      1
+    ],
+    "secondary_color": [
+      0.70837605,
+      0.09084173,
+      0.06301003,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.2,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "colour_s10_07",
+    "item_id": "colour_s10_07",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "D6D0C4",
+    "secondary_color_hex": "86807F",
+    "primary_color": [
+      0.83879924,
+      0.8148468,
+      0.7681514,
+      1
+    ],
+    "secondary_color": [
+      0.52711535,
+      0.5028866,
+      0.49693304,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_s10_08",
+    "item_id": "colour_s10_08",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "0D178B",
+    "secondary_color_hex": "AB420E",
+    "primary_color": [
+      0.049706575,
+      0.088655606,
+      0.5457247,
+      1
+    ],
+    "secondary_color": [
+      0.67244333,
+      0.2581829,
+      0.05448028,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "colour_s10_09",
+    "item_id": "colour_s10_09",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "0A0A0A",
+    "secondary_color_hex": "0A0A0A",
+    "primary_color": [
+      0.038204376,
+      0.038204376,
+      0.038204376,
+      1
+    ],
+    "secondary_color": [
+      0.038204376,
+      0.038204376,
+      0.038204376,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.6,
+    "cms_id": "colour_s10_10",
+    "item_id": "colour_s10_10",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "6B6960",
+    "secondary_color_hex": "FF8700",
+    "primary_color": [
+      0.41997546,
+      0.41146225,
+      0.37528116,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.5301205,
+      0,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "colour_s10_12",
+    "item_id": "colour_s10_12",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "B09F94",
+    "secondary_color_hex": "514B5C",
+    "primary_color": [
+      0.6901961,
+      0.6239908,
+      0.5803922,
+      1
+    ],
+    "secondary_color": [
+      0.31746128,
+      0.29280797,
+      0.35894606,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguy_s10_3_colour14",
+    "item_id": "CH_FallGuy_S10_3_Colour14",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "20E8DA",
+    "secondary_color_hex": "5700FF",
+    "primary_color": [
+      0.1254902,
+      0.9098039,
+      0.85490197,
+      1
+    ],
+    "secondary_color": [
+      0.3411764,
+      0,
+      1,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.2,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguy_s10_3_colour18",
+    "item_id": "CH_FallGuy_S10_3_Colour18",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "000000",
+    "secondary_color_hex": "FF0000",
+    "primary_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 1,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguy_s10_3_colour19",
+    "item_id": "CH_FallGuy_S10_3_Colour19",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FA00EE",
+    "secondary_color_hex": "0E18DA",
+    "primary_color": [
+      0.98039216,
+      0,
+      0.93333334,
+      1
+    ],
+    "secondary_color": [
+      0.05490196,
+      0.09411765,
+      0.85490197,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.8,
+    "cms_id": "ch_fallguy_colour04",
+    "item_id": "CH_FallGuy_Colour04",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "00FABC",
+    "secondary_color_hex": "000000",
+    "primary_color": [
+      0,
+      0.98039216,
+      0.7372549,
+      1
+    ],
+    "secondary_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguy_colour05",
+    "item_id": "CH_FallGuy_Colour05",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F3FF00",
+    "secondary_color_hex": "012C08",
+    "primary_color": [
+      0.9529412,
+      1,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.003921569,
+      0.17254902,
+      0.03137255,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguy_colour06",
+    "item_id": "CH_FallGuy_Colour06",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "E3AD2A",
+    "secondary_color_hex": "E71D47",
+    "primary_color": [
+      0.8919118,
+      0.6792949,
+      0.16396916,
+      1
+    ],
+    "secondary_color": [
+      0.90588236,
+      0.11372551,
+      0.27995393,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguy_colour11",
+    "item_id": "CH_FallGuy_Colour11",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF0048",
+    "secondary_color_hex": "00FF8A",
+    "primary_color": [
+      1,
+      0,
+      0.28235292,
+      1
+    ],
+    "secondary_color": [
+      0,
+      1,
+      0.5411765,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguy_colour12",
+    "item_id": "CH_FallGuy_Colour12",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "0DC563",
+    "secondary_color_hex": "B65C32",
+    "primary_color": [
+      0.050980397,
+      0.77254903,
+      0.3900806,
+      1
+    ],
+    "secondary_color": [
+      0.7149509,
+      0.36008197,
+      0.19683836,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguy_colour13",
+    "item_id": "CH_FallGuy_Colour13",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "BD1818",
+    "secondary_color_hex": "FFB100",
+    "primary_color": [
+      0.7407476,
+      0.09375085,
+      0.09375085,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.69603527,
+      0,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.8,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.4,
+    "cms_id": "ch_fallguy_colour15",
+    "item_id": "CH_FallGuy_Colour15",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "8C6882",
+    "secondary_color_hex": "3F00EC",
+    "primary_color": [
+      0.55,
+      0.40734375,
+      0.5080423,
+      1
+    ],
+    "secondary_color": [
+      0.24666676,
+      0,
+      0.925,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguy_colour16",
+    "item_id": "CH_FallGuy_Colour16",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "88909B",
+    "secondary_color_hex": "831B1B",
+    "primary_color": [
+      0.531416,
+      0.56333053,
+      0.60625,
+      1
+    ],
+    "secondary_color": [
+      0.5125,
+      0.10570313,
+      0.10570313,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguy_colour01",
+    "item_id": "CH_FallGuy_Colour01",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "381D09",
+    "secondary_color_hex": "BC9037",
+    "primary_color": [
+      0.21960784,
+      0.11372549,
+      0.03529412,
+      1
+    ],
+    "secondary_color": [
+      0.7372549,
+      0.5647059,
+      0.21568628,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.6,
+    "secondary_smoothness": 0.6,
+    "cms_id": "ch_fallguy_colour02",
+    "item_id": "CH_FallGuy_Colour02",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "024403",
+    "secondary_color_hex": "AC9853",
+    "primary_color": [
+      0.009611667,
+      0.26592278,
+      0.0128155565,
+      0.8169917
+    ],
+    "secondary_color": [
+      0.6745098,
+      0.59607846,
+      0.3262745,
+      0.8
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguy_colour03",
+    "item_id": "CH_FallGuy_Colour03",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F13B1F",
+    "secondary_color_hex": "FBED9F",
+    "primary_color": [
+      0.94509804,
+      0.23329185,
+      0.12156862,
+      1
+    ],
+    "secondary_color": [
+      0.9838589,
+      0.9289961,
+      0.6218826,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguy_colour20",
+    "item_id": "CH_FallGuy_Colour20",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "0F0F0F",
+    "secondary_color_hex": "AF677F",
+    "primary_color": [
+      0.059123993,
+      0.059123993,
+      0.059123993,
+      1
+    ],
+    "secondary_color": [
+      0.686152,
+      0.40540975,
+      0.4977085,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguy_colour21",
+    "item_id": "CH_FallGuy_Colour21",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF0000",
+    "secondary_color_hex": "B512F0",
+    "primary_color": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.70980394,
+      0.07058824,
+      0.9411765,
+      1
+    ],
+    "primary_metallic": 1,
+    "primary_smoothness": 0.2,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.2256,
+    "cms_id": "ch_fallguy_colour22",
+    "item_id": "CH_FallGuy_Colour22",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "CF6525",
+    "secondary_color_hex": "EAB461",
+    "primary_color": [
+      0.81048393,
+      0.39508024,
+      0.14583804,
+      1
+    ],
+    "secondary_color": [
+      0.91935503,
+      0.70514286,
+      0.37992448,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.66482717,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_colourgiraffe",
+    "item_id": "CH_FallGuys_ColourGiraffe",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "D71F1F",
+    "secondary_color_hex": "FFDA50",
+    "primary_color": [
+      0.84377843,
+      0.12239478,
+      0.12239478,
+      1
+    ],
+    "secondary_color": [
+      0.99814683,
+      0.85370976,
+      0.31256324,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.8206609,
+    "secondary_smoothness": 0.5780308,
+    "cms_id": "ch_fallguys_colourlunarnewyear",
+    "item_id": "CH_FallGuys_ColourLunarNewYear",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "4E7D2A",
+    "secondary_color_hex": "89B840",
+    "primary_color": [
+      0.30750135,
+      0.49055886,
+      0.1636704,
+      1
+    ],
+    "secondary_color": [
+      0.53617793,
+      0.72123283,
+      0.25121102,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.42195797,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_coloursnake",
+    "item_id": "CH_FallGuys_ColourSnake",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF7800",
+    "secondary_color_hex": "432412",
+    "primary_color": [
+      1,
+      0.47058824,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.2627451,
+      0.14117648,
+      0.07058824,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.664827,
+    "cms_id": "ch_fallguys_colourtiger",
+    "item_id": "CH_FallGuys_ColourTiger",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "DC757C",
+    "secondary_color_hex": "CEBE43",
+    "primary_color": [
+      0.8625,
+      0.45820314,
+      0.48708138,
+      1
+    ],
+    "secondary_color": [
+      0.809375,
+      0.7451011,
+      0.26304686,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.7,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourcat",
+    "item_id": "CH_FallGuys_ColourCat",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "2B202D",
+    "secondary_color_hex": "00FFB2",
+    "primary_color": [
+      0.16685793,
+      0.12635742,
+      0.178125,
+      1
+    ],
+    "secondary_color": [
+      0,
+      1,
+      0.6999999,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourreaper",
+    "item_id": "CH_FallGuys_ColourReaper",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "AAAAAA",
+    "secondary_color_hex": "D874C0",
+    "primary_color": [
+      0.6666667,
+      0.6666667,
+      0.6666667,
+      1
+    ],
+    "secondary_color": [
+      0.84705883,
+      0.45490196,
+      0.7529412,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_colourwolf",
+    "item_id": "CH_FallGuys_ColourWolf",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "191358",
+    "secondary_color_hex": "119E1D",
+    "primary_color": [
+      0.09949796,
+      0.07412109,
+      0.34375,
+      1
+    ],
+    "secondary_color": [
+      0.06767578,
+      0.61875,
+      0.114291616,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0.6,
+    "secondary_smoothness": 0.6,
+    "cms_id": "ch_fallguys_colouraubergine",
+    "item_id": "CH_FallGuys_ColourAubergine",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FCB7DE",
+    "secondary_color_hex": "4EEABE",
+    "primary_color": [
+      0.9875,
+      0.71902347,
+      0.8706337,
+      1
+    ],
+    "secondary_color": [
+      0.30720705,
+      0.91875,
+      0.746079,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourchainsaw",
+    "item_id": "CH_FallGuys_ColourChainsaw",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "1D1F23",
+    "secondary_color_hex": "E83E2A",
+    "primary_color": [
+      0.114726566,
+      0.123032175,
+      0.1375,
+      1
+    ],
+    "secondary_color": [
+      0.9098039,
+      0.24359864,
+      0.1647059,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0.6,
+    "secondary_smoothness": 0.6,
+    "cms_id": "ch_fallguys_colourfurnac",
+    "item_id": "CH_FallGuys_ColourFurnac",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF3F30",
+    "secondary_color_hex": "4B0A00",
+    "primary_color": [
+      1,
+      0.24542242,
+      0.18811274,
+      1
+    ],
+    "secondary_color": [
+      0.29375,
+      0.040551934,
+      0,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_colourfire",
+    "item_id": "CH_FallGuys_ColourFire",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "389DB2",
+    "secondary_color_hex": "80AEFF",
+    "primary_color": [
+      0.2209375,
+      0.61545944,
+      0.7,
+      1
+    ],
+    "secondary_color": [
+      0.503125,
+      0.6807767,
+      1,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.8,
+    "cms_id": "ch_fallguys_colourice",
+    "item_id": "CH_FallGuys_ColourIce",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "1F8600",
+    "secondary_color_hex": "FF9900",
+    "primary_color": [
+      0.12352937,
+      0.525,
+      0,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0.6,
+      0,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_colourleaf",
+    "item_id": "CH_FallGuys_ColourLeaf",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "6B0029",
+    "secondary_color_hex": "30AEFD",
+    "primary_color": [
+      0.41875,
+      0,
+      0.16257359,
+      1
+    ],
+    "secondary_color": [
+      0.1894336,
+      0.68148583,
+      0.99375,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourboujee",
+    "item_id": "CH_FallGuys_ColourBoujee",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "094536",
+    "secondary_color_hex": "9EAF77",
+    "primary_color": [
+      0.036113277,
+      0.26875,
+      0.21127506,
+      1
+    ],
+    "secondary_color": [
+      0.6198116,
+      0.6875,
+      0.46621093,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_colourghost",
+    "item_id": "CH_FallGuys_ColourGhost",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FCE7F1",
+    "secondary_color_hex": "F18AAA",
+    "primary_color": [
+      0.9875,
+      0.9041797,
+      0.94534975,
+      1
+    ],
+    "secondary_color": [
+      0.94375,
+      0.53970706,
+      0.66805017,
+      1
+    ],
+    "primary_metallic": 0.4,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourhacker",
+    "item_id": "CH_FallGuys_ColourHacker",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "917A38",
+    "secondary_color_hex": "C65F14",
+    "primary_color": [
+      0.56875,
+      0.47660878,
+      0.21861328,
+      1
+    ],
+    "secondary_color": [
+      0.775,
+      0.3743079,
+      0.07992186,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourpenguin",
+    "item_id": "CH_FallGuys_ColourPenguin",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "5B843E",
+    "secondary_color_hex": "972D16",
+    "primary_color": [
+      0.3564005,
+      0.51875,
+      0.24478517,
+      1
+    ],
+    "secondary_color": [
+      0.59375,
+      0.17659698,
+      0.08720705,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5820671,
+    "cms_id": "ch_fallguys_coloursaurus",
+    "item_id": "CH_FallGuys_ColourSaurus",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "DC8B22",
+    "secondary_color_hex": "7AB13E",
+    "primary_color": [
+      0.8625,
+      0.5445483,
+      0.1320703,
+      1
+    ],
+    "secondary_color": [
+      0.4772847,
+      0.69375,
+      0.24498045,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_colourtoucan",
+    "item_id": "CH_FallGuys_ColourToucan",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "C65107",
+    "secondary_color_hex": "FFE400",
+    "primary_color": [
+      0.7764706,
+      0.31764707,
+      0.02745098,
+      1
+    ],
+    "secondary_color": [
+      3.6078432,
+      0.89411765,
+      0,
+      4
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.4,
+    "secondary_smoothness": 0.4,
+    "cms_id": "ch_fallguys_colourpumpkin",
+    "item_id": "CH_FallGuys_ColourPumpkin",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "965128",
+    "secondary_color_hex": "891334",
+    "primary_color": [
+      0.5875,
+      0.31930426,
+      0.15605468,
+      1
+    ],
+    "secondary_color": [
+      0.5375,
+      0.07558594,
+      0.20334929,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.6,
+    "cms_id": "ch_fallguys_colourscarecrow",
+    "item_id": "CH_FallGuys_ColourScarecrow",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "303136",
+    "secondary_color_hex": "A29F92",
+    "primary_color": [
+      0.1882353,
+      0.19215687,
+      0.21176471,
+      1
+    ],
+    "secondary_color": [
+      0.6353375,
+      0.6231625,
+      0.57410616,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 1,
+    "secondary_smoothness": 0.6,
+    "cms_id": "ch_fallguys_colourvampire",
+    "item_id": "CH_FallGuys_ColourVampire",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF3A00",
+    "secondary_color_hex": "131930",
+    "primary_color": [
+      1.0867662,
+      0.22933954,
+      0,
+      1.7320336
+    ],
+    "secondary_color": [
+      0.07324219,
+      0.098782174,
+      0.1875,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourcerebus",
+    "item_id": "CH_FallGuys_ColourCerebus",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "79B964",
+    "secondary_color_hex": "7409BF",
+    "primary_color": [
+      0.47283596,
+      0.725,
+      0.39195314,
+      1
+    ],
+    "secondary_color": [
+      0.45565262,
+      0.03515625,
+      0.75,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourfrog",
+    "item_id": "CH_FallGuys_ColourFrog",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "06CC6A",
+    "secondary_color_hex": "00E6E6",
+    "primary_color": [
+      0.022499992,
+      0.8,
+      0.41582355,
+      1
+    ],
+    "secondary_color": [
+      0,
+      0.9019608,
+      0.9019608,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourwrap",
+    "item_id": "CH_FallGuys_ColourWrap",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "000000",
+    "secondary_color_hex": "FF4848",
+    "primary_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "secondary_color": [
+      2.5,
+      0.28431374,
+      0.28431374,
+      2.5
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_colourdemonguy",
+    "item_id": "CH_FallGuys_ColourDemonGuy",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "6F8FDA",
+    "secondary_color_hex": "A5E9FF",
+    "primary_color": [
+      0.43615234,
+      0.5597105,
+      0.85625,
+      1
+    ],
+    "secondary_color": [
+      0.646875,
+      0.9127573,
+      1,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourjackalope",
+    "item_id": "CH_FallGuys_ColourJackalope",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "0B0B0B",
+    "secondary_color_hex": "96FFDA",
+    "primary_color": [
+      0.043137256,
+      0.043137256,
+      0.043137256,
+      1
+    ],
+    "secondary_color": [
+      0.58980393,
+      2.572549,
+      0.8533334,
+      3.2
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_colourunholy",
+    "item_id": "CH_FallGuys_ColourUnholy",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "F2B522",
+    "secondary_color_hex": "837777",
+    "primary_color": [
+      0.9490196,
+      0.70980394,
+      0.13333334,
+      1
+    ],
+    "secondary_color": [
+      0.5137255,
+      0.46666667,
+      0.46666667,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourmetallic",
+    "item_id": "CH_FallGuys_ColourMetallic",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "50271F",
+    "secondary_color_hex": "E72626",
+    "primary_color": [
+      0.3125,
+      0.15406708,
+      0.12011718,
+      1
+    ],
+    "secondary_color": [
+      0.90625,
+      0.15009764,
+      0.15009764,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_coloursherriff",
+    "item_id": "CH_FallGuys_ColourSherriff",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "72E988",
+    "secondary_color_hex": "EB85F5",
+    "primary_color": [
+      0.44769534,
+      0.9125,
+      0.535188,
+      1
+    ],
+    "secondary_color": [
+      0.920886,
+      0.5203515,
+      0.9625,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourstackerhamster",
+    "item_id": "CH_FallGuys_ColourStackerHamster",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "48444C",
+    "secondary_color_hex": "FF3AFF",
+    "primary_color": [
+      0.28235295,
+      0.26666668,
+      0.29803923,
+      1
+    ],
+    "secondary_color": [
+      1.5921569,
+      0.22745098,
+      1.6235294,
+      2
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.3,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.25,
+    "cms_id": "darkforestspirit",
+    "item_id": "DarkForestSpirit",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "588322",
+    "secondary_color_hex": "9EDD29",
+    "primary_color": [
+      0.34509805,
+      0.5137255,
+      0.13333334,
+      1
+    ],
+    "secondary_color": [
+      0.61960787,
+      0.8666667,
+      0.16078432,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.4,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.6,
+    "cms_id": "forestspiritgreen",
+    "item_id": "ForestSpiritGreen",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "BFA57F",
+    "secondary_color_hex": "744139",
+    "primary_color": [
+      0.7490196,
+      0.64705884,
+      0.49803922,
+      1
+    ],
+    "secondary_color": [
+      0.45490196,
+      0.25490198,
+      0.22352941,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0.85,
+    "secondary_smoothness": 0.2,
+    "cms_id": "toastedmarshmallow",
+    "item_id": "ToastedMarshmallow",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "7E19B4",
+    "secondary_color_hex": "00FFFF",
+    "primary_color": [
+      0.49375442,
+      0.096218266,
+      0.7078125,
+      1
+    ],
+    "secondary_color": [
+      0,
+      1.7592292,
+      2,
+      2
+    ],
+    "primary_metallic": 0.8,
+    "primary_smoothness": 0.7,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.2,
+    "cms_id": "ch_fallguys_colourcybersumo",
+    "item_id": "CH_FallGuys_ColourCyberSumo",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF4A00",
+    "secondary_color_hex": "DBCBC0",
+    "primary_color": [
+      1,
+      0.29117647,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.85882354,
+      0.79607844,
+      0.7529412,
+      1
+    ],
+    "primary_metallic": 0.25,
+    "primary_smoothness": 0.75,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.6,
+    "cms_id": "ch_fallguys_colourgoldfish",
+    "item_id": "CH_FallGuys_ColourGoldfish",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "ED63AE",
+    "secondary_color_hex": "DEF0FF",
+    "primary_color": [
+      0.9310355,
+      0.38817614,
+      0.6818542,
+      1
+    ],
+    "secondary_color": [
+      0.86875,
+      0.9411638,
+      1,
+      1
+    ],
+    "primary_metallic": 0.25,
+    "primary_smoothness": 0.1,
+    "secondary_metallic": 0.75,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourvrenthusiast",
+    "item_id": "CH_FallGuys_ColourVREnthusiast",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "DC3346",
+    "secondary_color_hex": "DFD231",
+    "primary_color": [
+      0.8627451,
+      0.2,
+      0.27450982,
+      1
+    ],
+    "secondary_color": [
+      0.8745098,
+      0.8235294,
+      0.19215687,
+      1
+    ],
+    "primary_metallic": 0.2,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.1,
+    "cms_id": "ch_fallguys_colourbeachguardian",
+    "item_id": "CH_FallGuys_ColourBeachGuardian",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "1E130B",
+    "secondary_color_hex": "FFEC00",
+    "primary_color": [
+      0.1171875,
+      0.07478938,
+      0.043945495,
+      1
+    ],
+    "secondary_color": [
+      3,
+      0.9264706,
+      0,
+      3
+    ],
+    "primary_metallic": 0.1,
+    "primary_smoothness": 0.1,
+    "secondary_metallic": 0.75,
+    "secondary_smoothness": 0.75,
+    "cms_id": "ch_fallguys_colourlavalegend",
+    "item_id": "CH_FallGuys_ColourLavaLegend",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "29F1ED",
+    "secondary_color_hex": "0E4E35",
+    "primary_color": [
+      0.15919335,
+      0.9433594,
+      0.9295211,
+      1.25
+    ],
+    "secondary_color": [
+      0.054272924,
+      0.3046875,
+      0.20746773,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.8,
+    "cms_id": "ch_fallguys_colourseaweed",
+    "item_id": "CH_FallGuys_ColourSeaweed",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFD100",
+    "secondary_color_hex": "AFBDE7",
+    "primary_color": [
+      1,
+      0.8181819,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.6848803,
+      0.74053526,
+      0.9075,
+      1.1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.1,
+    "secondary_metallic": 0.6,
+    "secondary_smoothness": 0.6,
+    "cms_id": "ch_fallguys_colourbananafoil",
+    "item_id": "CH_FallGuys_ColourBananaFoil",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "847979",
+    "secondary_color_hex": "00FFFF",
+    "primary_color": [
+      0.51875,
+      0.47498128,
+      0.47498128,
+      1
+    ],
+    "secondary_color": [
+      0,
+      2.5,
+      2.5,
+      2.5
+    ],
+    "primary_metallic": 0.8,
+    "primary_smoothness": 0.8,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_colourchromeelectric",
+    "item_id": "CH_FallGuys_ColourChromeElectric",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "8E00C1",
+    "secondary_color_hex": "60FF00",
+    "primary_color": [
+      0.55529416,
+      0,
+      0.7576471,
+      1.2
+    ],
+    "secondary_color": [
+      0.37764704,
+      1.2,
+      0,
+      1.2
+    ],
+    "primary_metallic": 0.8,
+    "primary_smoothness": 0.8,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.3,
+    "cms_id": "ch_fallguys_colourpurpletrouble",
+    "item_id": "CH_FallGuys_ColourPurpleTrouble",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "7F7F7F",
+    "secondary_color_hex": "7F7F7F",
+    "primary_color": [
+      0.49803922,
+      0.49803922,
+      0.49803922,
+      1
+    ],
+    "secondary_color": [
+      0.49803922,
+      0.49803922,
+      0.49803922,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourboringdullard",
+    "item_id": "CH_FallGuys_ColourBoringDullard",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "E67B29",
+    "secondary_color_hex": "FF6500",
+    "primary_color": [
+      0.9019608,
+      0.48235294,
+      0.16078432,
+      1
+    ],
+    "secondary_color": [
+      1.1,
+      0.39794117,
+      0,
+      1.1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.8,
+    "secondary_metallic": 0.2,
+    "secondary_smoothness": 0.2,
+    "cms_id": "ch_fallguys_colourgummyguy",
+    "item_id": "CH_FallGuys_ColourGummyGuy",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFFF00",
+    "secondary_color_hex": "CECECE",
+    "primary_color": [
+      1.0447059,
+      1.2,
+      0,
+      1.2
+    ],
+    "secondary_color": [
+      0.80784315,
+      0.80784315,
+      0.80784315,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.3,
+    "cms_id": "ch_fallguys_colourhivizguy",
+    "item_id": "CH_FallGuys_ColourHiVizGuy",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "005DFF",
+    "secondary_color_hex": "00FFED",
+    "primary_color": [
+      0,
+      0.36470592,
+      1,
+      1
+    ],
+    "secondary_color": [
+      0,
+      1,
+      0.92941177,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.9,
+    "secondary_metallic": 0.2,
+    "secondary_smoothness": 0.9,
+    "cms_id": "ch_fallguys_colouriceandslippery",
+    "item_id": "CH_FallGuys_ColourIceAndSlippery",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "2CED79",
+    "secondary_color_hex": "54C995",
+    "primary_color": [
+      0.17333333,
+      0.92784315,
+      0.47411764,
+      1.3
+    ],
+    "secondary_color": [
+      0.32941177,
+      0.7882353,
+      0.58431375,
+      1
+    ],
+    "primary_metallic": 0.9,
+    "primary_smoothness": 0.7,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourjadepearlescence",
+    "item_id": "CH_FallGuys_ColourJadePearlescence",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "14983B",
+    "secondary_color_hex": "DC1B1B",
+    "primary_color": [
+      0.078431375,
+      0.59607846,
+      0.23137255,
+      1
+    ],
+    "secondary_color": [
+      0.8627451,
+      0.105882354,
+      0.105882354,
+      1
+    ],
+    "primary_metallic": 0.6,
+    "primary_smoothness": 0.8,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.8,
+    "cms_id": "ch_fallguys_colourjollybauble",
+    "item_id": "CH_FallGuys_ColourJollyBauble",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "EA71EA",
+    "secondary_color_hex": "1EA9B3",
+    "primary_color": [
+      0.91764706,
+      0.44313726,
+      0.91764706,
+      1
+    ],
+    "secondary_color": [
+      0.11764706,
+      0.6627451,
+      0.7019608,
+      1
+    ],
+    "primary_metallic": 0.2,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_colourlilacice",
+    "item_id": "CH_FallGuys_ColourLilacIce",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF0000",
+    "secondary_color_hex": "AA8D0F",
+    "primary_color": [
+      2,
+      0,
+      0,
+      2
+    ],
+    "secondary_color": [
+      0.6666667,
+      0.5529412,
+      0.05882353,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.6,
+    "secondary_smoothness": 0.6,
+    "cms_id": "ch_fallguys_colourmoltenglow",
+    "item_id": "CH_FallGuys_ColourMoltenGlow",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "57542D",
+    "secondary_color_hex": "500909",
+    "primary_color": [
+      0.34117648,
+      0.32941177,
+      0.1764706,
+      1
+    ],
+    "secondary_color": [
+      0.3137255,
+      0.03529412,
+      0.03529412,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.7,
+    "cms_id": "ch_fallguys_colourolive",
+    "item_id": "CH_FallGuys_ColourOlive",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "D3F1F4",
+    "secondary_color_hex": "9BCCC9",
+    "primary_color": [
+      0.827451,
+      0.94509804,
+      0.95686275,
+      1
+    ],
+    "secondary_color": [
+      0.60784316,
+      0.8,
+      0.7882353,
+      1
+    ],
+    "primary_metallic": 0.1,
+    "primary_smoothness": 0.9,
+    "secondary_metallic": 0.3,
+    "secondary_smoothness": 0.3,
+    "cms_id": "ch_fallguys_colourpearlescentdreams",
+    "item_id": "CH_FallGuys_ColourPearlescentDreams",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF97F2",
+    "secondary_color_hex": "FF00A2",
+    "primary_color": [
+      1,
+      0.5921569,
+      0.9490196,
+      1
+    ],
+    "secondary_color": [
+      1,
+      0,
+      0.63529414,
+      1
+    ],
+    "primary_metallic": 0.5,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.5,
+    "cms_id": "ch_fallguys_colourpinkparia",
+    "item_id": "CH_FallGuys_ColourPinkParia",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF0000",
+    "secondary_color_hex": "0000FF",
+    "primary_color": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0,
+      0,
+      1.2,
+      1.2
+    ],
+    "primary_metallic": 0.8,
+    "primary_smoothness": 0.8,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.8,
+    "cms_id": "ch_fallguys_colourredbluefoil",
+    "item_id": "CH_FallGuys_ColourRedBlueFoil",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "975B0A",
+    "secondary_color_hex": "723A22",
+    "primary_color": [
+      0.5921569,
+      0.35686275,
+      0.039215688,
+      1
+    ],
+    "secondary_color": [
+      0.44705883,
+      0.22745098,
+      0.13333334,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0.3,
+    "secondary_smoothness": 0.3,
+    "cms_id": "ch_fallguys_colourrustydusty",
+    "item_id": "CH_FallGuys_ColourRustyDusty",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "D4AE6D",
+    "secondary_color_hex": "856944",
+    "primary_color": [
+      0.83137256,
+      0.68235296,
+      0.42745098,
+      1
+    ],
+    "secondary_color": [
+      0.52156866,
+      0.4117647,
+      0.26666668,
+      1
+    ],
+    "primary_metallic": 0.3,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_coloursandstone",
+    "item_id": "CH_FallGuys_ColourSandstone",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "30D8DE",
+    "secondary_color_hex": "F73CA3",
+    "primary_color": [
+      0.1882353,
+      0.84705883,
+      0.87058824,
+      1
+    ],
+    "secondary_color": [
+      0.96862745,
+      0.23529412,
+      0.6392157,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.5,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0.85,
+    "cms_id": "ch_fallguys_colourvanillavinyl",
+    "item_id": "CH_FallGuys_ColourVanillaVinyl",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "000000",
+    "secondary_color_hex": "DABA17",
+    "primary_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.853125,
+      0.7299984,
+      0.091978826,
+      1
+    ],
+    "primary_metallic": 0.3,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.8,
+    "cms_id": "ch_fallguys_colourvelveteengold",
+    "item_id": "CH_FallGuys_ColourVelveteenGold",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "0000FF",
+    "secondary_color_hex": "00A5FF",
+    "primary_color": [
+      0,
+      0,
+      1.2,
+      1.2
+    ],
+    "secondary_color": [
+      0,
+      0.64894474,
+      1.7604352,
+      1.7604352
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.8,
+    "cms_id": "ch_fallguys_colourveryblue",
+    "item_id": "CH_FallGuys_ColourVeryBlue",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "00FF00",
+    "secondary_color_hex": "76FF00",
+    "primary_color": [
+      0,
+      1.2,
+      0,
+      1.2
+    ],
+    "secondary_color": [
+      0.4625459,
+      1.7604352,
+      0,
+      1.7604352
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.8,
+    "cms_id": "ch_fallguys_colourverygreen",
+    "item_id": "CH_FallGuys_ColourVeryGreen",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FF0000",
+    "secondary_color_hex": "FF4300",
+    "primary_color": [
+      1.2,
+      0,
+      0,
+      1.2
+    ],
+    "secondary_color": [
+      1.7604352,
+      0.26233938,
+      0,
+      1.7604352
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.8,
+    "cms_id": "ch_fallguys_colourveryred",
+    "item_id": "CH_FallGuys_ColourVeryRed",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "FFFF00",
+    "secondary_color_hex": "FFFF00",
+    "primary_color": [
+      1.2,
+      1.0400001,
+      0,
+      1.2
+    ],
+    "secondary_color": [
+      1.7604352,
+      1.4359629,
+      0,
+      1.7604352
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0,
+    "secondary_metallic": 0.8,
+    "secondary_smoothness": 0.8,
+    "cms_id": "ch_fallguys_colourveryyellow",
+    "item_id": "CH_FallGuys_ColourVeryYellow",
+    "cms_group": "costumes_colour_schemes"
+  },
+  {
+    "primary_color_hex": "000000",
+    "secondary_color_hex": "8453CD",
+    "primary_color": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.5176471,
+      0.3254902,
+      0.8039216,
+      1
+    ],
+    "primary_metallic": 0,
+    "primary_smoothness": 0.6,
+    "secondary_metallic": 0,
+    "secondary_smoothness": 0,
+    "cms_id": "ch_fallguys_colourvoidspectre",
+    "item_id": "CH_FallGuys_ColourVoidSpectre",
+    "cms_group": "costumes_colour_schemes"
+  }
+]

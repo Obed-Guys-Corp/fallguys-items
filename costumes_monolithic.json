@@ -1,0 +1,16 @@
+[
+  {
+    "costume_type": 2,
+    "image_name": "monolithic_none_01.png",
+    "cms_id": "monolithic_none_01",
+    "item_id": "NoneFullOption",
+    "cms_group": "costumes_monolithic"
+  },
+  {
+    "costume_type": 2,
+    "image_name": "monolithic_test.png",
+    "cms_id": "monolithic_test",
+    "item_id": "TestFullOption",
+    "cms_group": "costumes_monolithic"
+  }
+]

@@ -1,0 +1,1046 @@
+[
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_Angry",
+    "audio_event": "SFX_Emoji_Angry",
+    "image_name": "emoticon_wheel_angry_blast_ball.png",
+    "cms_id": "emoticon_wheel_angry_blast_ball",
+    "item_id": "Emoji_AngryBlastBall_Option",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_Celebration",
+    "audio_event": "SFX_Emoji_Celebration",
+    "image_name": "emoticon_wheel_happy_heart.png",
+    "cms_id": "emoticon_wheel_happy_heart",
+    "item_id": "Emoji_HappyHeart_Option",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_Sad",
+    "audio_event": "SFX_Emoji_Sad",
+    "image_name": "emoticon_wheel_sad_look_down.png",
+    "cms_id": "emoticon_wheel_sad_look_down",
+    "item_id": "Emoji_SadLookDown_Option",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_Happy",
+    "audio_event": "SFX_Emoji_Happy",
+    "image_name": "emoticon_wheel_surprised_crown.png",
+    "cms_id": "emoticon_wheel_surprised_crown",
+    "item_id": "Emoji_SuprisedCrown_Option",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_BigBadWolf",
+    "audio_event": "SFX_Emoji_S11_4_BigBadWolf",
+    "image_name": "emojiui_s11_4_bigbadwolf.png",
+    "cms_id": "emojiui_s11_4_bigbadwolf",
+    "item_id": "emojiui_s11_4_bigbadwolf",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_Chicken",
+    "audio_event": "SFX_Emoji_S11_4_Chicken",
+    "image_name": "emojiui_s11_4_chicken.png",
+    "cms_id": "emojiui_s11_4_chicken",
+    "item_id": "emojiui_s11_4_chicken",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_DinosaurRaptor",
+    "audio_event": "SFX_Emoji_S11_4_DinosaurRaptor",
+    "image_name": "emojiui_s11_4_dinosaurraptor.png",
+    "cms_id": "emojiui_s11_4_dinosaurraptor",
+    "item_id": "emojiui_s11_4_dinosaurraptor",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_Fries",
+    "audio_event": "SFX_Emoji_S11_4_Fries",
+    "image_name": "emojiui_s11_4_fries.png",
+    "cms_id": "emojiui_s11_4_fries",
+    "item_id": "emojiui_s11_4_fries",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_Griffin",
+    "audio_event": "SFX_Emoji_S11_4_Griffin",
+    "image_name": "emojiui_s11_4_griffin.png",
+    "cms_id": "emojiui_s11_4_griffin",
+    "item_id": "emojiui_s11_4_griffin",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_HotDog",
+    "audio_event": "SFX_Emoji_S11_4_HotDog",
+    "image_name": "emojiui_s11_4_hotdog.png",
+    "cms_id": "emojiui_s11_4_hotdog",
+    "item_id": "emojiui_s11_4_hotdog",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_IdolSupreme",
+    "audio_event": "SFX_Emoji_S11_4_IdolSupreme",
+    "image_name": "emojiui_s11_4_idolsupreme.png",
+    "cms_id": "emojiui_s11_4_idolsupreme",
+    "item_id": "emojiui_s11_4_idolsupreme",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_LuckDragon",
+    "audio_event": "SFX_Emoji_S11_4_LuckDragon",
+    "image_name": "emojiui_s11_4_luckdragon.png",
+    "cms_id": "emojiui_s11_4_luckdragon",
+    "item_id": "emojiui_s11_4_luckdragon",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_Minotaur",
+    "audio_event": "SFX_Emoji_S11_4_Minotaur",
+    "image_name": "emojiui_s11_4_minotaur.png",
+    "cms_id": "emojiui_s11_4_minotaur",
+    "item_id": "emojiui_s11_4_minotaur",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_Owl",
+    "audio_event": "SFX_Emoji_S11_4_Owl",
+    "image_name": "emojiui_s11_4_owl.png",
+    "cms_id": "emojiui_s11_4_owl",
+    "item_id": "emojiui_s11_4_owl",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_PaladinKnight",
+    "audio_event": "SFX_Emoji_S11_4_PaladinKnight",
+    "image_name": "emojiui_s11_4_paladinknight.png",
+    "cms_id": "emojiui_s11_4_paladinknight",
+    "item_id": "emojiui_s11_4_paladinknight",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_Pegwin",
+    "audio_event": "SFX_Emoji_S11_4_Pegwin",
+    "image_name": "emojiui_s11_4_pegwin.png",
+    "cms_id": "emojiui_s11_4_pegwin",
+    "item_id": "emojiui_s11_4_pegwin",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_Pigeon",
+    "audio_event": "SFX_Emoji_S11_4_Pigeon",
+    "image_name": "emojiui_s11_4_pigeon.png",
+    "cms_id": "emojiui_s11_4_pigeon",
+    "item_id": "emojiui_s11_4_pigeon",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_Slushie",
+    "audio_event": "SFX_Emoji_S11_4_Slushie",
+    "image_name": "emojiui_s11_4_slushie.png",
+    "cms_id": "emojiui_s11_4_slushie",
+    "item_id": "emojiui_s11_4_slushie",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_SnowOwl",
+    "audio_event": "SFX_Emoji_S11_4_SnowOwl",
+    "image_name": "emojiui_s11_4_snowowl.png",
+    "cms_id": "emojiui_s11_4_snowowl",
+    "item_id": "emojiui_s11_4_snowowl",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_TastyBurger",
+    "audio_event": "SFX_Emoji_S11_4_TastyBurger",
+    "image_name": "emojiui_s11_4_tastyburger.png",
+    "cms_id": "emojiui_s11_4_tastyburger",
+    "item_id": "emojiui_s11_4_tastyburger",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_Turkey",
+    "audio_event": "SFX_Emoji_S11_4_Turkey",
+    "image_name": "emojiui_s11_4_turkey.png",
+    "cms_id": "emojiui_s11_4_turkey",
+    "item_id": "emojiui_s11_4_turkey",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_4_YeetusHammer",
+    "audio_event": "SFX_Emoji_S11_4_YeetusHammer",
+    "image_name": "emojiui_s11_4_yeetushammer.png",
+    "cms_id": "emojiui_s11_4_yeetushammer",
+    "item_id": "emojiui_s11_4_yeetushammer",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_BadWolf",
+    "audio_event": "SFX_Emoji_S11_5_BadWolf",
+    "image_name": "emojiui_s11_5_baadwolf.png",
+    "cms_id": "emojiui_s11_5_baadwolf",
+    "item_id": "emojiui_s11_5_baadwolf",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_CosyWinterHat",
+    "audio_event": "SFX_Emoji_S11_5_CosyWinterHat",
+    "image_name": "emojiui_s11_5_cosywinterhat.png",
+    "cms_id": "emojiui_s11_5_cosywinterhat",
+    "item_id": "emojiui_s11_5_cosywinterhat",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_DemonGuy",
+    "audio_event": "SFX_Emoji_S11_5_DemonGuy",
+    "image_name": "emojiui_s11_5_demonguy.png",
+    "cms_id": "emojiui_s11_5_demonguy",
+    "item_id": "emojiui_s11_5_demonguy",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_FastCheetah",
+    "audio_event": "SFX_Emoji_S11_5_FastCheetah",
+    "image_name": "emojiui_s11_5_fastcheetah.png",
+    "cms_id": "emojiui_s11_5_fastcheetah",
+    "item_id": "emojiui_s11_5_fastcheetah",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_Jackalope",
+    "audio_event": "SFX_Emoji_S11_5_Jackalope",
+    "image_name": "emojiui_s11_5_jackalope.png",
+    "cms_id": "emojiui_s11_5_jackalope",
+    "item_id": "emojiui_s11_5_jackalope",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_Leprechaun",
+    "audio_event": "SFX_Emoji_S11_5_Leprechaun",
+    "image_name": "emojiui_s11_5_leprechaun.png",
+    "cms_id": "emojiui_s11_5_leprechaun",
+    "item_id": "emojiui_s11_5_leprechaun",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_PackMule",
+    "audio_event": "SFX_Emoji_S11_5_PackMule",
+    "image_name": "emojiui_s11_5_packmule.png",
+    "cms_id": "emojiui_s11_5_packmule",
+    "item_id": "emojiui_s11_5_packmule",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_Robin",
+    "audio_event": "SFX_Emoji_S11_5_Robin",
+    "image_name": "emojiui_s11_5_robin.png",
+    "cms_id": "emojiui_s11_5_robin",
+    "item_id": "emojiui_s11_5_robin",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_RocketPack",
+    "audio_event": "SFX_Emoji_S11_5_RocketPack",
+    "image_name": "emojiui_s11_5_rocketpack.png",
+    "cms_id": "emojiui_s11_5_rocketpack",
+    "item_id": "emojiui_s11_5_rocketpack",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_Sheriff",
+    "audio_event": "SFX_Emoji_S11_5_Sheriff",
+    "image_name": "emojiui_s11_5_sherriff.png",
+    "cms_id": "emojiui_s11_5_sherriff",
+    "item_id": "emojiui_s11_5_sherriff",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_StackerHamsters",
+    "audio_event": "SFX_Emoji_S11_5_StackerHamsters",
+    "image_name": "emojiui_s11_5_stackerhamsters.png",
+    "cms_id": "emojiui_s11_5_stackerhamsters",
+    "item_id": "emojiui_s11_5_stackerhamsters",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_TurboBean",
+    "audio_event": "SFX_Emoji_S11_5_TurboBean",
+    "image_name": "emojiui_s11_5_turbobean.png",
+    "cms_id": "emojiui_s11_5_turbobean",
+    "item_id": "emojiui_s11_5_turbobean",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_5_UnholyDragon",
+    "audio_event": "SFX_Emoji_S11_5_UnholyDragon",
+    "image_name": "emojiui_s11_5_unholydragon.png",
+    "cms_id": "emojiui_s11_5_unholydragon",
+    "item_id": "emojiui_s11_5_unholydragon",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_6_BeanScout",
+    "audio_event": "SFX_Emoji_S11_6_BeanScout",
+    "image_name": "emojiui_s11_6_beanscout.png",
+    "cms_id": "emojiui_s11_6_beanscout",
+    "item_id": "emojiui_s11_6_beanscout",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_6_Fireguy",
+    "audio_event": "SFX_Emoji_S11_6_Fireguy",
+    "image_name": "emojiui_s11_6_fireguy.png",
+    "cms_id": "emojiui_s11_6_fireguy",
+    "item_id": "emojiui_s11_6_fireguy",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_6_Smolface",
+    "audio_event": "SFX_Emoji_S11_6_Smolface",
+    "image_name": "emojiui_s11_6_smollface.png",
+    "cms_id": "emojiui_s11_6_smollface",
+    "item_id": "emojiui_s11_6_smollface",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_6_Squirrel",
+    "audio_event": "SFX_Emoji_S11_6_Squirrel",
+    "image_name": "emojiui_s11_6_squirrel.png",
+    "cms_id": "emojiui_s11_6_squirrel",
+    "item_id": "emojiui_s11_6_squirrel",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S11_6_StackerFrogs",
+    "audio_event": "SFX_Emoji_S11_6_StackerFrogs",
+    "image_name": "emojiui_s11_6_stackerfrogs.png",
+    "cms_id": "emojiui_s11_6_stackerfrogs",
+    "item_id": "emojiui_s11_6_stackerfrogs",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S18_Bubblegum",
+    "audio_event": "SFX_Emoji_S18_Bubblegum",
+    "image_name": "emojiui_s18_bubblegum.png",
+    "cms_id": "emojiui_s18_bubblegum",
+    "item_id": "emojiui_s18_bubblegum",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S18_Goldfish",
+    "audio_event": "SFX_Emoji_S18_Goldfish",
+    "image_name": "emojiui_s18_goldfish.png",
+    "cms_id": "emojiui_s18_goldfish",
+    "item_id": "emojiui_s18_goldfish",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S18_NoodleSpill",
+    "audio_event": "SFX_Emoji_S18_NoodleSpill",
+    "image_name": "emojiui_s18_noodlespill.png",
+    "cms_id": "emojiui_s18_noodlespill",
+    "item_id": "emojiui_s18_noodlespill",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S18_RankedS1_Ace",
+    "audio_event": "SFX_Phrase_S18_RankedS1_Ace",
+    "image_name": "emojiui_s18_rankeds1_ace.png",
+    "cms_id": "emojiui_s18_rankeds1_ace",
+    "item_id": "emojiui_s18_rankeds1_ace",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S18_RankedS1_Gold",
+    "audio_event": "SFX_Phrase_S18_RankedS1_Gold",
+    "image_name": "emojiui_s18_rankeds1_gold.png",
+    "cms_id": "emojiui_s18_rankeds1_gold",
+    "item_id": "emojiui_s18_rankeds1_gold",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Phrase_S18_RankedS1_Star",
+    "audio_event": "SFX_Phrase_S18_RankedS1_Star",
+    "image_name": "emojiui_s18_rankeds1_star.png",
+    "cms_id": "emojiui_s18_rankeds1_star",
+    "item_id": "emojiui_s18_rankeds1_star",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": true,
+    "audio_bank": "BNK_SFX_Phrase_S18_RankedS1_SuperStar",
+    "audio_event": "SFX_Phrase_S18_RankedS1_SuperStar",
+    "image_name": "emojiui_s18_rankeds1_superstar.png",
+    "cms_id": "emojiui_s18_rankeds1_superstar",
+    "item_id": "emojiui_s18_rankeds1_superstar",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S18_RobotRonin",
+    "audio_event": "SFX_Emoji_S18_RobotRonin",
+    "image_name": "emojiui_s18_robotronin.png",
+    "cms_id": "emojiui_s18_robotronin",
+    "item_id": "emojiui_s18_robotronin",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S18_Sheepish",
+    "audio_event": "SFX_Emoji_S18_Sheepish",
+    "image_name": "emojiui_s18_sheepish.png",
+    "cms_id": "emojiui_s18_sheepish",
+    "item_id": "emojiui_s18_sheepish",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S19_CoffeeMaker",
+    "audio_event": "SFX_Emoji_S19_CoffeeMaker",
+    "image_name": "emojiui_s19_0_coffeemaker.png",
+    "cms_id": "emojiui_s19_0_coffeemaker",
+    "item_id": "emojiui_s19_0_coffeemaker",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S19_Dolphin",
+    "audio_event": "SFX_Emoji_S19_Dolphin",
+    "image_name": "emojiui_s19_0_dolphin.png",
+    "cms_id": "emojiui_s19_0_dolphin",
+    "item_id": "emojiui_s19_0_dolphin",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S19_Goose",
+    "audio_event": "SFX_Emoji_S19_Goose",
+    "image_name": "emojiui_s19_0_goose.png",
+    "cms_id": "emojiui_s19_0_goose",
+    "item_id": "emojiui_s19_0_goose",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S19_LifeGuard",
+    "audio_event": "SFX_Emoji_S19_LifeGuard",
+    "image_name": "emojiui_s19_0_lifeguard.png",
+    "cms_id": "emojiui_s19_0_lifeguard",
+    "item_id": "emojiui_s19_0_lifeguard",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S19_StackerBirds",
+    "audio_event": "SFX_Emoji_S19_StackerBirds",
+    "image_name": "emojiui_s19_0_stackerbirds.png",
+    "cms_id": "emojiui_s19_0_stackerbirds",
+    "item_id": "emojiui_s19_0_stackerbirds",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S19_Rank6Ace",
+    "audio_event": "SFX_Emoji_S19_Rank6Ace",
+    "image_name": "emojiui_s19_rankedc2_ace.png",
+    "cms_id": "emojiui_s19_rankedc2_ace",
+    "item_id": "emojiui_s19_rankedc2_ace",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S19_Rank5Gold",
+    "audio_event": "SFX_Emoji_S19_Rank5Gold",
+    "image_name": "emojiui_s19_rankedc2_gold.png",
+    "cms_id": "emojiui_s19_rankedc2_gold",
+    "item_id": "emojiui_s19_rankedc2_gold",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S19_Rank7Star",
+    "audio_event": "SFX_Emoji_S19_Rank7Star",
+    "image_name": "emojiui_s19_rankedc2_star.png",
+    "cms_id": "emojiui_s19_rankedc2_star",
+    "item_id": "emojiui_s19_rankedc2_star",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": true,
+    "audio_bank": "BNK_SFX_Emoji_S19_Rank8SuperStar",
+    "audio_event": "SFX_Emoji_S19_Rank8SuperStar",
+    "image_name": "emojiui_s19_rankedc2_superstar.png",
+    "cms_id": "emojiui_s19_rankedc2_superstar",
+    "item_id": "emojiui_s19_rankedc2_superstar",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": true,
+    "audio_bank": "BNK_SFX_Emoji_S20_SlimeSuperstar",
+    "audio_event": "SFX_Emoji_S20_SlimeSuperstar",
+    "image_name": "emojiui_s20_rankedc4_superstar_slimefactory.png",
+    "cms_id": "emojiui_s20_rankedc4_superstar_slimefactory",
+    "item_id": "emojiui_s20_rankedc4_superstar_slimefactory",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S20_ItsAliveFrankestein",
+    "audio_event": "SFX_Emoji_S20_ItsAliveFrankestein",
+    "image_name": "emojiui_s20_0_itsalivefrankenstein.png",
+    "cms_id": "emojiui_s20_0_itsalivefrankenstein",
+    "item_id": "emojiui_s20_0_itsalivefrankenstein",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S20_SpookySkeleton",
+    "audio_event": "SFX_Emoji_S20_SpookySkeleton",
+    "image_name": "emojiui_s20_0_spookyskeleton.png",
+    "cms_id": "emojiui_s20_0_spookyskeleton",
+    "item_id": "emojiui_s20_0_spookyskeleton",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S20_TropicalAce",
+    "audio_event": "SFX_Emoji_S20_TropicalAce",
+    "image_name": "emojiui_s20_rankedc3_ace_tropicalbeach.png",
+    "cms_id": "emojiui_s20_rankedc3_ace_tropicalbeach",
+    "item_id": "emojiui_s20_rankedc3_ace_tropicalbeach",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S20_TropicalGold",
+    "audio_event": "SFX_Emoji_S20_TropicalGold",
+    "image_name": "emojiui_s20_rankedc3_gold_tropicalbeach.png",
+    "cms_id": "emojiui_s20_rankedc3_gold_tropicalbeach",
+    "item_id": "emojiui_s20_rankedc3_gold_tropicalbeach",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S20_TropicalStar",
+    "audio_event": "SFX_Emoji_S20_TropicalStar",
+    "image_name": "emojiui_s20_rankedc3_star_tropicalbeach.png",
+    "cms_id": "emojiui_s20_rankedc3_star_tropicalbeach",
+    "item_id": "emojiui_s20_rankedc3_star_tropicalbeach",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": true,
+    "audio_bank": "SFX_Emoji_S20_TropicalSuperstar",
+    "audio_event": "SFX_Emoji_S20_TropicalSuperstar",
+    "image_name": "emojiui_s20_rankedc3_superstar_tropicalbeach.png",
+    "cms_id": "emojiui_s20_rankedc3_superstar_tropicalbeach",
+    "item_id": "emojiui_s20_rankedc3_superstar_tropicalbeach",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S20_SlimeAce",
+    "audio_event": "SFX_Emoji_S20_SlimeAce",
+    "image_name": "emojiui_s20_rankedc4_ace_slimefactory.png",
+    "cms_id": "emojiui_s20_rankedc4_ace_slimefactory",
+    "item_id": "emojiui_s20_rankedc4_ace_slimefactory",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S20_SlimeGold",
+    "audio_event": "SFX_Emoji_S20_SlimeGold",
+    "image_name": "emojiui_s20_rankedc4_gold_slimefactory.png",
+    "cms_id": "emojiui_s20_rankedc4_gold_slimefactory",
+    "item_id": "emojiui_s20_rankedc4_gold_slimefactory",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S20_SlimeStar",
+    "audio_event": "SFX_Emoji_S20_SlimeStar",
+    "image_name": "emojiui_s20_rankedc4_star_slimefactory.png",
+    "cms_id": "emojiui_s20_rankedc4_star_slimefactory",
+    "item_id": "emojiui_s20_rankedc4_star_slimefactory",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_Sweaty",
+    "audio_event": "SFX_Emoji_S21_Sweaty",
+    "image_name": "emojiui_s22_0_sweaty.png",
+    "cms_id": "emojiui_s22_0_sweaty",
+    "item_id": "emojiui_s22_0_sweaty",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_HandHoldingFlower",
+    "audio_event": "SFX_Emoji_S21_HandHoldingFlower",
+    "image_name": "emojiui_s21_0_handholdingflower.png",
+    "cms_id": "emojiui_s21_0_handholdingflower",
+    "item_id": "emojiui_s21_0_handholdingflower",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_HeartbrokenSad",
+    "audio_event": "SFX_Emoji_S21_HeartbrokenSad",
+    "image_name": "emojiui_s21_0_heartbrokensad.png",
+    "cms_id": "emojiui_s21_0_heartbrokensad",
+    "item_id": "emojiui_s21_0_heartbrokensad",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_LaunghingCuteHippo",
+    "audio_event": "SFX_Emoji_S21_LaunghingCuteHippo",
+    "image_name": "emojiui_s21_0_laughingcutehippo.png",
+    "cms_id": "emojiui_s21_0_laughingcutehippo",
+    "item_id": "emojiui_s21_0_laughingcutehippo",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_ToothFairy",
+    "audio_event": "SFX_Emoji_ToothFairy",
+    "image_name": "emojiui_s21_0_toothfairy.png",
+    "cms_id": "emojiui_s21_0_toothfairy",
+    "item_id": "emojiui_s21_0_toothfairy",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_ToucanTriumph",
+    "audio_event": "SFX_Emoji_ToucanTriumph",
+    "image_name": "emojiui_s21_0_toucantriumph.png",
+    "cms_id": "emojiui_s21_0_toucantriumph",
+    "item_id": "emojiui_s21_0_toucantriumph",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S20_WinterAce",
+    "audio_event": "SFX_Emoji_S20_WinterAce",
+    "image_name": "emojiui_s21_rankedc5_ace_winterbreak.png",
+    "cms_id": "emojiui_s21_rankedc5_ace_winterbreak",
+    "item_id": "emojiui_s21_rankedc5_ace_winterbreak",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S20_WinterGold",
+    "audio_event": "SFX_Emoji_S20_WinterGold",
+    "image_name": "emojiui_s21_rankedc5_gold_winterbreak.png",
+    "cms_id": "emojiui_s21_rankedc5_gold_winterbreak",
+    "item_id": "emojiui_s21_rankedc5_gold_winterbreak",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S20_WinterStar",
+    "audio_event": "SFX_Emoji_S20_WinterStar",
+    "image_name": "emojiui_s21_rankedc5_star_winterbreak.png",
+    "cms_id": "emojiui_s21_rankedc5_star_winterbreak",
+    "item_id": "emojiui_s21_rankedc5_star_winterbreak",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": true,
+    "audio_bank": "BNK_SFX_Emoji_S20_WinterSuperstar",
+    "audio_event": "SFX_Emoji_S20_WinterSuperstar",
+    "image_name": "emojiui_s21_rankedc5_superstar_winterbreak.png",
+    "cms_id": "emojiui_s21_rankedc5_superstar_winterbreak",
+    "item_id": "emojiui_s21_rankedc5_superstar_winterbreak",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_MythsAce",
+    "audio_event": "SFX_Emoji_MythsAce",
+    "image_name": "emojiui_s21_rankedc6_mythslegends_ace.png",
+    "cms_id": "emojiui_s21_rankedc6_mythslegends_ace",
+    "item_id": "emojiui_s21_rankedc6_mythslegends_ace",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_MythsGold",
+    "audio_event": "SFX_Emoji_MythsGold",
+    "image_name": "emojiui_s21_rankedc6_mythslegends_gold.png",
+    "cms_id": "emojiui_s21_rankedc6_mythslegends_gold",
+    "item_id": "emojiui_s21_rankedc6_mythslegends_gold",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_MythsStar",
+    "audio_event": "SFX_Emoji_MythsStar",
+    "image_name": "emojiui_s21_rankedc6_mythslegends_star.png",
+    "cms_id": "emojiui_s21_rankedc6_mythslegends_star",
+    "item_id": "emojiui_s21_rankedc6_mythslegends_star",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": true,
+    "audio_bank": "BNK_SFX_Emoji_S21_MythsSuperstar",
+    "audio_event": "SFX_Emoji_MythsSuperstar",
+    "image_name": "emojiui_s21_rankedc6_mythslegends_superstar.png",
+    "cms_id": "emojiui_s21_rankedc6_mythslegends_superstar",
+    "item_id": "emojiui_s21_rankedc6_mythslegends_superstar",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_Polarbear",
+    "audio_event": "SFX_Emoji_S21_Polarbear",
+    "image_name": "emojiui_s22_0_awesomepolarbear.png",
+    "cms_id": "emojiui_s22_0_awesomepolarbear",
+    "item_id": "emojiui_s22_0_awesomepolarbear",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": true,
+    "audio_bank": "BNK_SFX_Emoji_S21_WoodlandSuperstar",
+    "audio_event": "SFX_Emoji_S21_WoodlandSuperstar",
+    "image_name": "emojiui_s21_rankedc9_woodland_superstar.png",
+    "cms_id": "emojiui_s21_rankedc9_woodland_superstar",
+    "item_id": "emojiui_s21_rankedc9_woodland_superstar",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_0_AngryBear",
+    "audio_event": "SFX_Emoji_S21_0_AngryBear",
+    "image_name": "emojiui_s21_0_angrybear.png",
+    "cms_id": "emojiui_s21_0_angrybear",
+    "item_id": "emojiui_s21_0_angrybear",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_0_AprilFoolsHaHaPoint",
+    "audio_event": "SFX_Emoji_S21_0_AprilFoolsHaHaPoint",
+    "image_name": "emojiui_s21_0_aprilfoolshahapoint.png",
+    "cms_id": "emojiui_s21_0_aprilfoolshahapoint",
+    "item_id": "emojiui_s21_0_aprilfoolshahapoint",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_0_HonkNose",
+    "audio_event": "SFX_Emoji_S21_0_HonkNose",
+    "image_name": "emojiui_s21_0_aprilfoolshonknose.png",
+    "cms_id": "emojiui_s21_0_aprilfoolshonknose",
+    "item_id": "emojiui_s21_0_aprilfoolshonknose",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_0_AprilFoolsRollWithIt",
+    "audio_event": "SFX_Emoji_S21_0_AprilFoolsRollWithIt",
+    "image_name": "emojiui_s21_0_aprilfoolsrollwithit.png",
+    "cms_id": "emojiui_s21_0_aprilfoolsrollwithit",
+    "item_id": "emojiui_s21_0_aprilfoolsrollwithit",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_0_BrrrrCold",
+    "audio_event": "SFX_Emoji_S21_0_BrrrrCold",
+    "image_name": "emojiui_s21_0_brrrrcold.png",
+    "cms_id": "emojiui_s21_0_brrrrcold",
+    "item_id": "emojiui_s21_0_brrrrcold",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_0_HauntedTree",
+    "audio_event": "SFX_Emoji_S21_0_HauntedTree",
+    "image_name": "emojiui_s21_0_hauntedtree.png",
+    "cms_id": "emojiui_s21_0_hauntedtree",
+    "item_id": "emojiui_s21_0_hauntedtree",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_0_HoneyPot",
+    "audio_event": "SFX_Emoji_S21_0_HoneyPot",
+    "image_name": "emojiui_s21_0_honeypot.png",
+    "cms_id": "emojiui_s21_0_honeypot",
+    "item_id": "emojiui_s21_0_honeypot",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_0_JekyllAndHyde",
+    "audio_event": "SFX_Emoji_S21_0_JekyllAndHyde",
+    "image_name": "emojiui_s21_0_jekyllandhyde.png",
+    "cms_id": "emojiui_s21_0_jekyllandhyde",
+    "item_id": "emojiui_s21_0_jekyllandhyde",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_LongCat",
+    "audio_event": "SFX_Emoji_S21_LongCat",
+    "image_name": "emojiui_s21_0_longcat.png",
+    "cms_id": "emojiui_s21_0_longcat",
+    "item_id": "emojiui_s21_0_longcat",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_RobotChicken",
+    "audio_event": "SFX_Emoji_S21_RobotChicken",
+    "image_name": "emojiui_s21_0_robotchicken.png",
+    "cms_id": "emojiui_s21_0_robotchicken",
+    "item_id": "emojiui_s21_0_robotchicken",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_0_SillyMoose",
+    "audio_event": "SFX_Emoji_S21_0_SillyMoose",
+    "image_name": "emojiui_s21_0_sillymoose.png",
+    "cms_id": "emojiui_s21_0_sillymoose",
+    "item_id": "emojiui_s21_0_sillymoose",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_SlipAndSlide",
+    "audio_event": "SFX_Emoji_S21_SlipAndSlide",
+    "image_name": "emojiui_s21_0_slipandslide.png",
+    "cms_id": "emojiui_s21_0_slipandslide",
+    "item_id": "emojiui_s21_0_slipandslide",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_UnleashTheKraken",
+    "audio_event": "SFX_Emoji_S21_UnleashTheKraken",
+    "image_name": "emojiui_s21_0_unleashthekraken.png",
+    "cms_id": "emojiui_s21_0_unleashthekraken",
+    "item_id": "emojiui_s21_0_unleashthekraken",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_HalloweenAce",
+    "audio_event": "SFX_Emoji_S21_HalloweenAce",
+    "image_name": "emojiui_s21_rankedc10_halloween_ace.png",
+    "cms_id": "emojiui_s21_rankedc10_halloween_ace",
+    "item_id": "emojiui_s21_rankedc10_halloween_ace",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_HalloweenGold",
+    "audio_event": "SFX_Emoji_S21_HalloweenGold",
+    "image_name": "emojiui_s21_rankedc10_halloween_gold.png",
+    "cms_id": "emojiui_s21_rankedc10_halloween_gold",
+    "item_id": "emojiui_s21_rankedc10_halloween_gold",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_HalloweenStar",
+    "audio_event": "SFX_Emoji_S21_HalloweenStar",
+    "image_name": "emojiui_s21_rankedc10_halloween_star.png",
+    "cms_id": "emojiui_s21_rankedc10_halloween_star",
+    "item_id": "emojiui_s21_rankedc10_halloween_star",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": true,
+    "audio_bank": "BNK_SFX_Emoji_S21_HalloweenSuperstar",
+    "audio_event": "SFX_Emoji_S21_HalloweenSuperstar",
+    "image_name": "emojiui_s21_rankedc10_halloween_superstar.png",
+    "cms_id": "emojiui_s21_rankedc10_halloween_superstar",
+    "item_id": "emojiui_s21_rankedc10_halloween_superstar",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_WinterAce",
+    "audio_event": "SFX_Emoji_S21_WinterAce",
+    "image_name": "emojiui_s21_rankedc11_winter_ace.png",
+    "cms_id": "emojiui_s21_rankedc11_winter_ace",
+    "item_id": "emojiui_s21_rankedc11_winter_ace",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_WinterGold",
+    "audio_event": "SFX_Emoji_S21_WinterGold",
+    "image_name": "emojiui_s21_rankedc11_winter_gold.png",
+    "cms_id": "emojiui_s21_rankedc11_winter_gold",
+    "item_id": "emojiui_s21_rankedc11_winter_gold",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_WinterStar",
+    "audio_event": "SFX_Emoji_S21_WinterStar",
+    "image_name": "emojiui_s21_rankedc11_winter_star.png",
+    "cms_id": "emojiui_s21_rankedc11_winter_star",
+    "item_id": "emojiui_s21_rankedc11_winter_star",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": true,
+    "audio_bank": "BNK_SFX_Emoji_S21_WinterSuperstar",
+    "audio_event": "SFX_Emoji_S21_WinterSuperstar",
+    "image_name": "emojiui_s21_rankedc11_winter_superstar.png",
+    "cms_id": "emojiui_s21_rankedc11_winter_superstar",
+    "item_id": "emojiui_s21_rankedc11_winter_superstar",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_ComedyAce",
+    "audio_event": "SFX_Emoji_S21_ComedyAce",
+    "image_name": "emojiui_s21_rankedc7_comedy_ace.png",
+    "cms_id": "emojiui_s21_rankedc7_comedy_ace",
+    "item_id": "emojiui_s21_rankedc7_comedy_ace",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_ComedyGold",
+    "audio_event": "SFX_Emoji_S21_ComedyGold",
+    "image_name": "emojiui_s21_rankedc7_comedy_gold.png",
+    "cms_id": "emojiui_s21_rankedc7_comedy_gold",
+    "item_id": "emojiui_s21_rankedc7_comedy_gold",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": true,
+    "audio_bank": "BNK_SFX_Emoji_S21_ComedySuperstar",
+    "audio_event": "SFX_Emoji_S21_ComedySuperstar",
+    "image_name": "emojiui_s21_rankedc7_comedy_ss2.png",
+    "cms_id": "emojiui_s21_rankedc7_comedy_ss2",
+    "item_id": "emojiui_s21_rankedc7_comedy_ss2",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_ComedyStar",
+    "audio_event": "SFX_Emoji_S21_ComedyStar",
+    "image_name": "emojiui_s21_rankedc7_comedy_star.png",
+    "cms_id": "emojiui_s21_rankedc7_comedy_star",
+    "item_id": "emojiui_s21_rankedc7_comedy_star",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_WaterAce",
+    "audio_event": "SFX_Emoji_S21_WaterAce",
+    "image_name": "emojiui_s21_rankedc8_water_ace.png",
+    "cms_id": "emojiui_s21_rankedc8_water_ace",
+    "item_id": "emojiui_s21_rankedc8_water_ace",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_WaterGold",
+    "audio_event": "SFX_Emoji_S21_WaterGold",
+    "image_name": "emojiui_s21_rankedc8_water_gold.png",
+    "cms_id": "emojiui_s21_rankedc8_water_gold",
+    "item_id": "emojiui_s21_rankedc8_water_gold",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_WaterStar",
+    "audio_event": "SFX_Emoji_S21_WaterStar",
+    "image_name": "emojiui_s21_rankedc8_water_star.png",
+    "cms_id": "emojiui_s21_rankedc8_water_star",
+    "item_id": "emojiui_s21_rankedc8_water_star",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": true,
+    "audio_bank": "BNK_SFX_Emoji_S21_WaterSuperstar",
+    "audio_event": "SFX_Emoji_S21_WaterSuperstar",
+    "image_name": "emojiui_s21_rankedc8_water_superstar.png",
+    "cms_id": "emojiui_s21_rankedc8_water_superstar",
+    "item_id": "emojiui_s21_rankedc8_water_superstar",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_WoodlandAce",
+    "audio_event": "SFX_Emoji_S21_WoodlandAce",
+    "image_name": "emojiui_s21_rankedc9_woodland_ace.png",
+    "cms_id": "emojiui_s21_rankedc9_woodland_ace",
+    "item_id": "emojiui_s21_rankedc9_woodland_ace",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_WoodlandGold",
+    "audio_event": "SFX_Emoji_S21_WoodlandGold",
+    "image_name": "emojiui_s21_rankedc9_woodland_gold.png",
+    "cms_id": "emojiui_s21_rankedc9_woodland_gold",
+    "item_id": "emojiui_s21_rankedc9_woodland_gold",
+    "cms_group": "cosmetics_emoticons"
+  },
+  {
+    "shiny": false,
+    "audio_bank": "BNK_SFX_Emoji_S21_WoodlandStar",
+    "audio_event": "SFX_Emoji_S21_WoodlandStar",
+    "image_name": "emojiui_s21_rankedc9_woodland_star.png",
+    "cms_id": "emojiui_s21_rankedc9_woodland_star",
+    "item_id": "emojiui_s21_rankedc9_woodland_star",
+    "cms_group": "cosmetics_emoticons"
+  }
+]

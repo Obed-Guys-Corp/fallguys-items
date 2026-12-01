@@ -1,0 +1,2132 @@
+[
+  {
+    "image_name": "nameplate_generic_001.png",
+    "cms_id": "nameplate_generic_001",
+    "item_id": "Nameplate_001",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_002.png",
+    "cms_id": "nameplate_generic_002",
+    "item_id": "Nameplate_002",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_003.png",
+    "cms_id": "nameplate_generic_003",
+    "item_id": "Nameplate_003",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_004.png",
+    "cms_id": "nameplate_generic_004",
+    "item_id": "Nameplate_004",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_005.png",
+    "cms_id": "nameplate_generic_005",
+    "item_id": "Nameplate_005",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_006.png",
+    "cms_id": "nameplate_generic_006",
+    "item_id": "Nameplate_006",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_007.png",
+    "cms_id": "nameplate_generic_007",
+    "item_id": "Nameplate_007",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_008.png",
+    "cms_id": "nameplate_generic_008",
+    "item_id": "Nameplate_008",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_009.png",
+    "cms_id": "nameplate_generic_009",
+    "item_id": "Nameplate_009",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_010.png",
+    "cms_id": "nameplate_generic_010",
+    "item_id": "Nameplate_010",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_011.png",
+    "cms_id": "nameplate_generic_011",
+    "item_id": "Nameplate_011",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_012.png",
+    "cms_id": "nameplate_generic_012",
+    "item_id": "Nameplate_012",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_013.png",
+    "cms_id": "nameplate_generic_013",
+    "item_id": "Nameplate_013",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_014.png",
+    "cms_id": "nameplate_generic_014",
+    "item_id": "Nameplate_014",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_015.png",
+    "cms_id": "nameplate_generic_015",
+    "item_id": "Nameplate_015",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_016.png",
+    "cms_id": "nameplate_generic_016",
+    "item_id": "Nameplate_016",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_017.png",
+    "cms_id": "nameplate_generic_017",
+    "item_id": "Nameplate_017",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_018.png",
+    "cms_id": "nameplate_generic_018",
+    "item_id": "Nameplate_018",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_019.png",
+    "cms_id": "nameplate_generic_019",
+    "item_id": "Nameplate_019",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_020.png",
+    "cms_id": "nameplate_generic_020",
+    "item_id": "Nameplate_020",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_021.png",
+    "cms_id": "nameplate_generic_021",
+    "item_id": "Nameplate_021",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_022.png",
+    "cms_id": "nameplate_generic_022",
+    "item_id": "Nameplate_022",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_023.png",
+    "cms_id": "nameplate_generic_023",
+    "item_id": "Nameplate_023",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_024.png",
+    "cms_id": "nameplate_generic_024",
+    "item_id": "Nameplate_024",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_025.png",
+    "cms_id": "nameplate_generic_025",
+    "item_id": "Nameplate_025",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_026.png",
+    "cms_id": "nameplate_generic_026",
+    "item_id": "Nameplate_026",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_027.png",
+    "cms_id": "nameplate_generic_027",
+    "item_id": "Nameplate_027",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_028.png",
+    "cms_id": "nameplate_generic_028",
+    "item_id": "Nameplate_028",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_029.png",
+    "cms_id": "nameplate_generic_029",
+    "item_id": "Nameplate_029",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_030.png",
+    "cms_id": "nameplate_generic_030",
+    "item_id": "Nameplate_030",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_031.png",
+    "cms_id": "nameplate_generic_031",
+    "item_id": "Nameplate_031",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_032.png",
+    "cms_id": "nameplate_generic_032",
+    "item_id": "Nameplate_032",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_033.png",
+    "cms_id": "nameplate_generic_033",
+    "item_id": "Nameplate_033",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_034.png",
+    "cms_id": "nameplate_generic_034",
+    "item_id": "Nameplate_034",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_035.png",
+    "cms_id": "nameplate_generic_035",
+    "item_id": "Nameplate_035",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_036.png",
+    "cms_id": "nameplate_generic_036",
+    "item_id": "Nameplate_036",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_037.png",
+    "cms_id": "nameplate_generic_037",
+    "item_id": "Nameplate_037",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_038.png",
+    "cms_id": "nameplate_generic_038",
+    "item_id": "Nameplate_038",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_039.png",
+    "cms_id": "nameplate_generic_039",
+    "item_id": "Nameplate_039",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_040.png",
+    "cms_id": "nameplate_generic_040",
+    "item_id": "Nameplate_040",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_041.png",
+    "cms_id": "nameplate_generic_041",
+    "item_id": "Nameplate_041",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_042.png",
+    "cms_id": "nameplate_generic_042",
+    "item_id": "Nameplate_042",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_043.png",
+    "cms_id": "nameplate_generic_043",
+    "item_id": "Nameplate_043",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_generic_044.png",
+    "cms_id": "nameplate_generic_044",
+    "item_id": "Nameplate_044",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s4_045.png",
+    "cms_id": "nameplate_s4_045",
+    "item_id": "Nameplate_045",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s4_046.png",
+    "cms_id": "nameplate_s4_046",
+    "item_id": "Nameplate_046",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s4_047.png",
+    "cms_id": "nameplate_s4_047",
+    "item_id": "Nameplate_047",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s4_048.png",
+    "cms_id": "nameplate_s4_048",
+    "item_id": "Nameplate_048",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s4_049.png",
+    "cms_id": "nameplate_s4_049",
+    "item_id": "Nameplate_049",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s4_050.png",
+    "cms_id": "nameplate_s4_050",
+    "item_id": "Nameplate_050",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s4_051.png",
+    "cms_id": "nameplate_s4_051",
+    "item_id": "Nameplate_051",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s4_052.png",
+    "cms_id": "nameplate_s4_052",
+    "item_id": "Nameplate_052",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s4_053.png",
+    "cms_id": "nameplate_s4_053",
+    "item_id": "Nameplate_053",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s4_054.png",
+    "cms_id": "nameplate_s4_054",
+    "item_id": "Nameplate_054",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_event_reward_001.png",
+    "cms_id": "nameplate_event_reward_001",
+    "item_id": "Nameplate_event_reward_001",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_event_reward_002.png",
+    "cms_id": "nameplate_event_reward_002",
+    "item_id": "Nameplate_event_reward_002",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_event_reward_003.png",
+    "cms_id": "nameplate_event_reward_003",
+    "item_id": "Nameplate_event_reward_003",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_event_reward_004.png",
+    "cms_id": "nameplate_event_reward_004",
+    "item_id": "Nameplate_event_reward_004",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_event_reward_005.png",
+    "cms_id": "nameplate_event_reward_005",
+    "item_id": "Nameplate_event_reward_005",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s5_001.png",
+    "cms_id": "nameplate_s5_001",
+    "item_id": "Nameplate_S05_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s5_002.png",
+    "cms_id": "nameplate_s5_002",
+    "item_id": "Nameplate_S05_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s5_003.png",
+    "cms_id": "nameplate_s5_003",
+    "item_id": "Nameplate_S05_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s5_004.png",
+    "cms_id": "nameplate_s5_004",
+    "item_id": "Nameplate_S05_04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s5_005.png",
+    "cms_id": "nameplate_s5_005",
+    "item_id": "Nameplate_S05_05",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s5_006.png",
+    "cms_id": "nameplate_s5_006",
+    "item_id": "Nameplate_S05_06",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s5_007.png",
+    "cms_id": "nameplate_s5_007",
+    "item_id": "Nameplate_S05_07",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s5_008.png",
+    "cms_id": "nameplate_s5_008",
+    "item_id": "Nameplate_S05_08",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s5_009.png",
+    "cms_id": "nameplate_s5_009",
+    "item_id": "Nameplate_S05_09",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s5_010.png",
+    "cms_id": "nameplate_s5_010",
+    "item_id": "Nameplate_S05_10",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s5_011.png",
+    "cms_id": "nameplate_s5_011",
+    "item_id": "Nameplate_S05_11",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_01.png",
+    "cms_id": "nameplate_ss1_01",
+    "item_id": "Nameplate_S07_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_02.png",
+    "cms_id": "nameplate_ss1_02",
+    "item_id": "Nameplate_S07_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_03.png",
+    "cms_id": "nameplate_ss1_03",
+    "item_id": "Nameplate_S07_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_04.png",
+    "cms_id": "nameplate_ss1_04",
+    "item_id": "Nameplate_S07_04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_05.png",
+    "cms_id": "nameplate_ss1_05",
+    "item_id": "Nameplate_S07_05",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_06.png",
+    "cms_id": "nameplate_ss1_06",
+    "item_id": "Nameplate_S07_06",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_07.png",
+    "cms_id": "nameplate_ss1_07",
+    "item_id": "Nameplate_S07_07",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_08.png",
+    "cms_id": "nameplate_ss1_08",
+    "item_id": "Nameplate_S07_08",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_09.png",
+    "cms_id": "nameplate_ss1_09",
+    "item_id": "Nameplate_S07_09",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_1_bluejay.png",
+    "cms_id": "nameplate_ss1_1_bluejay",
+    "item_id": "Nameplate_S07_1_bluejay",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_1_budgie03.png",
+    "cms_id": "nameplate_ss1_1_budgie03",
+    "item_id": "Nameplate_S07_1_budgie03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_1_condor.png",
+    "cms_id": "nameplate_ss1_1_condor",
+    "item_id": "Nameplate_S07_1_condor",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_1_emu.png",
+    "cms_id": "nameplate_ss1_1_emu",
+    "item_id": "Nameplate_S07_1_emu",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_10.png",
+    "cms_id": "nameplate_ss1_10",
+    "item_id": "Nameplate_S07_10",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_11.png",
+    "cms_id": "nameplate_ss1_11",
+    "item_id": "Nameplate_S07_11",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_12.png",
+    "cms_id": "nameplate_ss1_12",
+    "item_id": "Nameplate_S07_12",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_13.png",
+    "cms_id": "nameplate_ss1_13",
+    "item_id": "Nameplate_S07_13",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_14.png",
+    "cms_id": "nameplate_ss1_14",
+    "item_id": "Nameplate_S07_14",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_15.png",
+    "cms_id": "nameplate_ss1_15",
+    "item_id": "Nameplate_S07_15",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_16.png",
+    "cms_id": "nameplate_ss1_16",
+    "item_id": "Nameplate_S07_16",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_17.png",
+    "cms_id": "nameplate_ss1_17",
+    "item_id": "Nameplate_S07_17",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_18.png",
+    "cms_id": "nameplate_ss1_18",
+    "item_id": "Nameplate_S07_18",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_19.png",
+    "cms_id": "nameplate_ss1_19",
+    "item_id": "Nameplate_S07_19",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_20.png",
+    "cms_id": "nameplate_ss1_20",
+    "item_id": "Nameplate_S07_20",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_budgie02.png",
+    "cms_id": "nameplate_ss1_budgie02",
+    "item_id": "Nameplate_S07_budgie02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_eagle01.png",
+    "cms_id": "nameplate_ss1_eagle01",
+    "item_id": "Nameplate_S07_eagle01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_eagle02.png",
+    "cms_id": "nameplate_ss1_eagle02",
+    "item_id": "Nameplate_S07_eagle02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_eagle03.png",
+    "cms_id": "nameplate_ss1_eagle03",
+    "item_id": "Nameplate_S07_eagle03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_mockingbird.png",
+    "cms_id": "nameplate_ss1_mockingbird",
+    "item_id": "Nameplate_S07_mockingbird",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss1_pelican.png",
+    "cms_id": "nameplate_ss1_pelican",
+    "item_id": "Nameplate_S07_pelican",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_default_01.png",
+    "cms_id": "nameplate_default_01",
+    "item_id": "Nameplate_Default_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_crownrank_001.png",
+    "cms_id": "nameplate_crownrank_001",
+    "item_id": "Nameplate_Crownrank_001",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_crownrank_002.png",
+    "cms_id": "nameplate_crownrank_002",
+    "item_id": "Nameplate_Crownrank_002",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_crownrank_003.png",
+    "cms_id": "nameplate_crownrank_003",
+    "item_id": "Nameplate_Crownrank_003",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_crownrank_004.png",
+    "cms_id": "nameplate_crownrank_004",
+    "item_id": "Nameplate_Crownrank_004",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_crownrank_005.png",
+    "cms_id": "nameplate_crownrank_005",
+    "item_id": "Nameplate_Crownrank_005",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_crownrank_006.png",
+    "cms_id": "nameplate_crownrank_006",
+    "item_id": "Nameplate_Crownrank_006",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_crownrank_007.png",
+    "cms_id": "nameplate_crownrank_007",
+    "item_id": "Nameplate_Crownrank_007",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_crownrank_008.png",
+    "cms_id": "nameplate_crownrank_008",
+    "item_id": "Nameplate_Crownrank_008",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_crownrank_009.png",
+    "cms_id": "nameplate_crownrank_009",
+    "item_id": "Nameplate_Crownrank_009",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_crownrank_010.png",
+    "cms_id": "nameplate_crownrank_010",
+    "item_id": "Nameplate_Crownrank_010",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_001.png",
+    "cms_id": "nameplate_s6_001",
+    "item_id": "Nameplate_S06_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_002.png",
+    "cms_id": "nameplate_s6_002",
+    "item_id": "Nameplate_S06_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_003.png",
+    "cms_id": "nameplate_s6_003",
+    "item_id": "Nameplate_S06_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_004.png",
+    "cms_id": "nameplate_s6_004",
+    "item_id": "Nameplate_S06_04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_005.png",
+    "cms_id": "nameplate_s6_005",
+    "item_id": "Nameplate_S06_05",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_006.png",
+    "cms_id": "nameplate_s6_006",
+    "item_id": "Nameplate_S06_06",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_007.png",
+    "cms_id": "nameplate_s6_007",
+    "item_id": "Nameplate_S06_07",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_008.png",
+    "cms_id": "nameplate_s6_008",
+    "item_id": "Nameplate_S06_08",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_009.png",
+    "cms_id": "nameplate_s6_009",
+    "item_id": "Nameplate_S06_09",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_010.png",
+    "cms_id": "nameplate_s6_010",
+    "item_id": "Nameplate_S06_10",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_011.png",
+    "cms_id": "nameplate_s6_011",
+    "item_id": "Nameplate_S06_11",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_012.png",
+    "cms_id": "nameplate_s6_012",
+    "item_id": "Nameplate_S06_12",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_013.png",
+    "cms_id": "nameplate_s6_013",
+    "item_id": "Nameplate_S06_13",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_014.png",
+    "cms_id": "nameplate_s6_014",
+    "item_id": "Nameplate_S06_14",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_015.png",
+    "cms_id": "nameplate_s6_015",
+    "item_id": "Nameplate_S06_15",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_016.png",
+    "cms_id": "nameplate_s6_016",
+    "item_id": "Nameplate_S06_16",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_017.png",
+    "cms_id": "nameplate_s6_017",
+    "item_id": "Nameplate_S06_17",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_018.png",
+    "cms_id": "nameplate_s6_018",
+    "item_id": "Nameplate_S06_18",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_019.png",
+    "cms_id": "nameplate_s6_019",
+    "item_id": "Nameplate_S06_19",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_020.png",
+    "cms_id": "nameplate_s6_020",
+    "item_id": "Nameplate_S06_20",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_021.png",
+    "cms_id": "nameplate_s6_021",
+    "item_id": "Nameplate_S06_21",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_022.png",
+    "cms_id": "nameplate_s6_022",
+    "item_id": "Nameplate_S06_22",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_023.png",
+    "cms_id": "nameplate_s6_023",
+    "item_id": "Nameplate_S06_23",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_024.png",
+    "cms_id": "nameplate_s6_024",
+    "item_id": "Nameplate_S06_24",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_025.png",
+    "cms_id": "nameplate_s6_025",
+    "item_id": "Nameplate_S06_25",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_026.png",
+    "cms_id": "nameplate_s6_026",
+    "item_id": "Nameplate_S06_26",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_027.png",
+    "cms_id": "nameplate_s6_027",
+    "item_id": "Nameplate_S06_27",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_s6_028.png",
+    "cms_id": "nameplate_s6_028",
+    "item_id": "Nameplate_S06_28",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_01.png",
+    "cms_id": "nameplate_ss02_01",
+    "item_id": "Nameplate_S08_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_02.png",
+    "cms_id": "nameplate_ss02_02",
+    "item_id": "Nameplate_S08_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_03.png",
+    "cms_id": "nameplate_ss02_03",
+    "item_id": "Nameplate_S08_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_04.png",
+    "cms_id": "nameplate_ss02_04",
+    "item_id": "Nameplate_S08_04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_05.png",
+    "cms_id": "nameplate_ss02_05",
+    "item_id": "Nameplate_S08_05",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_06.png",
+    "cms_id": "nameplate_ss02_06",
+    "item_id": "Nameplate_S08_06",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_07.png",
+    "cms_id": "nameplate_ss02_07",
+    "item_id": "Nameplate_S08_07",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_08.png",
+    "cms_id": "nameplate_ss02_08",
+    "item_id": "Nameplate_S08_08",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_09.png",
+    "cms_id": "nameplate_ss02_09",
+    "item_id": "Nameplate_S08_09",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_10.png",
+    "cms_id": "nameplate_ss02_10",
+    "item_id": "Nameplate_S08_10",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_11.png",
+    "cms_id": "nameplate_ss02_11",
+    "item_id": "Nameplate_S08_11",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_12.png",
+    "cms_id": "nameplate_ss02_12",
+    "item_id": "Nameplate_S08_12",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_13.png",
+    "cms_id": "nameplate_ss02_13",
+    "item_id": "Nameplate_S08_13",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_14.png",
+    "cms_id": "nameplate_ss02_14",
+    "item_id": "Nameplate_S08_14",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_15.png",
+    "cms_id": "nameplate_ss02_15",
+    "item_id": "Nameplate_S08_15",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_16.png",
+    "cms_id": "nameplate_ss02_16",
+    "item_id": "Nameplate_S08_16",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_canary_01.png",
+    "cms_id": "nameplate_ss02_canary_01",
+    "item_id": "Nameplate_S08_canary_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_event_fgspaceprogram.png",
+    "cms_id": "nameplate_ss02_event_fgspaceprogram",
+    "item_id": "Nameplate_S08_event_fgspaceprogram",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_event_hexathon.png",
+    "cms_id": "nameplate_ss02_event_hexathon",
+    "item_id": "Nameplate_S08_event_hexathon",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_event_ss3reveal.png",
+    "cms_id": "nameplate_ss02_event_ss3reveal",
+    "item_id": "Nameplate_S08_event_ss3reveal",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_event_trickerortreater.png",
+    "cms_id": "nameplate_ss02_event_trickerortreater",
+    "item_id": "Nameplate_S08_event_trickerortreater",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_event_wormhole.png",
+    "cms_id": "nameplate_ss02_event_wormhole",
+    "item_id": "Nameplate_S08_event_wormhole",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_falcon_01.png",
+    "cms_id": "nameplate_ss02_falcon_01",
+    "item_id": "Nameplate_S08_falcon_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_falcon_02.png",
+    "cms_id": "nameplate_ss02_falcon_02",
+    "item_id": "Nameplate_S08_falcon_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_falcon_03.png",
+    "cms_id": "nameplate_ss02_falcon_03",
+    "item_id": "Nameplate_S08_falcon_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_falltronic.png",
+    "cms_id": "nameplate_ss02_falltronic",
+    "item_id": "Nameplate_S08_falltronic",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_osprey_01.png",
+    "cms_id": "nameplate_ss02_osprey_01",
+    "item_id": "Nameplate_S08_osprey_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_osprey_02.png",
+    "cms_id": "nameplate_ss02_osprey_02",
+    "item_id": "Nameplate_S08_osprey_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_osprey_03.png",
+    "cms_id": "nameplate_ss02_osprey_03",
+    "item_id": "Nameplate_S08_osprey_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_parrot_01.png",
+    "cms_id": "nameplate_ss02_parrot_01",
+    "item_id": "Nameplate_S08_parrot_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_parrot_02.png",
+    "cms_id": "nameplate_ss02_parrot_02",
+    "item_id": "Nameplate_S08_parrot_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_parrot_03.png",
+    "cms_id": "nameplate_ss02_parrot_03",
+    "item_id": "Nameplate_S08_parrot_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_plover_01.png",
+    "cms_id": "nameplate_ss02_plover_01",
+    "item_id": "Nameplate_S08_plover_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_sparrow_01.png",
+    "cms_id": "nameplate_ss02_sparrow_01",
+    "item_id": "Nameplate_S08_sparrow_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_sparrow_02.png",
+    "cms_id": "nameplate_ss02_sparrow_02",
+    "item_id": "Nameplate_S08_sparrow_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_1_duck_01.png",
+    "cms_id": "nameplate_ss02_1_duck_01",
+    "item_id": "Nameplate_S08_1_duck_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_1_duck_02.png",
+    "cms_id": "nameplate_ss02_1_duck_02",
+    "item_id": "Nameplate_S08_1_duck_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_1_duck_03.png",
+    "cms_id": "nameplate_ss02_1_duck_03",
+    "item_id": "Nameplate_S08_1_duck_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_1_duck_04.png",
+    "cms_id": "nameplate_ss02_1_duck_04",
+    "item_id": "Nameplate_S08_1_duck_04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_1_vulture_01.png",
+    "cms_id": "nameplate_ss02_1_vulture_01",
+    "item_id": "Nameplate_S08_1_vulture_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_1_vulture_02.png",
+    "cms_id": "nameplate_ss02_1_vulture_02",
+    "item_id": "Nameplate_S08_1_vulture_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_1_vulture_03.png",
+    "cms_id": "nameplate_ss02_1_vulture_03",
+    "item_id": "Nameplate_S08_1_vulture_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_2_penguin_01.png",
+    "cms_id": "nameplate_ss02_2_penguin_01",
+    "item_id": "Nameplate_S08_2_penguin_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_2_penguin_02.png",
+    "cms_id": "nameplate_ss02_2_penguin_02",
+    "item_id": "Nameplate_S08_2_penguin_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_2_penguin_03.png",
+    "cms_id": "nameplate_ss02_2_penguin_03",
+    "item_id": "Nameplate_S08_2_penguin_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_2_potoo_01.png",
+    "cms_id": "nameplate_ss02_2_potoo_01",
+    "item_id": "Nameplate_S08_2_potoo_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_2_potoo_02.png",
+    "cms_id": "nameplate_ss02_2_potoo_02",
+    "item_id": "Nameplate_S08_2_potoo_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_2_potoo_03.png",
+    "cms_id": "nameplate_ss02_2_potoo_03",
+    "item_id": "Nameplate_S08_2_potoo_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_2_potoo_04.png",
+    "cms_id": "nameplate_ss02_2_potoo_04",
+    "item_id": "Nameplate_S08_2_potoo_04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_2_potoo_05.png",
+    "cms_id": "nameplate_ss02_2_potoo_05",
+    "item_id": "Nameplate_S08_2_potoo_05",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplate_ss02_2_potoo_06.png",
+    "cms_id": "nameplate_ss02_2_potoo_06",
+    "item_id": "Nameplate_S08_2_potoo_06",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_01.png",
+    "cms_id": "s9_nameplate_01",
+    "item_id": "Nameplate_S09_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_02.png",
+    "cms_id": "s9_nameplate_02",
+    "item_id": "Nameplate_S09_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_03.png",
+    "cms_id": "s9_nameplate_03",
+    "item_id": "Nameplate_S09_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_04.png",
+    "cms_id": "s9_nameplate_04",
+    "item_id": "Nameplate_S09_04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_05.png",
+    "cms_id": "s9_nameplate_05",
+    "item_id": "Nameplate_S09_05",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_06.png",
+    "cms_id": "s9_nameplate_06",
+    "item_id": "Nameplate_S09_06",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_07.png",
+    "cms_id": "s9_nameplate_07",
+    "item_id": "Nameplate_S09_07",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_08.png",
+    "cms_id": "s9_nameplate_08",
+    "item_id": "Nameplate_S09_08",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_09.png",
+    "cms_id": "s9_nameplate_09",
+    "item_id": "Nameplate_S09_09",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_10.png",
+    "cms_id": "s9_nameplate_10",
+    "item_id": "Nameplate_S09_10",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_11.png",
+    "cms_id": "s9_nameplate_11",
+    "item_id": "Nameplate_S09_11",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_12.png",
+    "cms_id": "s9_nameplate_12",
+    "item_id": "Nameplate_S09_12",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_13.png",
+    "cms_id": "s9_nameplate_13",
+    "item_id": "Nameplate_S09_13",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_14.png",
+    "cms_id": "s9_nameplate_14",
+    "item_id": "Nameplate_S09_14",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_15.png",
+    "cms_id": "s9_nameplate_15",
+    "item_id": "Nameplate_S09_15",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_16.png",
+    "cms_id": "s9_nameplate_16",
+    "item_id": "Nameplate_S09_16",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_auklet01.png",
+    "cms_id": "s9_nameplate_auklet01",
+    "item_id": "Nameplate_S09_auklet01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_auklet02.png",
+    "cms_id": "s9_nameplate_auklet02",
+    "item_id": "Nameplate_S09_auklet02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_bittern01.png",
+    "cms_id": "s9_nameplate_bittern01",
+    "item_id": "Nameplate_S09_bittern01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_bittern04.png",
+    "cms_id": "s9_nameplate_bittern04",
+    "item_id": "Nameplate_S09_bittern04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_bittern05.png",
+    "cms_id": "s9_nameplate_bittern05",
+    "item_id": "Nameplate_S09_bittern05",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_buildershat.png",
+    "cms_id": "s9_nameplate_buildershat",
+    "item_id": "Nameplate_S09_buildershat",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_chiffchaff.png",
+    "cms_id": "s9_nameplate_chiffchaff",
+    "item_id": "Nameplate_S09_chiffchaff",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_christmas.png",
+    "cms_id": "s9_nameplate_christmas",
+    "item_id": "Nameplate_S09_christmas",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_garganry01.png",
+    "cms_id": "s9_nameplate_garganry01",
+    "item_id": "Nameplate_S09_garganry01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_garganry02.png",
+    "cms_id": "s9_nameplate_garganry02",
+    "item_id": "Nameplate_S09_garganry02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_godwit01.png",
+    "cms_id": "s9_nameplate_godwit01",
+    "item_id": "Nameplate_S09_godwit01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_godwit02.png",
+    "cms_id": "s9_nameplate_godwit02",
+    "item_id": "Nameplate_S09_godwit02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_godwit03.png",
+    "cms_id": "s9_nameplate_godwit03",
+    "item_id": "Nameplate_S09_godwit03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_kraken.png",
+    "cms_id": "s9_nameplate_kraken",
+    "item_id": "Nameplate_S09_kraken",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_lunarnewyear.png",
+    "cms_id": "s9_nameplate_lunarnewyear",
+    "item_id": "Nameplate_S09_lunarnewyear",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_newlove.png",
+    "cms_id": "s9_nameplate_newlove",
+    "item_id": "Nameplate_S09_newlove",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_rosefinch01.png",
+    "cms_id": "s9_nameplate_rosefinch01",
+    "item_id": "Nameplate_S09_rosefinch01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_timeattack01.png",
+    "cms_id": "s9_nameplate_timeattack01",
+    "item_id": "Nameplate_S09_timeattack01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_timeattack02.png",
+    "cms_id": "s9_nameplate_timeattack02",
+    "item_id": "Nameplate_S09_timeattack02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_timeattack03.png",
+    "cms_id": "s9_nameplate_timeattack03",
+    "item_id": "Nameplate_S09_timeattack03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_turkey01.png",
+    "cms_id": "s9_nameplate_turkey01",
+    "item_id": "Nameplate_S09_turkey01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_turkey02.png",
+    "cms_id": "s9_nameplate_turkey02",
+    "item_id": "Nameplate_S09_turkey02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_warbler01.png",
+    "cms_id": "s9_nameplate_warbler01",
+    "item_id": "Nameplate_S09_warbler01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_turkey04.png",
+    "cms_id": "s9_nameplate_turkey04",
+    "item_id": "Nameplate_S09_turkey04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_turkey03.png",
+    "cms_id": "s9_nameplate_turkey03",
+    "item_id": "Nameplate_S09_turkey03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "s9_nameplate_grouse01.png",
+    "cms_id": "s9_nameplate_grouse01",
+    "item_id": "Nameplate_S09_grouse01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_01.png",
+    "cms_id": "nameplateui_s10_01",
+    "item_id": "nameplateui_s10_01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_02.png",
+    "cms_id": "nameplateui_s10_02",
+    "item_id": "nameplateui_s10_02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_03.png",
+    "cms_id": "nameplateui_s10_03",
+    "item_id": "nameplateui_s10_03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_04.png",
+    "cms_id": "nameplateui_s10_04",
+    "item_id": "nameplateui_s10_04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_05.png",
+    "cms_id": "nameplateui_s10_05",
+    "item_id": "nameplateui_s10_05",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_06.png",
+    "cms_id": "nameplateui_s10_06",
+    "item_id": "nameplateui_s10_06",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_07.png",
+    "cms_id": "nameplateui_s10_07",
+    "item_id": "nameplateui_s10_07",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_08.png",
+    "cms_id": "nameplateui_s10_08",
+    "item_id": "nameplateui_s10_08",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_09.png",
+    "cms_id": "nameplateui_s10_09",
+    "item_id": "nameplateui_s10_09",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_12.png",
+    "cms_id": "nameplateui_s10_12",
+    "item_id": "nameplateui_s10_12",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_13.png",
+    "cms_id": "nameplateui_s10_13",
+    "item_id": "nameplateui_s10_13",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_14.png",
+    "cms_id": "nameplateui_s10_14",
+    "item_id": "nameplateui_s10_14",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_15.png",
+    "cms_id": "nameplateui_s10_15",
+    "item_id": "nameplateui_s10_15",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_16.png",
+    "cms_id": "nameplateui_s10_16",
+    "item_id": "nameplateui_s10_16",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_17.png",
+    "cms_id": "nameplateui_s10_17",
+    "item_id": "nameplateui_s10_17",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_18.png",
+    "cms_id": "nameplateui_s10_18",
+    "item_id": "nameplateui_s10_18",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_19.png",
+    "cms_id": "nameplateui_s10_19",
+    "item_id": "nameplateui_s10_19",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_22.png",
+    "cms_id": "nameplateui_s10_22",
+    "item_id": "nameplateui_s10_22",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_23.png",
+    "cms_id": "nameplateui_s10_23",
+    "item_id": "nameplateui_s10_23",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_24.png",
+    "cms_id": "nameplateui_s10_24",
+    "item_id": "nameplateui_s10_24",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_bittern01.png",
+    "cms_id": "nameplateui_s10_bittern01",
+    "item_id": "nameplateui_s10_bittern01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_bittern02.png",
+    "cms_id": "nameplateui_s10_bittern02",
+    "item_id": "nameplateui_s10_bittern02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_hobby01.png",
+    "cms_id": "nameplateui_s10_hobby01",
+    "item_id": "nameplateui_s10_hobby01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_icterid01.png",
+    "cms_id": "nameplateui_s10_icterid01",
+    "item_id": "nameplateui_s10_icterid01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_icterid02.png",
+    "cms_id": "nameplateui_s10_icterid02",
+    "item_id": "nameplateui_s10_icterid02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_rosefinch01.png",
+    "cms_id": "nameplateui_s10_rosefinch01",
+    "item_id": "nameplateui_s10_rosefinch01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_sternidae01.png",
+    "cms_id": "nameplateui_s10_sternidae01",
+    "item_id": "nameplateui_s10_sternidae01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_swiftlet01.png",
+    "cms_id": "nameplateui_s10_swiftlet01",
+    "item_id": "nameplateui_s10_swiftlet01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_wheatear01.png",
+    "cms_id": "nameplateui_s10_wheatear01",
+    "item_id": "nameplateui_s10_wheatear01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_2_penguin01.png",
+    "cms_id": "nameplateui_s10_2_penguin01",
+    "item_id": "nameplateui_s10_2_penguin01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_2_penguin02.png",
+    "cms_id": "nameplateui_s10_2_penguin02",
+    "item_id": "nameplateui_s10_2_penguin02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_2_penguin03.png",
+    "cms_id": "nameplateui_s10_2_penguin03",
+    "item_id": "nameplateui_s10_2_penguin03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_2_tern01.png",
+    "cms_id": "nameplateui_s10_2_tern01",
+    "item_id": "nameplateui_s10_2_tern01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_2_tern02.png",
+    "cms_id": "nameplateui_s10_2_tern02",
+    "item_id": "nameplateui_s10_2_tern02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_nameplate01.png",
+    "cms_id": "nameplateui_s10_3_nameplate01",
+    "item_id": "nameplateui_s10_3_nameplate01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_nameplate03.png",
+    "cms_id": "nameplateui_s10_3_nameplate03",
+    "item_id": "nameplateui_s10_3_nameplate03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_nameplate04.png",
+    "cms_id": "nameplateui_s10_3_nameplate04",
+    "item_id": "nameplateui_s10_3_nameplate04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_nameplate07.png",
+    "cms_id": "nameplateui_s10_3_nameplate07",
+    "item_id": "nameplateui_s10_3_nameplate07",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_nameplate08.png",
+    "cms_id": "nameplateui_s10_3_nameplate08",
+    "item_id": "nameplateui_s10_3_nameplate08",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_nameplate09.png",
+    "cms_id": "nameplateui_s10_3_nameplate09",
+    "item_id": "nameplateui_s10_3_nameplate09",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_nameplate11.png",
+    "cms_id": "nameplateui_s10_3_nameplate11",
+    "item_id": "nameplateui_s10_3_nameplate11",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_nameplate13.png",
+    "cms_id": "nameplateui_s10_3_nameplate13",
+    "item_id": "nameplateui_s10_3_nameplate13",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_nameplate14.png",
+    "cms_id": "nameplateui_s10_3_nameplate14",
+    "item_id": "nameplateui_s10_3_nameplate14",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_nameplate15.png",
+    "cms_id": "nameplateui_s10_3_nameplate15",
+    "item_id": "nameplateui_s10_3_nameplate15",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_nameplate25.png",
+    "cms_id": "nameplateui_s10_3_nameplate25",
+    "item_id": "nameplateui_s10_3_nameplate25",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_bulbul01.png",
+    "cms_id": "nameplateui_s10_3_bulbul01",
+    "item_id": "nameplateui_s10_3_bulbul01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_bulbul02.png",
+    "cms_id": "nameplateui_s10_3_bulbul02",
+    "item_id": "nameplateui_s10_3_bulbul02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_bulbul03.png",
+    "cms_id": "nameplateui_s10_3_bulbul03",
+    "item_id": "nameplateui_s10_3_bulbul03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_bulbul04.png",
+    "cms_id": "nameplateui_s10_3_bulbul04",
+    "item_id": "nameplateui_s10_3_bulbul04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_starling01.png",
+    "cms_id": "nameplateui_s10_3_starling01",
+    "item_id": "nameplateui_s10_3_starling01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_starling02.png",
+    "cms_id": "nameplateui_s10_3_starling02",
+    "item_id": "nameplateui_s10_3_starling02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_starling03.png",
+    "cms_id": "nameplateui_s10_3_starling03",
+    "item_id": "nameplateui_s10_3_starling03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_starling04.png",
+    "cms_id": "nameplateui_s10_3_starling04",
+    "item_id": "nameplateui_s10_3_starling04",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_starling05.png",
+    "cms_id": "nameplateui_s10_3_starling05",
+    "item_id": "nameplateui_s10_3_starling05",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_starling06.png",
+    "cms_id": "nameplateui_s10_3_starling06",
+    "item_id": "nameplateui_s10_3_starling06",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_starling07.png",
+    "cms_id": "nameplateui_s10_3_starling07",
+    "item_id": "nameplateui_s10_3_starling07",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_turkey01.png",
+    "cms_id": "nameplateui_s10_3_turkey01",
+    "item_id": "nameplateui_s10_3_turkey01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_3_turkey03.png",
+    "cms_id": "nameplateui_s10_3_turkey03",
+    "item_id": "nameplateui_s10_3_turkey03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_4_nameplate01.png",
+    "cms_id": "nameplateui_s10_4_nameplate01",
+    "item_id": "nameplateui_s10_4_nameplate01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_4_nameplate02.png",
+    "cms_id": "nameplateui_s10_4_nameplate02",
+    "item_id": "nameplateui_s10_4_nameplate02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_4_rosefinch01.png",
+    "cms_id": "nameplateui_s10_4_rosefinch01",
+    "item_id": "nameplateui_s10_4_rosefinch01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_4_sunbird01.png",
+    "cms_id": "nameplateui_s10_4_sunbird01",
+    "item_id": "nameplateui_s10_4_sunbird01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_4_sunbird02.png",
+    "cms_id": "nameplateui_s10_4_sunbird02",
+    "item_id": "nameplateui_s10_4_sunbird02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_5_nameplate01.png",
+    "cms_id": "nameplateui_s10_5_nameplate01",
+    "item_id": "nameplateui_s10_5_nameplate01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_5_nameplate02.png",
+    "cms_id": null,
+    "item_id": "nameplateui_s10_5_nameplate02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_6_nameplate01.png",
+    "cms_id": "nameplateui_s10_6_nameplate01",
+    "item_id": "nameplateui_s10_6_nameplate01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_6_nameplate02.png",
+    "cms_id": "nameplateui_s10_6_nameplate02",
+    "item_id": "nameplateui_s10_6_nameplate02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_7_rubberduck.png",
+    "cms_id": "nameplateui_s10_7_rubberduck",
+    "item_id": "nameplateui_s10_7_rubberduck",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_8_unicorn.png",
+    "cms_id": "nameplateui_s10_8_unicorn",
+    "item_id": "nameplateui_s10_8_unicorn",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_9_carrotdrillhands.png",
+    "cms_id": "nameplateui_s10_9_carrotdrillhands",
+    "item_id": "nameplateui_s10_9_carrotdrillhands",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_9_cyborgbutch.png",
+    "cms_id": "nameplateui_s10_9_cyborgbutch",
+    "item_id": "nameplateui_s10_9_cyborgbutch",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_9_fantasy.png",
+    "cms_id": "nameplateui_s10_9_fantasy",
+    "item_id": "nameplateui_s10_9_fantasy",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_9_1_goose01.png",
+    "cms_id": "nameplateui_s10_9_1_goose01",
+    "item_id": "nameplateui_s10_9_1_goose01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_9_1_goose02.png",
+    "cms_id": "nameplateui_s10_9_1_goose02",
+    "item_id": "nameplateui_s10_9_1_goose02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s10_9_1_goose03.png",
+    "cms_id": "nameplateui_s10_9_1_goose03",
+    "item_id": "nameplateui_s10_9_1_goose03",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_blackbird01.png",
+    "cms_id": "nameplateui_s11_blackbird01",
+    "item_id": "nameplateui_s11_blackbird01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_bluebird01.png",
+    "cms_id": "nameplateui_s11_bluebird01",
+    "item_id": "nameplateui_s11_bluebird01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_greenbird01.png",
+    "cms_id": "nameplateui_s11_greenbird01",
+    "item_id": "nameplateui_s11_greenbird01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_inflatableanimal.png",
+    "cms_id": "nameplateui_s11_inflatableanimal",
+    "item_id": "nameplateui_s11_inflatableanimal",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_trex.png",
+    "cms_id": "nameplateui_s11_trex",
+    "item_id": "nameplateui_s11_trex",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_1_halloween.png",
+    "cms_id": "nameplateui_s11_1_halloween",
+    "item_id": "nameplateui_s11_1_halloween",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_1_rubberchicken.png",
+    "cms_id": "nameplateui_s11_1_rubberchicken",
+    "item_id": "nameplateui_s11_1_rubberchicken",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_1_murrelet.png",
+    "cms_id": "nameplateui_s11_1_murrelet",
+    "item_id": "nameplateui_s11_1_murrelet",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_1_puffin01.png",
+    "cms_id": "nameplateui_s11_1_puffin01",
+    "item_id": "nameplateui_s11_1_puffin01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_1_puffin02.png",
+    "cms_id": "nameplateui_s11_1_puffin02",
+    "item_id": "nameplateui_s11_1_puffin02",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_2_mythsandlegends.png",
+    "cms_id": "nameplateui_s11_2_mythsandlegends",
+    "item_id": "nameplateui_s11_2_mythsandlegends",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_2_grackle.png",
+    "cms_id": "nameplateui_s11_2_grackle",
+    "item_id": "nameplateui_s11_2_grackle",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_2_redstart01.png",
+    "cms_id": "nameplateui_s11_2_redstart01",
+    "item_id": "nameplateui_s11_2_redstart01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_3_shoveler.png",
+    "cms_id": "nameplateui_s11_3_shoveler",
+    "item_id": "nameplateui_s11_3_shoveler",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_4_epicfantasy.png",
+    "cms_id": "nameplateui_s11_4_epicfantasy",
+    "item_id": "nameplateui_s11_4_epicfantasy",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_4_gul.png",
+    "cms_id": "nameplateui_s11_4_gul",
+    "item_id": "nameplateui_s11_4_gul",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_4_ip_buzzard1.png",
+    "cms_id": "nameplateui_s11_4_ip_buzzard1",
+    "item_id": "nameplateui_s11_4_ip_buzzard1",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_4_ip_buzzard2.png",
+    "cms_id": "nameplateui_s11_4_ip_buzzard2",
+    "item_id": "nameplateui_s11_4_ip_buzzard2",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_5_minecart01.png",
+    "cms_id": "nameplateui_s11_5_minecart01",
+    "item_id": "nameplateui_s11_5_minecart01",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_5_ip_rosella1.png",
+    "cms_id": "nameplateui_s11_5_ip_rosella1",
+    "item_id": "nameplateui_s11_5_ip_rosella1",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_5_ip_rosella2.png",
+    "cms_id": "nameplateui_s11_5_ip_rosella2",
+    "item_id": "nameplateui_s11_5_ip_rosella2",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_5_ip_woodlark1.png",
+    "cms_id": "nameplateui_s11_5_ip_woodlark1",
+    "item_id": "nameplateui_s11_5_ip_woodlark1",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_5_ip_woodlark2.png",
+    "cms_id": "nameplateui_s11_5_ip_woodlark2",
+    "item_id": "nameplateui_s11_5_ip_woodlark2",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_5_ip_woodlark3.png",
+    "cms_id": "nameplateui_s11_5_ip_woodlark3",
+    "item_id": "nameplateui_s11_5_ip_woodlark3",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_5_ip_woodlark4.png",
+    "cms_id": "nameplateui_s11_5_ip_woodlark4",
+    "item_id": "nameplateui_s11_5_ip_woodlark4",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_5_ip_woodlark5.png",
+    "cms_id": "nameplateui_s11_5_ip_woodlark5",
+    "item_id": "nameplateui_s11_5_ip_woodlark5",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s11_6_nightinthewoods.png",
+    "cms_id": "nameplateui_s11_6_nightinthewoods",
+    "item_id": "nameplateui_s11_6_nightinthewoods",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s18_neotokyo.png",
+    "cms_id": "nameplateui_s18_neotokyo",
+    "item_id": "nameplateui_s18_neotokyo",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s18_noodle.png",
+    "cms_id": "nameplateui_s18_noodle",
+    "item_id": "nameplateui_s18_noodle",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s19_5thanniversary.png",
+    "cms_id": "nameplateui_s19_5thanniversary",
+    "item_id": "nameplateui_s19_5thanniversary",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s19_tropical.png",
+    "cms_id": "nameplateui_s19_tropical",
+    "item_id": "nameplateui_s19_tropical",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s20_cyborgpumpkin.png",
+    "cms_id": "nameplateui_s20_cyborgpumpkin",
+    "item_id": "nameplateui_s20_cyborgpumpkin",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s20_slimefactory.png",
+    "cms_id": "nameplateui_s20_slimefactory",
+    "item_id": "nameplateui_s20_slimefactory",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s20_skua1.png",
+    "cms_id": "nameplateui_s20_skua1",
+    "item_id": "nameplateui_s20_skua1",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s20_skua2.png",
+    "cms_id": "nameplateui_s20_skua2",
+    "item_id": "nameplateui_s20_skua2",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_cosypegwin.png",
+    "cms_id": "nameplateui_s21_cosypegwin",
+    "item_id": "nameplateui_s21_cosypegwin",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_crownbirthdaycake.png",
+    "cms_id": "nameplateui_s21_crownbirthdaycake",
+    "item_id": "nameplateui_s21_crownbirthdaycake",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_cursedwitchhat.png",
+    "cms_id": "nameplateui_s21_cursedwitchhat",
+    "item_id": "nameplateui_s21_cursedwitchhat",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_cutehippo.png",
+    "cms_id": "nameplateui_s21_cutehippo",
+    "item_id": "nameplateui_s21_cutehippo",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_cyberbeanice.png",
+    "cms_id": "nameplateui_s21_cyberbeanice",
+    "item_id": "nameplateui_s21_cyberbeanice",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_jekyllhyde.png",
+    "cms_id": "nameplateui_s21_jekyllhyde",
+    "item_id": "nameplateui_s21_jekyllhyde",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_longcat.png",
+    "cms_id": "nameplateui_s21_longcat",
+    "item_id": "nameplateui_s21_longcat",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_pyramids.png",
+    "cms_id": "nameplateui_s21_pyramids",
+    "item_id": "nameplateui_s21_pyramids",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_skimountain.png",
+    "cms_id": "nameplateui_s21_skimountain",
+    "item_id": "nameplateui_s21_skimountain",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_snowbunny.png",
+    "cms_id": "nameplateui_s21_snowbunny",
+    "item_id": "nameplateui_s21_snowbunny",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_underwatercoral.png",
+    "cms_id": "nameplateui_s21_underwatercoral",
+    "item_id": "nameplateui_s21_underwatercoral",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_whalespout.png",
+    "cms_id": "nameplateui_s21_whalespout",
+    "item_id": "nameplateui_s21_whalespout",
+    "cms_group": "cosmetics_nameplates"
+  },
+  {
+    "image_name": "nameplateui_s21_woodlandforest.png",
+    "cms_id": "nameplateui_s21_woodlandforest",
+    "item_id": "nameplateui_s21_woodlandforest",
+    "cms_group": "cosmetics_nameplates"
+  }
+]

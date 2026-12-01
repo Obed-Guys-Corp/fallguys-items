@@ -1,0 +1,94 @@
+[
+  {
+    "primary_color_hex": "FD9B00",
+    "secondary_color_hex": "F9E50E",
+    "primary_color": [
+      0.9921569,
+      0.60784316,
+      0,
+      1
+    ],
+    "secondary_color": [
+      0.97647065,
+      0.8980393,
+      0.054901965,
+      1
+    ],
+    "primary_metallic": 0.62,
+    "primary_smoothness": 0.47,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.3,
+    "cms_id": null,
+    "item_id": "Team1 - Yellow",
+    "cms_group": "#team_colours"
+  },
+  {
+    "primary_color_hex": "3C69DF",
+    "secondary_color_hex": "33A8FD",
+    "primary_color": [
+      0.23529413,
+      0.41176474,
+      0.8745099,
+      1
+    ],
+    "secondary_color": [
+      0.20000002,
+      0.65882355,
+      0.9921569,
+      1
+    ],
+    "primary_metallic": 0.62,
+    "primary_smoothness": 0.47,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.3,
+    "cms_id": null,
+    "item_id": "Team2 - Blue",
+    "cms_group": "#team_colours"
+  },
+  {
+    "primary_color_hex": "D2214D",
+    "secondary_color_hex": "FB361F",
+    "primary_color": [
+      0.8235295,
+      0.12941177,
+      0.3019608,
+      1
+    ],
+    "secondary_color": [
+      0.9843138,
+      0.21176472,
+      0.121568635,
+      1
+    ],
+    "primary_metallic": 0.62,
+    "primary_smoothness": 0.47,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.3,
+    "cms_id": null,
+    "item_id": "Team3 - Red",
+    "cms_group": "#team_colours"
+  },
+  {
+    "primary_color_hex": "00895A",
+    "secondary_color_hex": "00B944",
+    "primary_color": [
+      0,
+      0.5372549,
+      0.3529412,
+      1
+    ],
+    "secondary_color": [
+      0,
+      0.7254902,
+      0.26666668,
+      1
+    ],
+    "primary_metallic": 0.62,
+    "primary_smoothness": 0.47,
+    "secondary_metallic": 0.5,
+    "secondary_smoothness": 0.3,
+    "cms_id": null,
+    "item_id": "Team4 - Green",
+    "cms_group": "#team_colours"
+  }
+]

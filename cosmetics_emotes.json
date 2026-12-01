@@ -1,0 +1,2010 @@
+[
+  {
+    "audio_bank": "BNK_Emote_Bow",
+    "audio_event": "SFX_Emote_Bow",
+    "image_name": "emote_generic_022.png",
+    "cms_id": "emote_generic_022",
+    "item_id": "Emote_BowA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ComeHere",
+    "audio_event": "SFX_Emote_ComeHere",
+    "image_name": "emote_generic_025.png",
+    "cms_id": "emote_generic_025",
+    "item_id": "Emote_ComeHereA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ComeHere",
+    "audio_event": "SFX_Emote_ComeHere",
+    "image_name": "emote_generic_023.png",
+    "cms_id": "emote_generic_023",
+    "item_id": "Emote_ComeOnA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Curtsy",
+    "audio_event": "SFX_Emote_Curtsy",
+    "image_name": "emote_generic_021.png",
+    "cms_id": "emote_generic_021",
+    "item_id": "Emote_CurtsyA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Honk",
+    "audio_event": "SFX_Emote_Honk",
+    "image_name": "emote_goose_001.png",
+    "cms_id": "emote_goose_001",
+    "item_id": "Emote_HonkA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Horsy",
+    "audio_event": "SFX_Emote_Horsy",
+    "image_name": "emote_generic_019.png",
+    "cms_id": "emote_generic_019",
+    "item_id": "Emote_HorseyA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Hose",
+    "audio_event": "SFX_Emote_Hose",
+    "image_name": "emote_cuphead_001.png",
+    "cms_id": "emote_cuphead_001",
+    "item_id": "Emote_HoseA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Jester",
+    "audio_event": "SFX_Emote_Jester",
+    "image_name": "emote_generic_020.png",
+    "cms_id": "emote_generic_020",
+    "item_id": "Emote_JesterA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Shiver",
+    "audio_event": "SFX_Emote_Shiver",
+    "image_name": "emote_generic_026.png",
+    "cms_id": "emote_generic_026",
+    "item_id": "Emote_ShiverA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Ski",
+    "audio_event": "SFX_Emote_Ski",
+    "image_name": "emote_generic_032.png",
+    "cms_id": "emote_generic_032",
+    "item_id": "Emote_SkiA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Waddle",
+    "audio_event": "SFX_Emote_Waddle",
+    "image_name": "emote_generic_034.png",
+    "cms_id": "emote_generic_034",
+    "item_id": "Emote_WaddleA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Armthrow",
+    "audio_event": "SFX_Emote_Armthrow",
+    "image_name": "emote_generic_015.png",
+    "cms_id": "emote_generic_015",
+    "item_id": "Emote_ArmthrowA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Beefcake",
+    "audio_event": "SFX_Emote_Beefcake",
+    "image_name": "emote_generic_013.png",
+    "cms_id": "emote_generic_013",
+    "item_id": "Emote_BeefcakeA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Boxing",
+    "audio_event": "SFX_Emote_Boxing",
+    "image_name": "emote_generic_016.png",
+    "cms_id": "emote_generic_016",
+    "item_id": "Emote_BoxingA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ChestBump",
+    "audio_event": "SFX_Emote_ChestBump",
+    "image_name": "emote_generic_017.png",
+    "cms_id": "emote_generic_017",
+    "item_id": "Emote_ChestBumpA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ChickenDance",
+    "audio_event": "SFX_Emote_ChickenDance",
+    "image_name": "emote_generic_001.png",
+    "cms_id": "emote_generic_001",
+    "item_id": "Emote_ChickenA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_HappyClap",
+    "audio_event": "SFX_Emote_HappyClap",
+    "image_name": "emote_generic_012.png",
+    "cms_id": "emote_generic_012",
+    "item_id": "Emote_HappyClapA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_MexWave",
+    "audio_event": "SFX_Emote_MexWave",
+    "image_name": "emote_generic_010.png",
+    "cms_id": "emote_generic_010",
+    "item_id": "Emote_MexwaveA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Neener",
+    "audio_event": "SFX_Emote_Neener",
+    "image_name": "emote_generic_003.png",
+    "cms_id": "emote_generic_003",
+    "item_id": "Emote_NeenerA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PattyCake",
+    "audio_event": "SFX_Emote_PattyCake",
+    "image_name": "emote_generic_014.png",
+    "cms_id": "emote_generic_014",
+    "item_id": "Emote_PattycakeA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Pirate",
+    "audio_event": "SFX_Emote_Pirate",
+    "image_name": "emote_generic_006.png",
+    "cms_id": "emote_generic_006",
+    "item_id": "Emote_PirateDanceA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_RobotDance",
+    "audio_event": "SFX_Emote_RobotDance",
+    "image_name": "emote_generic_008.png",
+    "cms_id": "emote_generic_008",
+    "item_id": "Emote_RobotDanceA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Salute",
+    "audio_event": "SFX_Emote_Salute",
+    "image_name": "emote_generic_018.png",
+    "cms_id": "emote_generic_018",
+    "item_id": "Emote_SaluteA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SlowClap",
+    "audio_event": "SFX_Emote_SlowClap",
+    "image_name": "emote_generic_007.png",
+    "cms_id": "emote_generic_007",
+    "item_id": "Emote_SlowClapA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ThumbsUp",
+    "audio_event": "SFX_Emote_ThumbsUp",
+    "image_name": "emote_generic_004.png",
+    "cms_id": "emote_generic_004",
+    "item_id": "Emote_ThumbsUpA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Wave_A",
+    "audio_event": "SFX_Emote_Wave_A",
+    "image_name": "emote_generic_002.png",
+    "cms_id": "emote_generic_002",
+    "item_id": "Emote_WaveA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_WaveOverHead",
+    "audio_event": "SFX_Emote_WaveOverHead",
+    "image_name": "emote_generic_005.png",
+    "cms_id": "emote_generic_005",
+    "item_id": "Emote_WaveOverHeadA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Zsnap",
+    "audio_event": "SFX_Emote_Zsnap",
+    "image_name": "emote_generic_009.png",
+    "cms_id": "emote_generic_009",
+    "item_id": "Emote_ZsnapA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Drum",
+    "audio_event": "SFX_Emote_Drum",
+    "image_name": "emote_s4_036.png",
+    "cms_id": "emote_s4_036",
+    "item_id": "Emote_DrummerboyA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Glitch",
+    "audio_event": "SFX_Emote_Glitch",
+    "image_name": "emote_s4_038.png",
+    "cms_id": "emote_s4_038",
+    "item_id": "Emote_GlitchA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Guitar",
+    "audio_event": "SFX_Emote_Guitar",
+    "image_name": "emote_s4_035.png",
+    "cms_id": "emote_s4_035",
+    "item_id": "Emote_GuitarA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Laugh",
+    "audio_event": "SFX_Emote_Laugh",
+    "image_name": "emote_s4_039.png",
+    "cms_id": "emote_s4_039",
+    "item_id": "Emote_LaughA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Piano",
+    "audio_event": "SFX_Emote_Piano",
+    "image_name": "emote_s4_037.png",
+    "cms_id": "emote_s4_037",
+    "item_id": "Emote_PianoA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_BowArrow",
+    "audio_event": "SFX_Emote_BowArrow",
+    "image_name": "emote_s5_043.png",
+    "cms_id": "emote_s5_043",
+    "item_id": "Emote_BowArrowA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Dove06",
+    "audio_event": "SFX_Emote_Dove06",
+    "image_name": "emote_s5_050.png",
+    "cms_id": "emote_s5_050",
+    "item_id": "Emote_Dove06A",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Dove06Laugh",
+    "audio_event": "SFX_Emote_Dove06Laugh",
+    "image_name": "emote_s5_051.png",
+    "cms_id": "emote_s5_051",
+    "item_id": "Emote_Dove06LaughA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Mummy",
+    "audio_event": "SFX_Emote_Mummy",
+    "image_name": "emote_s5_045.png",
+    "cms_id": "emote_s5_045",
+    "item_id": "Emote_MummyWalkA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_OnGuard",
+    "audio_event": "SFX_Emote_OnGuard",
+    "image_name": "emote_s5_046.png",
+    "cms_id": "emote_s5_046",
+    "item_id": "Emote_OnGuardA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PretendTelescope",
+    "audio_event": "SFX_Emote_PretendTelescope",
+    "image_name": "emote_s5_047.png",
+    "cms_id": "emote_s5_047",
+    "item_id": "Emote_PretendTelescopeA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ToucanDance",
+    "audio_event": "SFX_Emote_ToucanDance",
+    "image_name": "emote_s5_044.png",
+    "cms_id": "emote_s5_044",
+    "item_id": "Emote_ToucanDanceA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_TPose",
+    "audio_event": "SFX_Emote_TPose",
+    "image_name": "emote_s5_049.png",
+    "cms_id": "emote_s5_049",
+    "item_id": "Emote_TreePoseA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_CabbagePatch",
+    "audio_event": "SFX_Emote_CabbagePatch",
+    "image_name": "emote_s6_004.png",
+    "cms_id": "emote_s6_004",
+    "item_id": "Emote_CabbagePatch",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Celebratory",
+    "audio_event": "SFX_Emote_Celebratory",
+    "image_name": "emote_s6_013.png",
+    "cms_id": "emote_s6_013",
+    "item_id": "Emote_Celebratory",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Conga",
+    "audio_event": "SFX_Emote_Conga",
+    "image_name": "emote_s6_009.png",
+    "cms_id": "emote_s6_009",
+    "item_id": "Emote_Conga",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Dab",
+    "audio_event": "SFX_Emote_Dab",
+    "image_name": "emote_s6_006.png",
+    "cms_id": "emote_s6_006",
+    "item_id": "Emote_Dab",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_DiscoDance",
+    "audio_event": "SFX_Emote_DiscoDance",
+    "image_name": "emote_s6_010.png",
+    "cms_id": "emote_s6_010",
+    "item_id": "Emote_DiscoDance",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_DoveJig",
+    "audio_event": "SFX_Emote_DoveJig",
+    "image_name": "emote_s6_014.png",
+    "cms_id": "emote_s6_014",
+    "item_id": "Emote_DoveJig",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ExpressiveDance",
+    "audio_event": "SFX_Emote_ExpressiveDance",
+    "image_name": "emote_s6_012.png",
+    "cms_id": "emote_s6_012",
+    "item_id": "Emote_ExpressiveDance",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Kazoo",
+    "audio_event": "SFX_Emote_Kazoo",
+    "image_name": "emote_s6_001.png",
+    "cms_id": "emote_s6_001",
+    "item_id": "Emote_KazooA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_MonsterStomp",
+    "audio_event": "SFX_Emote_MonsterStomp",
+    "image_name": "emote_s6_005.png",
+    "cms_id": "emote_s6_005",
+    "item_id": "Emote_MonsterStomp",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Ole",
+    "audio_event": "SFX_Emote_Ole",
+    "image_name": "emote_s6_011.png",
+    "cms_id": "emote_s6_011",
+    "item_id": "Emote_Ole",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PartyBlower",
+    "audio_event": "SFX_Emote_PartyBlower",
+    "image_name": "emote_s6_002.png",
+    "cms_id": "emote_s6_002",
+    "item_id": "Emote_PartyBlowerA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Saxophone",
+    "audio_event": "SFX_Emote_Saxophone",
+    "image_name": "emote_s6_007.png",
+    "cms_id": "emote_s6_007",
+    "item_id": "Emote_Saxophone",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Typewriter",
+    "audio_event": "SFX_Emote_Typewriter",
+    "image_name": "emote_s6_008.png",
+    "cms_id": "emote_s6_008",
+    "item_id": "Emote_Typewriter",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_WavyArm",
+    "audio_event": "SFX_Emote_WavyArm",
+    "image_name": "emote_s6_003.png",
+    "cms_id": "emote_s6_003",
+    "item_id": "Emote_WavyArmDanceA",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_BasketballShot",
+    "audio_event": "SFX_Emote_BasketballShot",
+    "image_name": "emote_ss1_04.png",
+    "cms_id": "emote_ss1_04",
+    "item_id": "Emote_BasketBall",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ClapClapWoo",
+    "audio_event": "SFX_Emote_ClapClapWoo",
+    "image_name": "emote_ss1_05.png",
+    "cms_id": "emote_ss1_05",
+    "item_id": "Emote_ClapClapWoo",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_EagleRoar",
+    "audio_event": "SFX_Emote_EagleRoar",
+    "image_name": "emote_ss1_eagle_01.png",
+    "cms_id": "emote_ss1_eagle_01",
+    "item_id": "Emote_EagleRoar",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Lark",
+    "audio_event": "SFX_Emote_Lark",
+    "image_name": "emote_ss1_lark_01.png",
+    "cms_id": "emote_ss1_lark_01",
+    "item_id": "Emote_Lark",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Mockingbird",
+    "audio_event": "SFX_Emote_Mockingbird",
+    "image_name": "emote_ss1_mockingbird_01.png",
+    "cms_id": "emote_ss1_mockingbird_01",
+    "item_id": "Emote_Mockingbird",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Muscleman",
+    "audio_event": "SFX_Emote_Muscleman",
+    "image_name": "emote_ss1_06.png",
+    "cms_id": "emote_ss1_06",
+    "item_id": "Emote_MuscleMan",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PelicanGrowl",
+    "audio_event": "SFX_Emote_PelicanGrowl",
+    "image_name": "emote_ss1_pelican_01.png",
+    "cms_id": "emote_ss1_pelican_01",
+    "item_id": "Emote_PelicanGrowl",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PelicanPanic",
+    "audio_event": "SFX_Emote_PelicanPanic",
+    "image_name": "emote_ss1_pelican_02.png",
+    "cms_id": "emote_ss1_pelican_02",
+    "item_id": "Emote_PelicanPanic",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Pose_MartialArts_Tiger",
+    "audio_event": "SFX_Emote_Pose_MartialArts_Tiger",
+    "image_name": "emote_ss1_07.png",
+    "cms_id": "emote_ss1_07",
+    "item_id": "Emote_Pose_MartialArts_Tiger",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Singing",
+    "audio_event": "SFX_Emote_Singing",
+    "image_name": "emote_ss1_01.png",
+    "cms_id": "emote_ss1_01",
+    "item_id": "Emote_Singing",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Touchdown",
+    "audio_event": "SFX_Emote_Touchdown",
+    "image_name": "emote_ss1_03.png",
+    "cms_id": "emote_ss1_03",
+    "item_id": "Emote_Touchdown",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_BlueJay",
+    "audio_event": "SFX_Emote_BlueJay",
+    "image_name": "emote_ss1_1_bluejay.png",
+    "cms_id": "emote_ss1_1_bluejay",
+    "item_id": "Emote_Bluejay",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Condor",
+    "audio_event": "SFX_Emote_Condor",
+    "image_name": "emote_ss1_1_condor.png",
+    "cms_id": "emote_ss1_1_condor",
+    "item_id": "Emote_Condor",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Emu",
+    "audio_event": "SFX_Emote_Emu",
+    "image_name": "emote_ss1_1_emu.png",
+    "cms_id": "emote_ss1_1_emu",
+    "item_id": "Emote_Emu",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Canary",
+    "audio_event": "SFX_Emote_Canary",
+    "image_name": "emote_ss02_canary_01.png",
+    "cms_id": "emote_ss02_canary_01",
+    "item_id": "Emote_Canary",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Falltron",
+    "audio_event": "SFX_Emote_Falltron",
+    "image_name": "emote_ss02_falltron_01.png",
+    "cms_id": "emote_ss02_falltron_01",
+    "item_id": "Emote_Falltron",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Hammering",
+    "audio_event": "SFX_Emote_Hammering",
+    "image_name": "emote_ss02_07.png",
+    "cms_id": "emote_ss02_07",
+    "item_id": "Emote_Hammering",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ImaginaryJetpack",
+    "audio_event": "SFX_Emote_ImaginaryJetpack",
+    "image_name": "emote_ss02_10.png",
+    "cms_id": "emote_ss02_10",
+    "item_id": "Emote_ImaginaryJetpack",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Levitation",
+    "audio_event": "SFX_Emote_Levitation",
+    "image_name": "emote_ss02_05.png",
+    "cms_id": "emote_ss02_05",
+    "item_id": "Emote_Levitation",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Osprey",
+    "audio_event": "SFX_Emote_Osprey",
+    "image_name": "emote_ss02_osprey_01.png",
+    "cms_id": "emote_ss02_osprey_01",
+    "item_id": "Emote_Osprey",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Parrot",
+    "audio_event": "SFX_Emote_Parrot",
+    "image_name": "emote_ss02_parrot_01.png",
+    "cms_id": "emote_ss02_parrot_01",
+    "item_id": "Emote_Parrot",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Photography",
+    "audio_event": "SFX_Emote_Photography",
+    "image_name": "emote_ss02_01.png",
+    "cms_id": "emote_ss02_01",
+    "item_id": "Emote_Photography",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Pose_DontGo",
+    "audio_event": "SFX_Emote_Pose_DontGo",
+    "image_name": "emote_ss02_03.png",
+    "cms_id": "emote_ss02_03",
+    "item_id": "Emote_Pose_DontGo",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PoseMissionReady_Arms",
+    "audio_event": "SFX_Emote_PoseMissionReady_Arms",
+    "image_name": "emote_ss02_02.png",
+    "cms_id": "emote_ss02_02",
+    "item_id": "Emote_Pose_MissionReady_Arms",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_RunningMan",
+    "audio_event": "SFX_Emote_RunningMan",
+    "image_name": "emote_ss02_04.png",
+    "cms_id": "emote_ss02_04",
+    "item_id": "Emote_Runningman",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Scanner",
+    "audio_event": "SFX_Emote_Scanner",
+    "image_name": "emote_ss02_09.png",
+    "cms_id": "emote_ss02_09",
+    "item_id": "Emote_Scanner",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Sparrow",
+    "audio_event": "SFX_Emote_Sparrow",
+    "image_name": "emote_ss02_sparrow_01.png",
+    "cms_id": "emote_ss02_sparrow_01",
+    "item_id": "Emote_Sparrow",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_TouchFingers",
+    "audio_event": "SFX_Emote_TouchFingers",
+    "image_name": "emote_ss02_11.png",
+    "cms_id": "emote_ss02_11",
+    "item_id": "Emote_TouchFingers",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_UsingArmPad",
+    "audio_event": "SFX_Emote_UsingArmPad",
+    "image_name": "emote_ss02_08.png",
+    "cms_id": "emote_ss02_08",
+    "item_id": "Emote_UsingArmPad",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ZeroGravity",
+    "audio_event": "SFX_Emote_ZeroGravity",
+    "image_name": "emote_ss02_06.png",
+    "cms_id": "emote_ss02_06",
+    "item_id": "Emote_ZeroGravity",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Potoo",
+    "audio_event": "SFX_Emote_Potoo",
+    "image_name": "emote_ss02_2_potoocackle_01.png",
+    "cms_id": "emote_ss02_2_potoocackle_01",
+    "item_id": "Emote_PotooCackle",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PenguinScrew",
+    "audio_event": "SFX_Emote_PenguinScrew",
+    "image_name": "emote_ss02_2_penguinscrew_01.png",
+    "cms_id": "emote_ss02_2_penguinscrew_01",
+    "item_id": "Emote_PenguinScrew",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Cheerleader",
+    "audio_event": "SFX_Emote_Cheerleader",
+    "image_name": "emote_s09_04.png",
+    "cms_id": "emote_s09_04",
+    "item_id": "Emote_Cheerleader",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Fishing",
+    "audio_event": "SFX_Emote_Fishing",
+    "image_name": "emote_s09_08.png",
+    "cms_id": "emote_s09_08",
+    "item_id": "Emote_Fishing",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Jogging",
+    "audio_event": "SFX_Emote_Jogging",
+    "image_name": "emote_s09_11.png",
+    "cms_id": "emote_s09_11",
+    "item_id": "Emote_JoggingOnTheSpot",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Pose_Handshake_Lose",
+    "audio_event": "SFX_Emote_Pose_Handshake_Lose",
+    "image_name": "emote_s09_02_lose.png",
+    "cms_id": "emote_s09_02_lose",
+    "item_id": "Emote_OverlyManlyHandshake_Lose",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Pose_Handshake_Win",
+    "audio_event": "SFX_Emote_Pose_Handshake_Win",
+    "image_name": "emote_s09_02_win.png",
+    "cms_id": "emote_s09_02_win",
+    "item_id": "Emote_OverlyManlyHandshake_Win",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Pose_ShoulderShrug",
+    "audio_event": "SFX_Emote_Pose_ShoulderShrug",
+    "image_name": "emote_s09_03.png",
+    "cms_id": "emote_s09_03",
+    "item_id": "Emote_Pose_ShrugShoulders",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PretendingToFly",
+    "audio_event": "SFX_Emote_PretendingToFly",
+    "image_name": "emote_s09_09.png",
+    "cms_id": "emote_s09_09",
+    "item_id": "Emote_PretendToFly",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_RowBoat",
+    "audio_event": "SFX_Emote_RowBoat",
+    "image_name": "emote_s09_05.png",
+    "cms_id": "emote_s09_05",
+    "item_id": "Emote_Rowboat",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Selfie",
+    "audio_event": "SFX_Emote_Selfie",
+    "image_name": "emote_s09_06.png",
+    "cms_id": "emote_s09_06",
+    "item_id": "Emote_Selfie",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Sitting",
+    "audio_event": "SFX_Emote_Sitting",
+    "image_name": "emote_s09_10.png",
+    "cms_id": "emote_s09_10",
+    "item_id": "Emote_Sitting",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Swim_02",
+    "audio_event": "SFX_Emote_Swim_02",
+    "image_name": "emote_s09_01.png",
+    "cms_id": "emote_s09_01",
+    "item_id": "Emote_TheSwim",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Wrench",
+    "audio_event": "SFX_Emote_Wrench",
+    "image_name": "emote_s09_07.png",
+    "cms_id": "emote_s09_07",
+    "item_id": "Emote_Wrench",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Garganry",
+    "audio_event": "SFX_Emote_Garganry",
+    "image_name": "emote_s09_garganry.png",
+    "cms_id": "emote_s09_garganry",
+    "item_id": "Emote_Garganry",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Grouse_01",
+    "audio_event": "SFX_Emote_Grouse_01",
+    "image_name": "emote_s09_grouse_01.png",
+    "cms_id": "emote_s09_grouse_01",
+    "item_id": "Emote_Grouse_01",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Grouse_02",
+    "audio_event": "SFX_Emote_Grouse_02",
+    "image_name": "emote_s09_grouse_02.png",
+    "cms_id": "emote_s09_grouse_02",
+    "item_id": "Emote_Grouse_02",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Bittern_Attack",
+    "audio_event": "SFX_Emote_Bittern_Attack",
+    "image_name": "emote_s09_bittern_attack.png",
+    "cms_id": "emote_s09_bittern_attack",
+    "item_id": "Emote_Bittern_Attack",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Rosefinch_Ray",
+    "audio_event": "SFX_Emote_Rosefinch_Ray",
+    "image_name": "emote_s09_rosefinch_ray.png",
+    "cms_id": "emote_s09_rosefinch_ray",
+    "item_id": "Emote_Rosefinch_Ray",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Turkey_Brain",
+    "audio_event": "SFX_Emote_Turkey_Brain",
+    "image_name": "emote_s09_turkey_brain.png",
+    "cms_id": "emote_s09_turkey_brain",
+    "item_id": "Emote_Turkey_Brain",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_BaseballPitchball",
+    "audio_event": "SFX_Emote_BaseballPitchball",
+    "image_name": "emote_s10_baseballpitchball.png",
+    "cms_id": "emote_s10_baseballpitchball",
+    "item_id": "Emote_BaseballPitchball",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_BunnyHop",
+    "audio_event": "SFX_Emote_BunnyHop",
+    "image_name": "emote_s10_bunnyhop.png",
+    "cms_id": "emote_s10_bunnyhop",
+    "item_id": "Emote_BunnyHop",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_GameControl",
+    "audio_event": "SFX_Emote_GameControl",
+    "image_name": "emote_s10_gamecontroller.png",
+    "cms_id": "emote_s10_gamecontroller",
+    "item_id": "Emote_GameController",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Headbanging",
+    "audio_event": "SFX_Emote_Headbanging",
+    "image_name": "emote_s10_headbanging.png",
+    "cms_id": "emote_s10_headbanging",
+    "item_id": "Emote_Headbanging",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_JumpRope",
+    "audio_event": "SFX_Emote_JumpRope",
+    "image_name": "emote_s10_jumprope.png",
+    "cms_id": "emote_s10_jumprope",
+    "item_id": "Emote_JumpRope",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Ocarina",
+    "audio_event": "SFX_Emote_Ocarina",
+    "image_name": "emote_s10_orcarina.png",
+    "cms_id": "emote_s10_orcarina",
+    "item_id": "Emote_Orcarina",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_OrchestraConductor",
+    "audio_event": "SFX_Emote_OrchestraConductor",
+    "image_name": "emote_s10_orchestraconductor.png",
+    "cms_id": "emote_s10_orchestraconductor",
+    "item_id": "Emote_OrchestraConductor",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Wrestling",
+    "audio_event": "SFX_Emote_Wrestling",
+    "image_name": "emote_s10_wrestling.png",
+    "cms_id": "emote_s10_wrestling",
+    "item_id": "Emote_Wrestling",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Icterid",
+    "audio_event": "SFX_Emote_Icterid",
+    "image_name": "emote_s10_icterid.png",
+    "cms_id": "emote_s10_icterid",
+    "item_id": "Emote_Icterid",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Rosefinch_SuitUp",
+    "audio_event": "SFX_Emote_Rosefinch_SuitUp",
+    "image_name": "emote_s10_rosefinch_suitup.png",
+    "cms_id": "emote_s10_rosefinch_suitup",
+    "item_id": "Emote_Rosefinch_SuitUp",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Sternidae",
+    "audio_event": "SFX_Emote_Sternidae",
+    "image_name": "emote_s10_sternidae.png",
+    "cms_id": "emote_s10_sternidae",
+    "item_id": "Emote_Sternidae",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Swiftlet",
+    "audio_event": "SFX_Emote_Swiftlet",
+    "image_name": "emote_s10_swiftlet.png",
+    "cms_id": "emote_s10_swiftlet",
+    "item_id": "Emote_Swiftlet",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_BakedBeansStinky",
+    "audio_event": "SFX_Emote_BakedBeansStinky",
+    "image_name": "emote_s10_3_bakedbeansstinky.png",
+    "cms_id": "emote_s10_3_bakedbeansstinky",
+    "item_id": "Emote_BakedBeansStinky",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_BonOdori",
+    "audio_event": "SFX_Emote_BonOdori",
+    "image_name": "emote_s10_3_bonodori.png",
+    "cms_id": "emote_s10_3_bonodori",
+    "item_id": "Emote_BonOdori",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Peekaboo",
+    "audio_event": "SFX_Emote_Peekaboo",
+    "image_name": "emote_s10_3_peekaboo.png",
+    "cms_id": "emote_s10_3_peekaboo",
+    "item_id": "Emote_Peekaboo",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PokeFloor",
+    "audio_event": "SFX_Emote_PokeFloor",
+    "image_name": "emote_s10_3_pokefloor.png",
+    "cms_id": "emote_s10_3_pokefloor",
+    "item_id": "Emote_PokeFloor",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PretendToBeASteamTrain",
+    "audio_event": "SFX_Emote_PretendToBeASteamTrain",
+    "image_name": "emote_s10_3_pretendtobeasteamtrain.png",
+    "cms_id": "emote_s10_3_pretendtobeasteamtrain",
+    "item_id": "Emote_PretendToBeASteamTrain",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ZombieFrankestein",
+    "audio_event": "SFX_Emote_ZombieFrankestein",
+    "image_name": "emote_s10_3_zombiefrankenstein.png",
+    "cms_id": "emote_s10_3_zombiefrankenstein",
+    "item_id": "Emote_ZombieFrankenstein",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Bulbul_01",
+    "audio_event": "SFX_Emote_Bulbul_01",
+    "image_name": "emote_s10_3_bulbul_01.png",
+    "cms_id": "emote_s10_3_bulbul_01",
+    "item_id": "Emote_Bulbul_01",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Bulbul_02",
+    "audio_event": "SFX_Emote_Bulbul_02",
+    "image_name": "emote_s10_3_bulbul_02.png",
+    "cms_id": "emote_s10_3_bulbul_02",
+    "item_id": "Emote_bulbul_02",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Starling01",
+    "audio_event": "SFX_Emote_Starling_01",
+    "image_name": "emote_s10_3_starling_01.png",
+    "cms_id": "emote_s10_3_starling_01",
+    "item_id": "Emote_Starling_01",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Starling02",
+    "audio_event": "SFX_Emote_Starling_02",
+    "image_name": "emote_s10_3_starling_02.png",
+    "cms_id": "emote_s10_3_starling_02",
+    "item_id": "Emote_Starling_02",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Turkey_01",
+    "audio_event": "SFX_Emote_Turkey_01",
+    "image_name": "emote_s10_3_turkey_01.png",
+    "cms_id": "emote_s10_3_turkey_01",
+    "item_id": "Emote_Turkey_01",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Turkey_02",
+    "audio_event": "SFX_Emote_Turkey_02",
+    "image_name": "emote_s10_3_turkey_02.png",
+    "cms_id": "emote_s10_3_turkey_02",
+    "item_id": "Emote_Turkey_02",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ActLikeAGiant",
+    "audio_event": "SFX_Emote_ActLikeAGiant",
+    "image_name": "emote_s10_4_actlikeagiant.png",
+    "cms_id": "emote_s10_4_actlikeagiant",
+    "item_id": "Emote_ActLikeAGiant",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_OpeningCan",
+    "audio_event": "SFX_Emote_OpeningCan",
+    "image_name": "emote_s10_4_openingcan.png",
+    "cms_id": "emote_s10_4_openingcan",
+    "item_id": "Emote_OpeningCan",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ProudRooster",
+    "audio_event": "SFX_Emote_ProudRooster",
+    "image_name": "emote_s10_4_proudrooster.png",
+    "cms_id": "emote_s10_4_proudrooster",
+    "item_id": "Emote_ProudRooster",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_RubBellyPatHead",
+    "audio_event": "SFX_Emote_RubBellyPatHead",
+    "image_name": "emote_s10_4_rubbellypathead.png",
+    "cms_id": "emote_s10_4_rubbellypathead",
+    "item_id": "Emote_RubBellyPatHead",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_StaringUpAndFallingOver",
+    "audio_event": "SFX_Emote_StaringUpAndFallingOver",
+    "image_name": "emote_s10_4_staringupandfallingover.png",
+    "cms_id": "emote_s10_4_staringupandfallingover",
+    "item_id": "Emote_StaringUpAndFallingOver",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_WildAnimals",
+    "audio_event": "SFX_Emote_WildAnimals",
+    "image_name": "emote_s10_4_wildanimals.png",
+    "cms_id": "emote_s10_4_wildanimals",
+    "item_id": "Emote_WildAnimals",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_BloomingLikeASunflower",
+    "audio_event": "SFX_Emote_BloomingLikeASunflower",
+    "image_name": "emote_s10_5_bloominglikeasunflower.png",
+    "cms_id": "emote_s10_5_bloominglikeasunflower",
+    "item_id": "Emote_BloomingLikeASunflower",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_IceSkating",
+    "audio_event": "SFX_Emote_IceSkating",
+    "image_name": "emote_s10_5_iceskating.png",
+    "cms_id": "emote_s10_5_iceskating",
+    "item_id": "Emote_IceSkating",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Shiver_02",
+    "audio_event": "SFX_Emote_Shiver_02",
+    "image_name": "emote_s10_5_shiver.png",
+    "cms_id": "emote_s10_5_shiver",
+    "item_id": "Emote_Shiver",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Skiing",
+    "audio_event": "SFX_Emote_Skiing",
+    "image_name": "emote_s10_5_skiing.png",
+    "cms_id": "emote_s10_5_skiing",
+    "item_id": "Emote_Skiing",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SnowAngel",
+    "audio_event": "SFX_Emote_SnowAngel",
+    "image_name": "emote_s10_5_snowangel.png",
+    "cms_id": "emote_s10_5_snowangel",
+    "item_id": "Emote_SnowAngel",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Snowboarding",
+    "audio_event": "SFX_Emote_Snowboarding",
+    "image_name": "emote_s10_5_snowboarding.png",
+    "cms_id": "emote_s10_5_snowboarding",
+    "item_id": "Emote_Snowboarding",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Rosefinch_03",
+    "audio_event": "SFX_Emote_Rosefinch_03",
+    "image_name": "emote_s10_5_rosefinch_03.png",
+    "cms_id": "emote_s10_5_rosefinch_03",
+    "item_id": "Emote_Rosefinch_03",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_BlowingAKiss",
+    "audio_event": "SFX_Emote_BlowingAKiss",
+    "image_name": "emote_s10_6_blowingakiss.png",
+    "cms_id": "emote_s10_6_blowingakiss",
+    "item_id": "Emote_BlowingAKiss",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_FrogHop",
+    "audio_event": "SFX_Emote_FrogHop",
+    "image_name": "emote_s10_6_froghop.png",
+    "cms_id": "emote_s10_6_froghop",
+    "item_id": "Emote_FrogHop",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_LionRoar",
+    "audio_event": "SFX_Emote_LionRoar",
+    "image_name": "emote_s10_6_lionroar.png",
+    "cms_id": "emote_s10_6_lionroar",
+    "item_id": "Emote_LionRoar",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_LNYGreeting",
+    "audio_event": "SFX_Emote_LNYGreeting",
+    "image_name": "emote_s10_6_lnygreeting.png",
+    "cms_id": "emote_s10_6_lnygreeting",
+    "item_id": "Emote_LNYGreeting",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PigeonPecking",
+    "audio_event": "SFX_Emote_PigeonPecking",
+    "image_name": "emote_s10_6_pigeonpecking.png",
+    "cms_id": "emote_s10_6_pigeonpecking",
+    "item_id": "Emote_PigeonPecking",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Rooster",
+    "audio_event": "SFX_Emote_Rooster",
+    "image_name": "emote_s10_6_rooster.png",
+    "cms_id": "emote_s10_6_rooster",
+    "item_id": "Emote_Rooster",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_GrimReaper",
+    "audio_event": "SFX_Emote_GrimReaper",
+    "image_name": "emote_s10_7_grimreaper.png",
+    "cms_id": "emote_s10_7_grimreaper",
+    "item_id": "Emote_GrimReaper",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_LuckyCat",
+    "audio_event": "SFX_Emote_LuckyCat",
+    "image_name": "emote_s10_7_luckycat.png",
+    "cms_id": "emote_s10_7_luckycat",
+    "item_id": "Emote_LuckyCat",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ShowingCostume",
+    "audio_event": "SFX_Emote_ShowingCostume",
+    "image_name": "emote_s10_7_showingcostume.png",
+    "cms_id": "emote_s10_7_showingcostume",
+    "item_id": "Emote_ShowingCostume",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SignallingDirectionForward",
+    "audio_event": "SFX_Emote_SignallingDirectionForward",
+    "image_name": "emote_s10_7_signallingdirectionforward.png",
+    "cms_id": "emote_s10_7_signallingdirectionforward",
+    "item_id": "Emote_SignallingDirectionForward",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_WarmUpBurpees",
+    "audio_event": "SFX_Emote_WarmUpBurpees",
+    "image_name": "emote_s10_7_warmupburpees.png",
+    "cms_id": "emote_s10_7_warmupburpees",
+    "item_id": "Emote_WarmUpBurpees",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_AttentionGrabbing",
+    "audio_event": "SFX_Emote_AttentionGrabbing",
+    "image_name": "emote_s10_8_attentiongrabbing.png",
+    "cms_id": "emote_s10_8_attentiongrabbing",
+    "item_id": "Emote_AttentionGrabbing",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_BirdFlappingInACircle",
+    "audio_event": "SFX_Emote_BirdFlappingInACircle",
+    "image_name": "emote_s10_8_birdflappinginacircle.png",
+    "cms_id": "emote_s10_8_birdflappinginacircle",
+    "item_id": "Emote_BirdFlappingInACircle",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_HorseRiding",
+    "audio_event": "SFX_Emote_HorseRiding",
+    "image_name": "emote_s10_8_horseriding.png",
+    "cms_id": "emote_s10_8_horseriding",
+    "item_id": "Emote_HorseRiding",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ItsTooHot",
+    "audio_event": "SFX_Emote_ItsTooHot",
+    "image_name": "emote_s10_8_itstoohot.png",
+    "cms_id": "emote_s10_8_itstoohot",
+    "item_id": "Emote_ItsTooHot",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_WarmUpSideShuffle",
+    "audio_event": "SFX_Emote_WarmUpSideShuffle",
+    "image_name": "emote_s10_8_warmupsideshuffle.png",
+    "cms_id": "emote_s10_8_warmupsideshuffle",
+    "item_id": "Emote_WarmUpSideShuffle",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Burping",
+    "audio_event": "SFX_Emote_Burping",
+    "image_name": "emote_s10_9_burping.png",
+    "cms_id": "emote_s10_9_burping",
+    "item_id": "Emote_Burping",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ChefsKiss",
+    "audio_event": "SFX_Emote_ChefsKiss",
+    "image_name": "emote_s10_9_chefskiss.png",
+    "cms_id": "emote_s10_9_chefskiss",
+    "item_id": "Emote_ChefsKiss",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Fainting",
+    "audio_event": "SFX_Emote_Fainting",
+    "image_name": "emote_s10_9_fainting.png",
+    "cms_id": "emote_s10_9_fainting",
+    "item_id": "Emote_Fainting",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ShowingCostume_V2",
+    "audio_event": "SFX_Emote_ShowingCostume_V2",
+    "image_name": "emote_s10_9_showingcostume_v2.png",
+    "cms_id": "emote_s10_9_showingcostume_v2",
+    "item_id": "Emote_ShowingCostume_V2",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_TheWorm",
+    "audio_event": "SFX_Emote_TheWorm",
+    "image_name": "emote_s10_9_theworm.png",
+    "cms_id": "emote_s10_9_theworm",
+    "item_id": "Emote_TheWorm",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Budgie",
+    "audio_event": "SFX_Emote_Budgie",
+    "image_name": "emote_s10_9_ip_budgie.png",
+    "cms_id": "emote_s10_9_ip_budgie",
+    "item_id": "Emote_Budgie",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Flowerpecker",
+    "audio_event": "SFX_Emote_Flowerpecker",
+    "image_name": "emote_s10_9_ip_flowerpecker.png",
+    "cms_id": "emote_s10_9_ip_flowerpecker",
+    "item_id": "Emote_Flowerpecker",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_KangarooHop",
+    "audio_event": "SFX_Emote_KangarooHop",
+    "image_name": "emote_s11_kangaroohop.png",
+    "cms_id": "emote_s11_kangaroohop",
+    "item_id": "Emote_KangarooHop",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_RaptorRun",
+    "audio_event": "SFX_Emote_RaptorRun",
+    "image_name": "emote_s11_raptorrun.png",
+    "cms_id": "emote_s11_raptorrun",
+    "item_id": "Emote_RaptorRun",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_StinkyPits",
+    "audio_event": "SFX_Emote_StinkyPits",
+    "image_name": "emote_s11_stinkypits.png",
+    "cms_id": "emote_s11_stinkypits",
+    "item_id": "Emote_StinkyPits",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_TRexHands",
+    "audio_event": "SFX_Emote_TRexHands",
+    "image_name": "emote_s11_trexhands.png",
+    "cms_id": "emote_s11_trexhands",
+    "item_id": "Emote_TRexHands",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_TRexRun",
+    "audio_event": "SFX_Emote_TRexRun",
+    "image_name": "emote_s11_trexrun.png",
+    "cms_id": "emote_s11_trexrun",
+    "item_id": "Emote_TRexRun",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Blackbird",
+    "audio_event": "SFX_Emote_Blackbird",
+    "image_name": "emote_s11_ip_blackbird.png",
+    "cms_id": "emote_s11_ip_blackbird",
+    "item_id": "Emote_Blackbird",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Bluebird",
+    "audio_event": "SFX_Emote_Bluebird",
+    "image_name": "emote_s11_ip_bluebird.png",
+    "cms_id": "emote_s11_ip_bluebird",
+    "item_id": "Emote_Bluebird",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Greenbird",
+    "audio_event": "SFX_Emote_Greenbird",
+    "image_name": "emote_s11_ip_greenbird.png",
+    "cms_id": "emote_s11_ip_greenbird",
+    "item_id": "Emote_Greenbird",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Breakdance_V1",
+    "audio_event": "SFX_Emote_Breakdance_V1",
+    "image_name": "emote_s11_1_breakdance_v1.png",
+    "cms_id": "emote_s11_1_breakdance_v1",
+    "item_id": "Emote_Breakdance_V1",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_DJ",
+    "audio_event": "SFX_Emote_DJ",
+    "image_name": "emote_s11_1_dj.png",
+    "cms_id": "emote_s11_1_dj",
+    "item_id": "Emote_DJ",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_KarateKata",
+    "audio_event": "SFX_Emote_KarateKata",
+    "image_name": "emote_s11_1_karatekata.png",
+    "cms_id": "emote_s11_1_karatekata",
+    "item_id": "Emote_KarateKata",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_MakingBiscuits",
+    "audio_event": "SFX_Emote_MakingBiscuits",
+    "image_name": "emote_s11_1_makingbiscuits.png",
+    "cms_id": "emote_s11_1_makingbiscuits",
+    "item_id": "Emote_MakingBiscuits",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_StinkySkunk",
+    "audio_event": "SFX_Emote_StinkySkunk",
+    "image_name": "emote_s11_1_stinkyskunk.png",
+    "cms_id": "emote_s11_1_stinkyskunk",
+    "item_id": "Emote_StinkySkunk",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Murrelet",
+    "audio_event": "SFX_Emote_Murrelet",
+    "image_name": "emote_s11_1_murrelet.png",
+    "cms_id": "emote_s11_1_murrelet",
+    "item_id": "Emote_Murrelet",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_RazorBill",
+    "audio_event": "SFX_Emote_RazorBill",
+    "image_name": "emote_s11_1_razorbill.png",
+    "cms_id": "emote_s11_1_razorbill",
+    "item_id": "Emote_RazorBill",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_DraculaRising",
+    "audio_event": "SFX_Emote_DraculaRising",
+    "image_name": "emote_s11_2_dracularising.png",
+    "cms_id": "emote_s11_2_dracularising",
+    "item_id": "Emote_DraculaRising",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_RustyArm",
+    "audio_event": "SFX_Emote_RustyArm",
+    "image_name": "emote_s11_2_rustyarm.png",
+    "cms_id": "emote_s11_2_rustyarm",
+    "item_id": "Emote_RustyArm",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Scarecrow",
+    "audio_event": "SFX_Emote_Scarecrow",
+    "image_name": "emote_s11_2_scarecrow.png",
+    "cms_id": "emote_s11_2_scarecrow",
+    "item_id": "Emote_Scarecrow",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SpookyGhost",
+    "audio_event": "SFX_Emote_SpookyGhost",
+    "image_name": "emote_s11_2_spookyghost.png",
+    "cms_id": "emote_s11_2_spookyghost",
+    "item_id": "Emote_SpookyGhost",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_WerewolfHowl",
+    "audio_event": "SFX_Emote_WerewolfHowl",
+    "image_name": "emote_s11_2_werewolfhowl.png",
+    "cms_id": "emote_s11_2_werewolfhowl",
+    "item_id": "Emote_WerewolfHowl",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Grackle",
+    "audio_event": "SFX_Emote_Grackle",
+    "image_name": "emote_s11_2_ip_grackle.png",
+    "cms_id": "emote_s11_2_ip_grackle",
+    "item_id": "Emote_Grackle",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Redstart",
+    "audio_event": "SFX_Emote_Redstart",
+    "image_name": "emote_s11_2_ip_redstart.png",
+    "cms_id": "emote_s11_2_ip_redstart",
+    "item_id": "Emote_Redstart",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ActLikeBull",
+    "audio_event": "SFX_Emote_ActLikeBull",
+    "image_name": "emote_s11_3_actlikebull.png",
+    "cms_id": "emote_s11_3_actlikebull",
+    "item_id": "Emote_ActLikeBull",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Bashful",
+    "audio_event": "SFX_Emote_Bashful",
+    "image_name": "emote_s11_3_bashful.png",
+    "cms_id": "emote_s11_3_bashful",
+    "item_id": "Emote_Bashful",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_TRoar",
+    "audio_event": "SFX_Emote_TRoar",
+    "image_name": "emote_s11_3_trexroar.png",
+    "cms_id": "emote_s11_3_trexroar",
+    "item_id": "Emote_TrexRoar",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_UltimateIdol",
+    "audio_event": "SFX_Emote_UltimateIdol",
+    "image_name": "emote_s11_3_ultimateidol.png",
+    "cms_id": "emote_s11_3_ultimateidol",
+    "item_id": "Emote_UltimateIdol",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_WizardsWand",
+    "audio_event": "SFX_Emote_WizardsWand",
+    "image_name": "emote_s11_3_wizardswand.png",
+    "cms_id": "emote_s11_3_wizardswand",
+    "item_id": "Emote_WizardsWand",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Shoveler",
+    "audio_event": "SFX_Emote_Shoveler",
+    "image_name": "emote_s11_3_ip_shoveler.png",
+    "cms_id": "emote_s11_3_ip_shoveler",
+    "item_id": "Emote_Shoveler",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Blacksmith",
+    "audio_event": "SFX_Emote_Blacksmith",
+    "image_name": "emote_s11_4_blacksmith.png",
+    "cms_id": "emote_s11_4_blacksmith",
+    "item_id": "Emote_Blacksmith",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_EvilLaugh",
+    "audio_event": "SFX_Emote_EvilLaugh",
+    "image_name": "emote_s11_4_evillaugh.png",
+    "cms_id": "emote_s11_4_evillaugh",
+    "item_id": "Emote_EvilLaugh",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_MajesticElf",
+    "audio_event": "SFX_Emote_MajesticElf",
+    "image_name": "emote_s11_4_majesticelf.png",
+    "cms_id": "emote_s11_4_majesticelf",
+    "item_id": "Emote_MajesticElf",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_OoooohWey",
+    "audio_event": "SFX_Emote_OoooohWey",
+    "image_name": "emote_s11_4_ooooohwey.png",
+    "cms_id": "emote_s11_4_ooooohwey",
+    "item_id": "Emote_OoooohWey",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SorcererCast",
+    "audio_event": "SFX_Emote_SorcererCast",
+    "image_name": "emote_s11_4_sorcerercast.png",
+    "cms_id": "emote_s11_4_sorcerercast",
+    "item_id": "Emote_SorcererCast",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Buzzard",
+    "audio_event": "SFX_Emote_Buzzard",
+    "image_name": "emote_s11_4_ip_buzzard.png",
+    "cms_id": "emote_s11_4_ip_buzzard",
+    "item_id": "Emote_Buzzard",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Gul",
+    "audio_event": "SFX_Emote_Gul",
+    "image_name": "emote_s11_4_ip_gul.png",
+    "cms_id": "emote_s11_4_ip_gul",
+    "item_id": "Emote_Gul",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_CowboySwagger",
+    "audio_event": "SFX_Emote_CowboySwagger",
+    "image_name": "emote_s11_5_cowboyswagger.png",
+    "cms_id": "emote_s11_5_cowboyswagger",
+    "item_id": "Emote_CowboySwagger",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_IrishDancing",
+    "audio_event": "SFX_Emote_IrishDancing",
+    "image_name": "emote_s11_5_irishdancing.png",
+    "cms_id": "emote_s11_5_irishdancing",
+    "item_id": "Emote_IrishDancing",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_LineDancing",
+    "audio_event": "SFX_Emote_LineDancing",
+    "image_name": "emote_s11_5_linedancing.png",
+    "cms_id": "emote_s11_5_linedancing",
+    "item_id": "Emote_LineDancing",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_MimingRopePull",
+    "audio_event": "SFX_Emote_MimingRopePull",
+    "image_name": "emote_s11_5_mimingropepull.png",
+    "cms_id": "emote_s11_5_mimingropepull",
+    "item_id": "Emote_MimingRopePull",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Sleeping",
+    "audio_event": "SFX_Emote_Sleeping",
+    "image_name": "emote_s11_5_sleeping.png",
+    "cms_id": "emote_s11_5_sleeping",
+    "item_id": "Emote_Sleeping",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Rosella",
+    "audio_event": "SFX_Emote_Rosella",
+    "image_name": "emote_s11_5_ip_rosella.png",
+    "cms_id": "emote_s11_5_ip_rosella",
+    "item_id": "Emote_Rosella",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Woodlark",
+    "audio_event": "SFX_Emote_Woodlark",
+    "image_name": "emote_s11_5_ip_woodlark.png",
+    "cms_id": "emote_s11_5_ip_woodlark",
+    "item_id": "Emote_Woodlark",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_HeelClick",
+    "audio_event": "SFX_Emote_HeelClick",
+    "image_name": "emote_s11_6_heelclick.png",
+    "cms_id": "emote_s11_6_heelclick",
+    "item_id": "Emote_HeelClick",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SittingIdle",
+    "audio_event": "SFX_Emote_SittingIdle",
+    "image_name": "emote_s11_6_sittingidle.png",
+    "cms_id": "emote_s11_6_sittingidle",
+    "item_id": "Emote_SittingIdle",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_UseCompass",
+    "audio_event": "SFX_Emote_UseCompass",
+    "image_name": "emote_s11_6_usecompass.png",
+    "cms_id": "emote_s11_6_usecompass",
+    "item_id": "Emote_UseCompass",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_WarmHands",
+    "audio_event": "SFX_Emote_WarmHands",
+    "image_name": "emote_s11_6_warmhands.png",
+    "cms_id": "emote_s11_6_warmhands",
+    "item_id": "Emote_WarmHands",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_NinjaRoll",
+    "audio_event": "SFX_Emote_NinjaRoll",
+    "image_name": "emote_s18_ninjaroll.png",
+    "cms_id": "emote_s18_ninjaroll",
+    "item_id": "Emote_NinjaRoll",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SpinningTop",
+    "audio_event": "SFX_Emote_SpinningTop",
+    "image_name": "emote_s18_spinningtop.png",
+    "cms_id": "emote_s18_spinningtop",
+    "item_id": "Emote_SpinningTop",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Sumo",
+    "audio_event": "SFX_Emote_Sumo",
+    "image_name": "emote_s18_sumo.png",
+    "cms_id": "emote_s18_sumo",
+    "item_id": "Emote_Sumo",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_VRHeadset",
+    "audio_event": "SFX_Emote_VRHeadset",
+    "image_name": "emote_s18_vr_headset.png",
+    "cms_id": "emote_s18_vr_headset",
+    "item_id": "Emote_VR_Headset",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Quail",
+    "audio_event": "SFX_Emote_Quail",
+    "image_name": "emote_s18_ip_quail.png",
+    "cms_id": "emote_s18_ip_quail",
+    "item_id": "Emote_Quail",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Crabwalk_Shuffle",
+    "audio_event": "SFX_Emote_Crabwalk_Shuffle",
+    "image_name": "emote_s19_crabwalk_shuffle.png",
+    "cms_id": "emote_s19_crabwalk_shuffle",
+    "item_id": "Emote_Crabwalk_Shuffle",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_HulaDance",
+    "audio_event": "SFX_Emote_HulaDance",
+    "image_name": "emote_s19_huladance.png",
+    "cms_id": "emote_s19_huladance",
+    "item_id": "Emote_HulaDance",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SlowmotionRunning",
+    "audio_event": "SFX_Emote_SlowmotionRunning",
+    "image_name": "emote_s19_slowmotionrunning.png",
+    "cms_id": "emote_s19_slowmotionrunning",
+    "item_id": "Emote_SlowmotionRunning",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Sunbathing",
+    "audio_event": "SFX_Emote_Sunbathing",
+    "image_name": "emote_s19_sunbathing.png",
+    "cms_id": "emote_s19_sunbathing",
+    "item_id": "Emote_Sunbathing",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_UkuleleStrum",
+    "audio_event": "SFX_Emote_UkuleleStrum",
+    "image_name": "emote_s19_ukulelestrum.png",
+    "cms_id": "emote_s19_ukulelestrum",
+    "item_id": "Emote_UkuleleStrum",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Gadwall_01",
+    "audio_event": "SFX_Emote_Gadwall_01",
+    "image_name": "emote_s19_ip_gadwall_01.png",
+    "cms_id": "emote_s19_ip_gadwall_01",
+    "item_id": "Emote_Gadwall_01",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Gadwall_02",
+    "audio_event": "SFX_Emote_Gadwall_02",
+    "image_name": "emote_s19_ip_gadwall_02.png",
+    "cms_id": "emote_s19_ip_gadwall_02",
+    "item_id": "Emote_Gadwall_02",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_FrankesteinRising",
+    "audio_event": "SFX_Emote_FrankesteinRising",
+    "image_name": "emote_s20_frankensteinrising.png",
+    "cms_id": "emote_s20_frankensteinrising",
+    "item_id": "Emote_FrankensteinRising",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_GoOnWithoutMe",
+    "audio_event": "SFX_Emote_GoOnWithoutMe",
+    "image_name": "emote_s20_goonwithoutme.png",
+    "cms_id": "emote_s20_goonwithoutme",
+    "item_id": "Emote_GoOnWithoutMe",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_StickyHands",
+    "audio_event": "SFX_Emote_StickyHands",
+    "image_name": "emote_s20_sticky_hands.png",
+    "cms_id": "emote_s20_sticky_hands",
+    "item_id": "Emote_Sticky_Hands",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_TurningCrank",
+    "audio_event": "SFX_Emote_TurningCrank",
+    "image_name": "emote_s20_turningcrank.png",
+    "cms_id": "emote_s20_turningcrank",
+    "item_id": "Emote_TurningCrank",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Skua",
+    "audio_event": "SFX_Emote_Skua",
+    "image_name": "emote_s20_ip_skua.png",
+    "cms_id": "emote_s20_ip_skua",
+    "item_id": "Emote_Skua",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Chiseling",
+    "audio_event": "SFX_Emote_Chiseling",
+    "image_name": "emote_s21_chiselling.png",
+    "cms_id": "emote_s21_chiselling",
+    "item_id": "Emote_Chiselling",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ElegantCurtsie",
+    "audio_event": "SFX_Emote_ElegantCurtsie",
+    "image_name": "emote_s21_elegentcurtsie.png",
+    "cms_id": "emote_s21_elegentcurtsie",
+    "item_id": "Emote_ElegentCurtsie",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_GentlemansBow",
+    "audio_event": "SFX_Emote_GentlemansBow",
+    "image_name": "emote_s21_gentlemansbow.png",
+    "cms_id": "emote_s21_gentlemansbow",
+    "item_id": "Emote_GentlemansBow",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_HandHeart",
+    "audio_event": "SFX_Emote_HandHeart",
+    "image_name": "emote_s21_handheart.png",
+    "cms_id": "emote_s21_handheart",
+    "item_id": "Emote_HandHeart",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_HonkNose",
+    "audio_event": "SFX_Emote_HonkNose",
+    "image_name": "emote_s21_honknose.png",
+    "cms_id": "emote_s21_honknose",
+    "item_id": "Emote_HonkNose",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_HotChocolate",
+    "audio_event": "SFX_Emote_HotChocolate",
+    "image_name": "emote_s21_hotchocolate.png",
+    "cms_id": "emote_s21_hotchocolate",
+    "item_id": "Emote_HotChocolate",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PenguinSlide",
+    "audio_event": "SFX_Emote_PenguinSlide",
+    "image_name": "emote_s21_penguinslide.png",
+    "cms_id": "emote_s21_penguinslide",
+    "item_id": "Emote_PenguinSlide",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Rapping",
+    "audio_event": "SFX_Emote_Rapping",
+    "image_name": "emote_s21_rapping.png",
+    "cms_id": "emote_s21_rapping",
+    "item_id": "Emote_Rapping",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SillyHandshake",
+    "audio_event": "SFX_Emote_SillyHandshake",
+    "image_name": "emote_s21_sillyhandshake.png",
+    "cms_id": "emote_s21_sillyhandshake",
+    "item_id": "Emote_SillyHandshake",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SitAndSled",
+    "audio_event": "SFX_Emote_SitAndSled",
+    "image_name": "emote_s21_sitandsled.png",
+    "cms_id": "emote_s21_sitandsled",
+    "item_id": "Emote_SitAndSled",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SittingDog",
+    "audio_event": "SFX_Emote_SittingDog",
+    "image_name": "emote_s21_sittingdog.png",
+    "cms_id": "emote_s21_sittingdog",
+    "item_id": "Emote_SittingDog",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SnowballThrow",
+    "audio_event": "SFX_Emote_SnowballThrow",
+    "image_name": "emote_s21_snowball_throw.png",
+    "cms_id": "emote_s21_snowball_throw",
+    "item_id": "Emote_Snowball_Throw",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Swimming",
+    "audio_event": "SFX_Emote_Swimming",
+    "image_name": "emote_s21_swimming.png",
+    "cms_id": "emote_s21_swimming",
+    "item_id": "Emote_Swimming",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SwingAndAMiss",
+    "audio_event": "SFX_Emote_SwingAndAMiss",
+    "image_name": "emote_s21_swingandamiss.png",
+    "cms_id": "emote_s21_swingandamiss",
+    "item_id": "Emote_SwingAndAMiss",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_AfterYou",
+    "audio_event": "SFX_Emote_AfterYou",
+    "image_name": "emote_s21_1_afteryou.png",
+    "cms_id": "emote_s21_1_afteryou",
+    "item_id": "Emote_AfterYou",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_AnnoyingFly",
+    "audio_event": "SFX_Emote_AnnoyingBee",
+    "image_name": "emote_s21_1_annoyingbee.png",
+    "cms_id": "emote_s21_1_annoyingbee",
+    "item_id": "Emote_AnnoyingBee",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_ClappingSeal",
+    "audio_event": "SFX_Emote_ClappingSeal",
+    "image_name": "emote_s21_1_clappingseal.png",
+    "cms_id": "emote_s21_1_clappingseal",
+    "item_id": "Emote_ClappingSeal",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Freeze",
+    "audio_event": "SFX_Emote_Freeze",
+    "image_name": "emote_s21_1_freeze.png",
+    "cms_id": "emote_s21_1_freeze",
+    "item_id": "Emote_Freeze",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_HighlandFling",
+    "audio_event": "SFX_Emote_HighlandFling",
+    "image_name": "emote_s21_1_highlandfling.png",
+    "cms_id": "emote_s21_1_highlandfling",
+    "item_id": "Emote_HighlandFling",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_MonsterScare",
+    "audio_event": "SFX_Emote_MonsterScare",
+    "image_name": "emote_s21_1_monsterscare.png",
+    "cms_id": "emote_s21_1_monsterscare",
+    "item_id": "Emote_MonsterScare",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_Panicked",
+    "audio_event": "SFX_Emote_Panicked",
+    "image_name": "emote_s21_1_panicked.png",
+    "cms_id": "emote_s21_1_panicked",
+    "item_id": "Emote_Panicked",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_PointingTrick",
+    "audio_event": "SFX_Emote_PointingTrick",
+    "image_name": "emote_s21_1_pointingtrick.png",
+    "cms_id": "emote_s21_1_pointingtrick",
+    "item_id": "Emote_PointingTrick",
+    "cms_group": "cosmetics_emotes"
+  },
+  {
+    "audio_bank": "BNK_Emote_SitDownLookingUp",
+    "audio_event": "SFX_Emote_SitDownLookingUp",
+    "image_name": "emote_s21_1_sitdownlookingup.png",
+    "cms_id": "emote_s21_1_sitdownlookingup",
+    "item_id": "Emote_SitDownLookingUp",
+    "cms_group": "cosmetics_emotes"
+  }
+]

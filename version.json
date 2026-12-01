@@ -1,0 +1,20 @@
+{
+  "version": "21.3.1",
+  "client": "pc_steam",
+  "created_at": "2026-12-01T20:06:47.0232331+03:00",
+  "statistics": {
+    "#team_colours": 4,
+    "costumes_lower": 2156,
+    "costumes_upper": 2256,
+    "costumes_monolithic": 2,
+    "costumes_colour_schemes": 284,
+    "costumes_patterns": 448,
+    "cosmetics_emotes": 251,
+    "costumes_faceplates": 179,
+    "cosmetics_punchlines": 128,
+    "cosmetics_nameplates": 355,
+    "cosmetics_emoticons": 116,
+    "cosmetics_phrases": 55,
+    "cosmetics_nicknames": 420
+  }
+}

@@ -1,0 +1,1262 @@
+[
+  {
+    "cms_id": "le_fp16_winter_nickname_2"
+  },
+  {
+    "cms_id": "le_fp17_valentines_nickname_1"
+  },
+  {
+    "cms_id": "le_fp17_valentines_nickname_2"
+  },
+  {
+    "cms_id": "nickname_10_5_01"
+  },
+  {
+    "cms_id": "nickname_10_6_01"
+  },
+  {
+    "cms_id": "nickname_10_7_lny"
+  },
+  {
+    "cms_id": "nickname_10_8_01"
+  },
+  {
+    "cms_id": "nickname_10_8_02"
+  },
+  {
+    "cms_id": "nickname_10_9_01"
+  },
+  {
+    "cms_id": "nickname_10_9_02"
+  },
+  {
+    "cms_id": "nickname_10_9_1_goose_01"
+  },
+  {
+    "cms_id": "nickname_10_9_1_goose_02"
+  },
+  {
+    "cms_id": "nickname_10_9_1_goose_03"
+  },
+  {
+    "cms_id": "nickname_10_9_budgie_01"
+  },
+  {
+    "cms_id": "nickname_10_9_puffin_01"
+  },
+  {
+    "cms_id": "nickname_10_9_puffin_02"
+  },
+  {
+    "cms_id": "nickname_11_0_01"
+  },
+  {
+    "cms_id": "nickname_11_0_02"
+  },
+  {
+    "cms_id": "nickname_11_0_0_blackbird_01"
+  },
+  {
+    "cms_id": "nickname_11_0_0_blackbird_02"
+  },
+  {
+    "cms_id": "nickname_11_0_0_bluebird_01"
+  },
+  {
+    "cms_id": "nickname_11_0_0_greenbird_01"
+  },
+  {
+    "cms_id": "nickname_11_1_01"
+  },
+  {
+    "cms_id": "nickname_11_1_02"
+  },
+  {
+    "cms_id": "nickname_11_1_0_murrelet_01"
+  },
+  {
+    "cms_id": "nickname_11_1_0_razorbill_01"
+  },
+  {
+    "cms_id": "nickname_11_1_0_razorbill_02"
+  },
+  {
+    "cms_id": "nickname_11_1_0_redstart_01"
+  },
+  {
+    "cms_id": "nickname_11_2_01"
+  },
+  {
+    "cms_id": "nickname_11_2_02"
+  },
+  {
+    "cms_id": "nickname_11_2_0_event_01"
+  },
+  {
+    "cms_id": "nickname_11_2_0_event_03"
+  },
+  {
+    "cms_id": "nickname_11_2_0_grackle_01"
+  },
+  {
+    "cms_id": "nickname_11_2_0_shoveler_01"
+  },
+  {
+    "cms_id": "nickname_11_2_0_shoveler_02"
+  },
+  {
+    "cms_id": "nickname_11_3_01"
+  },
+  {
+    "cms_id": "nickname_11_3_02"
+  },
+  {
+    "cms_id": "nickname_11_3_0_event_01"
+  },
+  {
+    "cms_id": "nickname_11_3_0_event_02"
+  },
+  {
+    "cms_id": "nickname_11_4_01"
+  },
+  {
+    "cms_id": "nickname_11_4_02"
+  },
+  {
+    "cms_id": "nickname_11_4_0_buzzard_01"
+  },
+  {
+    "cms_id": "nickname_11_4_0_buzzard_02"
+  },
+  {
+    "cms_id": "nickname_11_4_0_event_01"
+  },
+  {
+    "cms_id": "nickname_11_4_0_event_02"
+  },
+  {
+    "cms_id": "nickname_11_4_0_gul_01"
+  },
+  {
+    "cms_id": "nickname_11_4_0_gul_02"
+  },
+  {
+    "cms_id": "nickname_11_5_01"
+  },
+  {
+    "cms_id": "nickname_11_5_0_event_01"
+  },
+  {
+    "cms_id": "nickname_11_5_0_rosella_01"
+  },
+  {
+    "cms_id": "nickname_11_5_0_rosella_02"
+  },
+  {
+    "cms_id": "nickname_11_5_0_woodlark_01"
+  },
+  {
+    "cms_id": "nickname_11_5_0_woodlark_02"
+  },
+  {
+    "cms_id": "nickname_11_6_01"
+  },
+  {
+    "cms_id": "nickname_18_0_01"
+  },
+  {
+    "cms_id": "nickname_18_0_event_01"
+  },
+  {
+    "cms_id": "nickname_18_0_event_02"
+  },
+  {
+    "cms_id": "nickname_19_0_01"
+  },
+  {
+    "cms_id": "nickname_19_0_event_01"
+  },
+  {
+    "cms_id": "nickname_19_0_event_02"
+  },
+  {
+    "cms_id": "nickname_20_0_01"
+  },
+  {
+    "cms_id": "nickname_21_0_01"
+  },
+  {
+    "cms_id": "nickname_22_0_01"
+  },
+  {
+    "cms_id": "nickname_23_0_01"
+  },
+  {
+    "cms_id": "nickname_24_0_01"
+  },
+  {
+    "cms_id": "nickname_25_0_01"
+  },
+  {
+    "cms_id": "nickname_26_0_01"
+  },
+  {
+    "cms_id": "nickname_27_0_01"
+  },
+  {
+    "cms_id": "nickname_28_0_01"
+  },
+  {
+    "cms_id": "nickname_anniversary_fp12"
+  },
+  {
+    "cms_id": "nickname_event_reward_001"
+  },
+  {
+    "cms_id": "nickname_fbc_mrc1_bronze"
+  },
+  {
+    "cms_id": "nickname_fbc_mrc1_gold"
+  },
+  {
+    "cms_id": "nickname_fbc_mrc1_silver"
+  },
+  {
+    "cms_id": "nickname_fbc_mrc2_bronze"
+  },
+  {
+    "cms_id": "nickname_fbc_mrc2_gold"
+  },
+  {
+    "cms_id": "nickname_fbc_mrc2_silver"
+  },
+  {
+    "cms_id": "nickname_generic_001"
+  },
+  {
+    "cms_id": "nickname_generic_002"
+  },
+  {
+    "cms_id": "nickname_generic_003"
+  },
+  {
+    "cms_id": "nickname_generic_004"
+  },
+  {
+    "cms_id": "nickname_generic_005"
+  },
+  {
+    "cms_id": "nickname_generic_006"
+  },
+  {
+    "cms_id": "nickname_generic_007"
+  },
+  {
+    "cms_id": "nickname_generic_008"
+  },
+  {
+    "cms_id": "nickname_generic_009"
+  },
+  {
+    "cms_id": "nickname_generic_010"
+  },
+  {
+    "cms_id": "nickname_generic_011"
+  },
+  {
+    "cms_id": "nickname_generic_012"
+  },
+  {
+    "cms_id": "nickname_generic_013"
+  },
+  {
+    "cms_id": "nickname_generic_014"
+  },
+  {
+    "cms_id": "nickname_generic_015"
+  },
+  {
+    "cms_id": "nickname_generic_016"
+  },
+  {
+    "cms_id": "nickname_generic_017"
+  },
+  {
+    "cms_id": "nickname_generic_018"
+  },
+  {
+    "cms_id": "nickname_generic_019"
+  },
+  {
+    "cms_id": "nickname_generic_020"
+  },
+  {
+    "cms_id": "nickname_generic_021"
+  },
+  {
+    "cms_id": "nickname_generic_022"
+  },
+  {
+    "cms_id": "nickname_generic_023"
+  },
+  {
+    "cms_id": "nickname_generic_024"
+  },
+  {
+    "cms_id": "nickname_generic_025"
+  },
+  {
+    "cms_id": "nickname_generic_026"
+  },
+  {
+    "cms_id": "nickname_generic_027"
+  },
+  {
+    "cms_id": "nickname_generic_028"
+  },
+  {
+    "cms_id": "nickname_generic_029"
+  },
+  {
+    "cms_id": "nickname_generic_030"
+  },
+  {
+    "cms_id": "nickname_generic_031"
+  },
+  {
+    "cms_id": "nickname_generic_032"
+  },
+  {
+    "cms_id": "nickname_generic_033"
+  },
+  {
+    "cms_id": "nickname_generic_034"
+  },
+  {
+    "cms_id": "nickname_generic_035"
+  },
+  {
+    "cms_id": "nickname_generic_036"
+  },
+  {
+    "cms_id": "nickname_generic_037"
+  },
+  {
+    "cms_id": "nickname_generic_038"
+  },
+  {
+    "cms_id": "nickname_generic_039"
+  },
+  {
+    "cms_id": "nickname_generic_040"
+  },
+  {
+    "cms_id": "nickname_generic_041"
+  },
+  {
+    "cms_id": "nickname_generic_042"
+  },
+  {
+    "cms_id": "nickname_generic_043"
+  },
+  {
+    "cms_id": "nickname_generic_044"
+  },
+  {
+    "cms_id": "nickname_generic_045"
+  },
+  {
+    "cms_id": "nickname_generic_046"
+  },
+  {
+    "cms_id": "nickname_generic_047"
+  },
+  {
+    "cms_id": "nickname_generic_048"
+  },
+  {
+    "cms_id": "nickname_generic_049"
+  },
+  {
+    "cms_id": "nickname_generic_050"
+  },
+  {
+    "cms_id": "nickname_generic_051"
+  },
+  {
+    "cms_id": "nickname_generic_052"
+  },
+  {
+    "cms_id": "nickname_generic_053"
+  },
+  {
+    "cms_id": "nickname_generic_054"
+  },
+  {
+    "cms_id": "nickname_generic_055"
+  },
+  {
+    "cms_id": "nickname_generic_056"
+  },
+  {
+    "cms_id": "nickname_generic_057"
+  },
+  {
+    "cms_id": "nickname_generic_058"
+  },
+  {
+    "cms_id": "nickname_generic_059"
+  },
+  {
+    "cms_id": "nickname_generic_060"
+  },
+  {
+    "cms_id": "nickname_generic_061"
+  },
+  {
+    "cms_id": "nickname_generic_062"
+  },
+  {
+    "cms_id": "nickname_generic_063"
+  },
+  {
+    "cms_id": "nickname_generic_064"
+  },
+  {
+    "cms_id": "nickname_generic_065"
+  },
+  {
+    "cms_id": "nickname_gs_mrc1_bronze"
+  },
+  {
+    "cms_id": "nickname_gs_mrc1_gold"
+  },
+  {
+    "cms_id": "nickname_gs_mrc1_silver"
+  },
+  {
+    "cms_id": "nickname_le_social_halloween_2310_1"
+  },
+  {
+    "cms_id": "nickname_le_social_winter_23_1"
+  },
+  {
+    "cms_id": "nickname_macaw_01"
+  },
+  {
+    "cms_id": "nickname_macaw_02"
+  },
+  {
+    "cms_id": "nickname_rollcall_mrc1_bronze"
+  },
+  {
+    "cms_id": "nickname_rollcall_mrc1_gold"
+  },
+  {
+    "cms_id": "nickname_rollcall_mrc1_silver"
+  },
+  {
+    "cms_id": "nickname_s09_01"
+  },
+  {
+    "cms_id": "nickname_s09_02"
+  },
+  {
+    "cms_id": "nickname_s09_03"
+  },
+  {
+    "cms_id": "nickname_s09_04"
+  },
+  {
+    "cms_id": "nickname_s09_05"
+  },
+  {
+    "cms_id": "nickname_s09_06"
+  },
+  {
+    "cms_id": "nickname_s09_07"
+  },
+  {
+    "cms_id": "nickname_s09_08"
+  },
+  {
+    "cms_id": "nickname_s09_09"
+  },
+  {
+    "cms_id": "nickname_s09_10"
+  },
+  {
+    "cms_id": "nickname_s09_11"
+  },
+  {
+    "cms_id": "nickname_s09_12"
+  },
+  {
+    "cms_id": "nickname_s09_13"
+  },
+  {
+    "cms_id": "nickname_s09_14"
+  },
+  {
+    "cms_id": "nickname_s09_15"
+  },
+  {
+    "cms_id": "nickname_s09_16"
+  },
+  {
+    "cms_id": "nickname_s09_17"
+  },
+  {
+    "cms_id": "nickname_s09_18"
+  },
+  {
+    "cms_id": "nickname_s09_19"
+  },
+  {
+    "cms_id": "nickname_s09_20"
+  },
+  {
+    "cms_id": "nickname_s09_21"
+  },
+  {
+    "cms_id": "nickname_s09_22"
+  },
+  {
+    "cms_id": "nickname_s09_23"
+  },
+  {
+    "cms_id": "nickname_s09_24"
+  },
+  {
+    "cms_id": "nickname_s09_25"
+  },
+  {
+    "cms_id": "nickname_s09_26"
+  },
+  {
+    "cms_id": "nickname_s09_27"
+  },
+  {
+    "cms_id": "nickname_s09_28"
+  },
+  {
+    "cms_id": "nickname_s09_anchovy"
+  },
+  {
+    "cms_id": "nickname_s09_arowana_01"
+  },
+  {
+    "cms_id": "nickname_s09_bittern_01"
+  },
+  {
+    "cms_id": "nickname_s09_bittern_02"
+  },
+  {
+    "cms_id": "nickname_s09_bittern_03"
+  },
+  {
+    "cms_id": "nickname_s09_chiffchaff_01"
+  },
+  {
+    "cms_id": "nickname_s09_crayfish"
+  },
+  {
+    "cms_id": "nickname_s09_eel"
+  },
+  {
+    "cms_id": "nickname_s09_garganry_01"
+  },
+  {
+    "cms_id": "nickname_s09_garganry_02"
+  },
+  {
+    "cms_id": "nickname_s09_godwit_01"
+  },
+  {
+    "cms_id": "nickname_s09_godwit_02"
+  },
+  {
+    "cms_id": "nickname_s09_godwit_03"
+  },
+  {
+    "cms_id": "nickname_s09_grouse_01"
+  },
+  {
+    "cms_id": "nickname_s09_grouse_02"
+  },
+  {
+    "cms_id": "nickname_s09_grouse_03"
+  },
+  {
+    "cms_id": "nickname_s09_haddock"
+  },
+  {
+    "cms_id": "nickname_s09_icterid_01"
+  },
+  {
+    "cms_id": "nickname_s09_icterid_02"
+  },
+  {
+    "cms_id": "nickname_s09_rosefinch_01"
+  },
+  {
+    "cms_id": "nickname_s09_shark"
+  },
+  {
+    "cms_id": "nickname_s09_sternidae_01"
+  },
+  {
+    "cms_id": "nickname_s09_ta_01"
+  },
+  {
+    "cms_id": "nickname_s09_ta_02"
+  },
+  {
+    "cms_id": "nickname_s09_ta_03"
+  },
+  {
+    "cms_id": "nickname_s09_ta_04"
+  },
+  {
+    "cms_id": "nickname_s09_ta_05"
+  },
+  {
+    "cms_id": "nickname_s09_ta_06"
+  },
+  {
+    "cms_id": "nickname_s09_ta_07"
+  },
+  {
+    "cms_id": "nickname_s09_turkey_01"
+  },
+  {
+    "cms_id": "nickname_s09_turkey_02"
+  },
+  {
+    "cms_id": "nickname_s09_turkey_03"
+  },
+  {
+    "cms_id": "nickname_s09_turkey_04"
+  },
+  {
+    "cms_id": "nickname_s09_turkey_05"
+  },
+  {
+    "cms_id": "nickname_s09_warbler_01"
+  },
+  {
+    "cms_id": "nickname_s10_01"
+  },
+  {
+    "cms_id": "nickname_s10_02"
+  },
+  {
+    "cms_id": "nickname_s10_03"
+  },
+  {
+    "cms_id": "nickname_s10_04"
+  },
+  {
+    "cms_id": "nickname_s10_05"
+  },
+  {
+    "cms_id": "nickname_s10_06"
+  },
+  {
+    "cms_id": "nickname_s10_07"
+  },
+  {
+    "cms_id": "nickname_s10_08"
+  },
+  {
+    "cms_id": "nickname_s10_09"
+  },
+  {
+    "cms_id": "nickname_s10_10"
+  },
+  {
+    "cms_id": "nickname_s10_11"
+  },
+  {
+    "cms_id": "nickname_s10_12"
+  },
+  {
+    "cms_id": "nickname_s10_13"
+  },
+  {
+    "cms_id": "nickname_s10_15"
+  },
+  {
+    "cms_id": "nickname_s10_16"
+  },
+  {
+    "cms_id": "nickname_s10_17"
+  },
+  {
+    "cms_id": "nickname_s10_18"
+  },
+  {
+    "cms_id": "nickname_s10_19"
+  },
+  {
+    "cms_id": "nickname_s10_20"
+  },
+  {
+    "cms_id": "nickname_s10_21"
+  },
+  {
+    "cms_id": "nickname_s10_22"
+  },
+  {
+    "cms_id": "nickname_s10_23"
+  },
+  {
+    "cms_id": "nickname_s10_24"
+  },
+  {
+    "cms_id": "nickname_s10_3_bulbul_01"
+  },
+  {
+    "cms_id": "nickname_s10_3_bulbul_02"
+  },
+  {
+    "cms_id": "nickname_s10_3_bulbul_03"
+  },
+  {
+    "cms_id": "nickname_s10_3_bulbul_04"
+  },
+  {
+    "cms_id": "nickname_s10_3_bulbul_05"
+  },
+  {
+    "cms_id": "nickname_s10_3_bulbul_06"
+  },
+  {
+    "cms_id": "nickname_s10_3_bulbul_07"
+  },
+  {
+    "cms_id": "nickname_s10_3_bulbul_08"
+  },
+  {
+    "cms_id": "nickname_s10_3_starling_01"
+  },
+  {
+    "cms_id": "nickname_s10_3_starling_02"
+  },
+  {
+    "cms_id": "nickname_s10_3_starling_03"
+  },
+  {
+    "cms_id": "nickname_s10_3_starling_04"
+  },
+  {
+    "cms_id": "nickname_s10_3_starling_05"
+  },
+  {
+    "cms_id": "nickname_s10_3_starling_06"
+  },
+  {
+    "cms_id": "nickname_s10_3_turkey_01"
+  },
+  {
+    "cms_id": "nickname_s10_3_turkey_02"
+  },
+  {
+    "cms_id": "nickname_s10_4_sunbird_01"
+  },
+  {
+    "cms_id": "nickname_s10_4_sunbird_02"
+  },
+  {
+    "cms_id": "nickname_s10_bittern_04"
+  },
+  {
+    "cms_id": "nickname_s10_bittern_05"
+  },
+  {
+    "cms_id": "nickname_s10_cheese"
+  },
+  {
+    "cms_id": "nickname_s10_hobby_01"
+  },
+  {
+    "cms_id": "nickname_s10_penguin_01"
+  },
+  {
+    "cms_id": "nickname_s10_penguin_02"
+  },
+  {
+    "cms_id": "nickname_s10_penguin_03"
+  },
+  {
+    "cms_id": "nickname_s10_rice"
+  },
+  {
+    "cms_id": "nickname_s10_rosefinch_01"
+  },
+  {
+    "cms_id": "nickname_s10_soup"
+  },
+  {
+    "cms_id": "nickname_s10_swiftlet_01"
+  },
+  {
+    "cms_id": "nickname_s10_wheatear_01"
+  },
+  {
+    "cms_id": "nickname_s20_mrc1_bronze"
+  },
+  {
+    "cms_id": "nickname_s20_mrc1_gold"
+  },
+  {
+    "cms_id": "nickname_s20_mrc1_silver"
+  },
+  {
+    "cms_id": "nickname_s23_mrc1_bronze"
+  },
+  {
+    "cms_id": "nickname_s23_mrc1_gold"
+  },
+  {
+    "cms_id": "nickname_s23_mrc1_silver"
+  },
+  {
+    "cms_id": "nickname_s25_mrc1_bronze"
+  },
+  {
+    "cms_id": "nickname_s25_mrc1_gold"
+  },
+  {
+    "cms_id": "nickname_s25_mrc1_silver"
+  },
+  {
+    "cms_id": "nickname_s26_mrc1_bronze"
+  },
+  {
+    "cms_id": "nickname_s26_mrc1_gold"
+  },
+  {
+    "cms_id": "nickname_s26_mrc1_silver"
+  },
+  {
+    "cms_id": "nickname_s27_mrc2_bronze"
+  },
+  {
+    "cms_id": "nickname_s27_mrc2_gold"
+  },
+  {
+    "cms_id": "nickname_s27_mrc2_silver"
+  },
+  {
+    "cms_id": "nickname_s4_001"
+  },
+  {
+    "cms_id": "nickname_s4_002"
+  },
+  {
+    "cms_id": "nickname_s4_003"
+  },
+  {
+    "cms_id": "nickname_s4_004"
+  },
+  {
+    "cms_id": "nickname_s4_005"
+  },
+  {
+    "cms_id": "nickname_s4_006"
+  },
+  {
+    "cms_id": "nickname_s4_007"
+  },
+  {
+    "cms_id": "nickname_s4_008"
+  },
+  {
+    "cms_id": "nickname_s4_009"
+  },
+  {
+    "cms_id": "nickname_s4_010"
+  },
+  {
+    "cms_id": "nickname_s5_001"
+  },
+  {
+    "cms_id": "nickname_s5_002"
+  },
+  {
+    "cms_id": "nickname_s5_003"
+  },
+  {
+    "cms_id": "nickname_s5_004"
+  },
+  {
+    "cms_id": "nickname_s5_005"
+  },
+  {
+    "cms_id": "nickname_s5_006"
+  },
+  {
+    "cms_id": "nickname_s5_007"
+  },
+  {
+    "cms_id": "nickname_s5_008"
+  },
+  {
+    "cms_id": "nickname_s5_009"
+  },
+  {
+    "cms_id": "nickname_s5_010"
+  },
+  {
+    "cms_id": "nickname_s5_011"
+  },
+  {
+    "cms_id": "nickname_s5_012"
+  },
+  {
+    "cms_id": "nickname_s5_013"
+  },
+  {
+    "cms_id": "nickname_s5_014"
+  },
+  {
+    "cms_id": "nickname_s5_015"
+  },
+  {
+    "cms_id": "nickname_s5_016"
+  },
+  {
+    "cms_id": "nickname_s5_017"
+  },
+  {
+    "cms_id": "nickname_s5_018"
+  },
+  {
+    "cms_id": "nickname_s6_001"
+  },
+  {
+    "cms_id": "nickname_s6_002"
+  },
+  {
+    "cms_id": "nickname_s6_003"
+  },
+  {
+    "cms_id": "nickname_s6_004"
+  },
+  {
+    "cms_id": "nickname_s6_005"
+  },
+  {
+    "cms_id": "nickname_s6_006"
+  },
+  {
+    "cms_id": "nickname_s6_007"
+  },
+  {
+    "cms_id": "nickname_s6_008"
+  },
+  {
+    "cms_id": "nickname_s6_009"
+  },
+  {
+    "cms_id": "nickname_s6_010"
+  },
+  {
+    "cms_id": "nickname_s6_011"
+  },
+  {
+    "cms_id": "nickname_s6_012"
+  },
+  {
+    "cms_id": "nickname_s6_013"
+  },
+  {
+    "cms_id": "nickname_s6_014"
+  },
+  {
+    "cms_id": "nickname_s6_015"
+  },
+  {
+    "cms_id": "nickname_s6_016"
+  },
+  {
+    "cms_id": "nickname_s6_017"
+  },
+  {
+    "cms_id": "nickname_s6_018"
+  },
+  {
+    "cms_id": "nickname_s6_019"
+  },
+  {
+    "cms_id": "nickname_s6_020"
+  },
+  {
+    "cms_id": "nickname_s6_021"
+  },
+  {
+    "cms_id": "nickname_s6_022"
+  },
+  {
+    "cms_id": "nickname_s6_023"
+  },
+  {
+    "cms_id": "nickname_s6_024"
+  },
+  {
+    "cms_id": "nickname_s6_025"
+  },
+  {
+    "cms_id": "nickname_s6_026"
+  },
+  {
+    "cms_id": "nickname_s6_oriole_01"
+  },
+  {
+    "cms_id": "nickname_ss02_canary_01"
+  },
+  {
+    "cms_id": "nickname_ss02_duck_01"
+  },
+  {
+    "cms_id": "nickname_ss02_duck_02"
+  },
+  {
+    "cms_id": "nickname_ss02_duck_03"
+  },
+  {
+    "cms_id": "nickname_ss02_duck_04"
+  },
+  {
+    "cms_id": "nickname_ss02_falcon_01"
+  },
+  {
+    "cms_id": "nickname_ss02_falcon_02"
+  },
+  {
+    "cms_id": "nickname_ss02_falcon_03"
+  },
+  {
+    "cms_id": "nickname_ss02_parrot_01"
+  },
+  {
+    "cms_id": "nickname_ss02_parrot_02"
+  },
+  {
+    "cms_id": "nickname_ss02_parrot_03"
+  },
+  {
+    "cms_id": "nickname_ss02_penguin_01"
+  },
+  {
+    "cms_id": "nickname_ss02_penguin_02"
+  },
+  {
+    "cms_id": "nickname_ss02_penguin_03"
+  },
+  {
+    "cms_id": "nickname_ss02_potoo_01"
+  },
+  {
+    "cms_id": "nickname_ss02_potoo_02"
+  },
+  {
+    "cms_id": "nickname_ss02_potoo_03"
+  },
+  {
+    "cms_id": "nickname_ss02_potoo_04"
+  },
+  {
+    "cms_id": "nickname_ss02_potoo_05"
+  },
+  {
+    "cms_id": "nickname_ss02_potoo_06"
+  },
+  {
+    "cms_id": "nickname_ss02_sparrow_01"
+  },
+  {
+    "cms_id": "nickname_ss02_sparrow_02"
+  },
+  {
+    "cms_id": "nickname_ss1_01"
+  },
+  {
+    "cms_id": "nickname_ss1_02"
+  },
+  {
+    "cms_id": "nickname_ss1_03"
+  },
+  {
+    "cms_id": "nickname_ss1_04"
+  },
+  {
+    "cms_id": "nickname_ss1_05"
+  },
+  {
+    "cms_id": "nickname_ss1_06"
+  },
+  {
+    "cms_id": "nickname_ss1_07"
+  },
+  {
+    "cms_id": "nickname_ss1_08"
+  },
+  {
+    "cms_id": "nickname_ss1_09"
+  },
+  {
+    "cms_id": "nickname_ss1_10"
+  },
+  {
+    "cms_id": "nickname_ss1_11"
+  },
+  {
+    "cms_id": "nickname_ss1_12"
+  },
+  {
+    "cms_id": "nickname_ss1_13"
+  },
+  {
+    "cms_id": "nickname_ss1_14"
+  },
+  {
+    "cms_id": "nickname_ss1_15"
+  },
+  {
+    "cms_id": "nickname_ss1_16"
+  },
+  {
+    "cms_id": "nickname_ss1_17"
+  },
+  {
+    "cms_id": "nickname_ss1_1_budgie02"
+  },
+  {
+    "cms_id": "nickname_ss1_1_condor"
+  },
+  {
+    "cms_id": "nickname_ss1_budgie02"
+  },
+  {
+    "cms_id": "nickname_ss1_eagle_01"
+  },
+  {
+    "cms_id": "nickname_ss1_eagle_02"
+  },
+  {
+    "cms_id": "nickname_ss1_idol_01"
+  },
+  {
+    "cms_id": "nickname_ss1_lark_01"
+  },
+  {
+    "cms_id": "nickname_ss1_mockingbird_01"
+  },
+  {
+    "cms_id": "nickname_ss1_pelican_01"
+  },
+  {
+    "cms_id": "nickname_ss1_pelican_02"
+  },
+  {
+    "cms_id": "nickname_ss2_01"
+  },
+  {
+    "cms_id": "nickname_ss2_02"
+  },
+  {
+    "cms_id": "nickname_ss2_03"
+  },
+  {
+    "cms_id": "nickname_ss2_04"
+  },
+  {
+    "cms_id": "nickname_ss2_05"
+  },
+  {
+    "cms_id": "nickname_ss2_06"
+  },
+  {
+    "cms_id": "nickname_ss2_07"
+  },
+  {
+    "cms_id": "nickname_ss2_08"
+  },
+  {
+    "cms_id": "nickname_ss2_09"
+  },
+  {
+    "cms_id": "nickname_ss2_10"
+  },
+  {
+    "cms_id": "nickname_ss2_11"
+  },
+  {
+    "cms_id": "nickname_ss2_12"
+  },
+  {
+    "cms_id": "nickname_ss2_13"
+  },
+  {
+    "cms_id": "nickname_ss2_14"
+  },
+  {
+    "cms_id": "nickname_ss2_16"
+  },
+  {
+    "cms_id": "nickname_ss2_17"
+  },
+  {
+    "cms_id": "nickname_ss2_18"
+  },
+  {
+    "cms_id": "nickname_ss2_mockingbird_01"
+  },
+  {
+    "cms_id": "nickname_ss2_osprey_01"
+  },
+  {
+    "cms_id": "nickname_ss2_osprey_02"
+  },
+  {
+    "cms_id": "nickname_ss2_osprey_03"
+  },
+  {
+    "cms_id": "nickname_ss2_plover_01"
+  },
+  {
+    "cms_id": "nickname_ss2_plover_02"
+  },
+  {
+    "cms_id": "nickname_ss3_sturgeon"
+  },
+  {
+    "cms_id": "nickname_vip_001"
+  },
+  {
+    "cms_id": "nickname_vip_002"
+  },
+  {
+    "cms_id": "nickname_vip_003"
+  },
+  {
+    "cms_id": "nickname_vip_004"
+  },
+  {
+    "cms_id": "nickname_vip_005"
+  },
+  {
+    "cms_id": "nickname_vip_006"
+  },
+  {
+    "cms_id": "nickname_vip_007"
+  },
+  {
+    "cms_id": "nickname_vip_008"
+  },
+  {
+    "cms_id": "rookie"
+  }
+]

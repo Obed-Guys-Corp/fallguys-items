@@ -1,0 +1,1026 @@
+[
+  {
+    "audio_bank": "BNK_Victory_Victory",
+    "audio_event": "SFX_Victory_Victory",
+    "image_name": "celebration_generic_001.png",
+    "cms_id": "celebration_generic_001",
+    "item_id": "Victory_001",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Vacuum",
+    "audio_event": "SFX_Victory_Vacuum",
+    "image_name": "celebration_generic_003.png",
+    "cms_id": "celebration_generic_003",
+    "item_id": "Victory_003",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_JackoBoxCamera",
+    "audio_event": "SFX_Victory_JackoBoxCamera",
+    "image_name": "celebration_generic_004.png",
+    "cms_id": "celebration_generic_004",
+    "item_id": "Victory_004",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_PlinthCatch",
+    "audio_event": "SFX_Victory_PlinthCatch",
+    "image_name": "celebration_generic_005.png",
+    "cms_id": "celebration_generic_005",
+    "item_id": "Victory_005",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Hanging",
+    "audio_event": "SFX_Victory_Hanging",
+    "image_name": "celebration_generic_006.png",
+    "cms_id": "celebration_generic_006",
+    "item_id": "Victory_006",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_StrongGuy",
+    "audio_event": "SFX_Victory_StrongGuy",
+    "image_name": "celebration_generic_007.png",
+    "cms_id": "celebration_generic_007",
+    "item_id": "Victory_007",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Stumble",
+    "audio_event": "SFX_Victory_Stumble",
+    "image_name": "celebration_generic_008.png",
+    "cms_id": "celebration_generic_008",
+    "item_id": "Victory_008",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_SuperFalling",
+    "audio_event": "SFX_Victory_SuperFalling",
+    "image_name": "celebration_generic_009.png",
+    "cms_id": "celebration_generic_009",
+    "item_id": "Victory_009",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Dance",
+    "audio_event": "SFX_Victory_Dance",
+    "image_name": "celebration_generic_010.png",
+    "cms_id": "celebration_generic_010",
+    "item_id": "Victory_010",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_ZSnap",
+    "audio_event": "SFX_Victory_ZSnap",
+    "image_name": "celebration_generic_011.png",
+    "cms_id": "celebration_generic_011",
+    "item_id": "Victory_011",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Magic",
+    "audio_event": "SFX_Victory_Magic",
+    "image_name": "celebration_generic_012.png",
+    "cms_id": "celebration_generic_012",
+    "item_id": "Victory_012",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Noot",
+    "audio_event": "SFX_Victory_Noot",
+    "image_name": "celebration_generic_013.png",
+    "cms_id": "celebration_generic_013",
+    "item_id": "Victory_013",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_CossacckDance",
+    "audio_event": "SFX_Victory_CossacckDance",
+    "image_name": "celebration_s4_014.png",
+    "cms_id": "celebration_s4_014",
+    "item_id": "Victory_014",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Zoldo",
+    "audio_event": "SFX_Victory_Zoldo",
+    "image_name": "celebration_s5_015.png",
+    "cms_id": "celebration_s5_015",
+    "item_id": "Victory_015",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Trapeze",
+    "audio_event": "SFX_Victory_Trapeze",
+    "image_name": "celebration_s6_001.png",
+    "cms_id": "celebration_s6_001",
+    "item_id": "Victory_s6_001",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Hulahoop",
+    "audio_event": "SFX_Victory_Hulahoop",
+    "image_name": "celebration_s6_002.png",
+    "cms_id": "celebration_s6_002",
+    "item_id": "Victory_s6_002",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_PartyPopper",
+    "audio_event": "SFX_Victory_PartyPopper",
+    "image_name": "celebration_s6_003.png",
+    "cms_id": "celebration_s6_003",
+    "item_id": "Victory_s6_003",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Backflip",
+    "audio_event": "SFX_Victory_Backflip",
+    "image_name": "celebration_s6_004.png",
+    "cms_id": "celebration_s6_004",
+    "item_id": "Victory_s6_004",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Paparazzi",
+    "audio_event": "SFX_Victory_Paparazzi",
+    "image_name": "celebration_s6_005.png",
+    "cms_id": "celebration_s6_005",
+    "item_id": "Victory_s6_005",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Vulture",
+    "audio_event": "SFX_Victory_Vulture",
+    "image_name": "celebration_s6_vulture_01.png",
+    "cms_id": "celebration_s6_vulture_01",
+    "item_id": "Victory_s6_006",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_DramaticBowing",
+    "audio_event": "SFX_Victory_DramaticBowing",
+    "image_name": "celebration_ss1_01.png",
+    "cms_id": "celebration_ss1_01",
+    "item_id": "Victory_ss1_001",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_FlagWaving",
+    "audio_event": "SFX_Victory_FlagWaving",
+    "image_name": "celebration_ss1_02.png",
+    "cms_id": "celebration_ss1_02",
+    "item_id": "Victory_ss1_002",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_SignSpinning",
+    "audio_event": "SFX_Victory_SignSpinning",
+    "image_name": "celebration_ss1_03.png",
+    "cms_id": "celebration_ss1_03",
+    "item_id": "Victory_ss1_003",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_BuckingBronco",
+    "audio_event": "SFX_Victory_BuckingBronco",
+    "image_name": "celebration_ss1_04.png",
+    "cms_id": "celebration_ss1_04",
+    "item_id": "Victory_ss1_004",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_CabbagePatch",
+    "audio_event": "SFX_Victory_CabbagePatch",
+    "image_name": "celebration_ss1_05.png",
+    "cms_id": "celebration_ss1_05",
+    "item_id": "Victory_ss1_005",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Champagne",
+    "audio_event": "SFX_Victory_Champagne",
+    "image_name": "celebration_ss1_06.png",
+    "cms_id": "celebration_ss1_06",
+    "item_id": "Victory_ss1_006",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Juggling",
+    "audio_event": "SFX_Victory_Juggling",
+    "image_name": "celebration_ss1_07.png",
+    "cms_id": "celebration_ss1_07",
+    "item_id": "Victory_ss1_007",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Trampoline",
+    "audio_event": "SFX_Victory_Trampoline",
+    "image_name": "celebration_ss1_08.png",
+    "cms_id": "celebration_ss1_08",
+    "item_id": "Victory_ss1_008",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_AwardAcceptance",
+    "audio_event": "SFX_Victory_AwardAcceptance",
+    "image_name": "celebration_ss1_09.png",
+    "cms_id": "celebration_ss1_09",
+    "item_id": "Victory_ss1_009",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Breakdance",
+    "audio_event": "SFX_Victory_Breakdance",
+    "image_name": "celebration_ss1_10.png",
+    "cms_id": "celebration_ss1_10",
+    "item_id": "Victory_ss1_010",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Condor",
+    "audio_event": "SFX_Victory_Condor",
+    "image_name": "celebration_ss1_1_condor.png",
+    "cms_id": "celebration_ss1_1_condor",
+    "item_id": "Victory_ss1_1_condor",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Eagle",
+    "audio_event": "SFX_Victory_Eagle",
+    "image_name": "celebration_ss1_eagle_01.png",
+    "cms_id": "celebration_ss1_eagle_01",
+    "item_id": "Victory_ss1_eagle_001",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_FlagPlanting",
+    "audio_event": "SFX_Victory_FlagPlanting",
+    "image_name": "celebration_ss02_01.png",
+    "cms_id": "celebration_ss02_01",
+    "item_id": "Victory_ss02_01",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_AlienAbduction",
+    "audio_event": "SFX_Victory_AlienAbduction",
+    "image_name": "celebration_ss02_02.png",
+    "cms_id": "celebration_ss02_02",
+    "item_id": "Victory_ss02_02",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Jetpack",
+    "audio_event": "SFX_Victory_Jetpack",
+    "image_name": "celebration_ss02_03.png",
+    "cms_id": "celebration_ss02_03",
+    "item_id": "Victory_ss02_03",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Constellation",
+    "audio_event": "SFX_Victory_Constellation",
+    "image_name": "celebration_ss02_04.png",
+    "cms_id": "celebration_ss02_04",
+    "item_id": "Victory_ss02_04",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_RadioUFO",
+    "audio_event": "SFX_Victory_RadioUFO",
+    "image_name": "celebration_ss02_05.png",
+    "cms_id": "celebration_ss02_05",
+    "item_id": "Victory_ss02_05",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_BlackHole",
+    "audio_event": "SFX_Victory_BlackHole",
+    "image_name": "celebration_ss02_06.png",
+    "cms_id": "celebration_ss02_06",
+    "item_id": "Victory_ss02_06",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Comet",
+    "audio_event": "SFX_Victory_Comet",
+    "image_name": "celebration_ss02_07.png",
+    "cms_id": "celebration_ss02_07",
+    "item_id": "Victory_ss02_07",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Falcon",
+    "audio_event": "SFX_Victory_Falcon",
+    "image_name": "celebration_ss02_falcon_01.png",
+    "cms_id": "celebration_ss02_falcon_01",
+    "item_id": "Victory_ss02_falcon_01",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Osprey",
+    "audio_event": "SFX_Victory_Osprey",
+    "image_name": "celebration_ss02_osprey_01.png",
+    "cms_id": "celebration_ss02_osprey_01",
+    "item_id": "Victory_ss02_osprey_01",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Parrot",
+    "audio_event": "SFX_Victory_Parrot",
+    "image_name": "celebration_ss02_parrot_01.png",
+    "cms_id": "celebration_ss02_parrot_01",
+    "item_id": "Victory_ss02_parrot_01",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Plover",
+    "audio_event": "SFX_Victory_Plover",
+    "image_name": "celebration_ss02_plover_01.png",
+    "cms_id": "celebration_ss02_plover_01",
+    "item_id": "Victory_ss02_plover_01",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Sparrow",
+    "audio_event": "SFX_Victory_Sparrow",
+    "image_name": "celebration_ss02_sparrow_01.png",
+    "cms_id": "celebration_ss02_sparrow_01",
+    "item_id": "Victory_ss02_sparrow_01",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Potoo",
+    "audio_event": "SFX_Victory_Potoo",
+    "image_name": "celebration_ss02_2_potoo_01.png",
+    "cms_id": "celebration_ss02_2_potoo_01",
+    "item_id": "Victory_ss02_potoo_01",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_CrabAttack",
+    "audio_event": "SFX_Victory_CrabAttack",
+    "image_name": "victory_s09_crabattack.png",
+    "cms_id": "victory_s09_crabattack",
+    "item_id": "Victory_CrabAttack",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_DivingBoard",
+    "audio_event": "SFX_Victory_DivingBoard",
+    "image_name": "victory_s09_divingboard.png",
+    "cms_id": "victory_s09_divingboard",
+    "item_id": "Victory_DivingBoard",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_FloppyFish",
+    "audio_event": "SFX_Victory_FloppyFish",
+    "image_name": "victory_s09_floppyfish.png",
+    "cms_id": "victory_s09_floppyfish",
+    "item_id": "Victory_FloppyFish",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_IceCream",
+    "audio_event": "SFX_Victory_IceCream",
+    "image_name": "victory_s09_icecream.png",
+    "cms_id": "victory_s09_icecream",
+    "item_id": "Victory_IceCream",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Kraken",
+    "audio_event": "SFX_Victory_Kraken",
+    "image_name": "victory_s09_kraken.png",
+    "cms_id": "victory_s09_kraken",
+    "item_id": "Victory_Kraken",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Megalodon",
+    "audio_event": "SFX_Victory_Megalodon",
+    "image_name": "victory_s09_megalodon.png",
+    "cms_id": "victory_s09_megalodon",
+    "item_id": "Victory_Megalodon",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Stilts",
+    "audio_event": "SFX_Victory_Stilts",
+    "image_name": "victory_s09_stilts.png",
+    "cms_id": "victory_s09_stilts",
+    "item_id": "Victory_Stilts",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Turkey_SweetVictory",
+    "audio_event": "SFX_Victory_Turkey_SweetVictory",
+    "image_name": "victory_s09_turkey.png",
+    "cms_id": "victory_s09_turkey",
+    "item_id": "Victory_Turkey",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_2DPlatformer",
+    "audio_event": "SFX_Victory_2DPlatformer",
+    "image_name": "victory_s10_2dplatformer.png",
+    "cms_id": "victory_s10_2dplatformer",
+    "item_id": "Victory_2DPlatformer",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Bittern",
+    "audio_event": "SFX_Victory_Bittern",
+    "image_name": "victory_s10_bittern.png",
+    "cms_id": "victory_s10_bittern",
+    "item_id": "Victory_Bittern",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Bubblegum",
+    "audio_event": "SFX_Victory_Bubblegum",
+    "image_name": "victory_s10_bubblegum.png",
+    "cms_id": "victory_s10_bubblegum",
+    "item_id": "Victory_Bubblegum",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_FlyAKite",
+    "audio_event": "SFX_Victory_FlyAKite",
+    "image_name": "victory_s10_flyakite.png",
+    "cms_id": "victory_s10_flyakite",
+    "item_id": "Victory_FlyAKite",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Glitch",
+    "audio_event": "SFX_Victory_Glitch",
+    "image_name": "victory_s10_glitch.png",
+    "cms_id": "victory_s10_glitch",
+    "item_id": "Victory_Glitch",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Icterid",
+    "audio_event": "SFX_Victory_Icterid",
+    "image_name": "victory_s10_icterid.png",
+    "cms_id": "victory_s10_icterid",
+    "item_id": "Victory_Icterid",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Swiftlet",
+    "audio_event": "SFX_Victory_Swiftlet",
+    "image_name": "victory_s10_swiftlet.png",
+    "cms_id": "victory_s10_swiftlet",
+    "item_id": "Victory_Swiftlet",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Penguin",
+    "audio_event": "SFX_Victory_Penguin",
+    "image_name": "victory_s10_2_penguin.png",
+    "cms_id": "victory_s10_2_penguin",
+    "item_id": "Victory_Penguin",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_GiantHandFlick",
+    "audio_event": "SFX_Victory_GiantHandFlick",
+    "image_name": "victory_s10_gianthandflick.png",
+    "cms_id": "victory_s10_gianthandflick",
+    "item_id": "Victory_GiantHandFlick",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_TakingANap",
+    "audio_event": "SFX_Victory_TakingANap",
+    "image_name": "victory_s10_takinganap.png",
+    "cms_id": "victory_s10_takinganap",
+    "item_id": "Victory_TakingANap",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_HydeTransformation",
+    "audio_event": "SFX_Victory_HydeTransformation",
+    "image_name": "victory_s10_hydetransformation.png",
+    "cms_id": "victory_s10_hydetransformation",
+    "item_id": "Victory_HydeTransformation",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Bulbul",
+    "audio_event": "SFX_Victory_Bulbul",
+    "image_name": "victory_s10_bulbul.png",
+    "cms_id": "victory_s10_bulbul",
+    "item_id": "Victory_Bulbul",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Starling",
+    "audio_event": "SFX_Victory_Starling",
+    "image_name": "victory_s10_3_starling.png",
+    "cms_id": "victory_s10_3_starling",
+    "item_id": "Victory_Starling",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_FindTheFallGuy",
+    "audio_event": "SFX_Victory_FindTheFallGuy",
+    "image_name": "victory_s10_4_findthefallguy.png",
+    "cms_id": "victory_s10_4_findthefallguy",
+    "item_id": "Victory_FindTheFallguy",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_TinyCannon",
+    "audio_event": "SFX_Victory_TinyCannon",
+    "image_name": "victory_s10_4_tinycannon.png",
+    "cms_id": "victory_s10_4_tinycannon",
+    "item_id": "Victory_TinyCannon",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_IceFigureSkating",
+    "audio_event": "SFX_Victory_IceFigureSkating",
+    "image_name": "victory_s10_5_icefigureskating.png",
+    "cms_id": "victory_s10_5_icefigureskating",
+    "item_id": "Victory_IceFigureSkating",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_IceHockey",
+    "audio_event": "SFX_Victory_IceHockey",
+    "image_name": "victory_s10_5_icehockey.png",
+    "cms_id": "victory_s10_5_icehockey",
+    "item_id": "Victory_IceHockey",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_MagiciansPerformance",
+    "audio_event": "SFX_Victory_MagiciansPerformance",
+    "image_name": "victory_s10_5_magiciansperformance.png",
+    "cms_id": "victory_s10_5_magiciansperformance",
+    "item_id": "Victory_MagiciansPerformance",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_ValentinesDayFlowers",
+    "audio_event": "SFX_Victory_ValentinesDayFlowers",
+    "image_name": "victory_s10_6_valentinesdayflowers.png",
+    "cms_id": "victory_s10_6_valentinesdayflowers",
+    "item_id": "Victory_ValentinesDayFlowers",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Gorilla",
+    "audio_event": "SFX_Victory_Gorilla",
+    "image_name": "victory_s10_6_gorilla.png",
+    "cms_id": "victory_s10_6_gorilla",
+    "item_id": "Victory_Gorilla",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Starling_02",
+    "audio_event": "SFX_Victory_Starling_02",
+    "image_name": "victory_s10_6_starling_02.png",
+    "cms_id": "victory_s10_6_starling_02",
+    "item_id": "Victory_Starling_02",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_BungeeJump",
+    "audio_event": "SFX_Victory_BungeeJump",
+    "image_name": "victory_s10_7_bungeejump.png",
+    "cms_id": "victory_s10_7_bungeejump",
+    "item_id": "Victory_BungeeJump",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_JetpackRescue",
+    "audio_event": "SFX_Victory_JetpackRescue",
+    "image_name": "victory_s10_7_jetpackrescue.png",
+    "cms_id": "victory_s10_7_jetpackrescue",
+    "item_id": "Victory_JetpackRescue",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_HamsterWheel",
+    "audio_event": "SFX_Victory_HamsterWheel",
+    "image_name": "victory_s10_8_hamsterwheel.png",
+    "cms_id": "victory_s10_8_hamsterwheel",
+    "item_id": "Victory_HamsterWheel",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_WhackAPegwin",
+    "audio_event": "SFX_Victory_WhackAPegwin",
+    "image_name": "victory_s10_8_whackapegwin.png",
+    "cms_id": "victory_s10_8_whackapegwin",
+    "item_id": "Victory_WhackAPegwin",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_LayingAnEgg",
+    "audio_event": "SFX_Victory_LayingAnEgg",
+    "image_name": "victory_s10_9_layinganegg.png",
+    "cms_id": "victory_s10_9_layinganegg",
+    "item_id": "Victory_LayingAnEgg",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_ScienceExperiment",
+    "audio_event": "SFX_Victory_ScienceExperiment",
+    "image_name": "victory_s10_9_scienceexperiment.png",
+    "cms_id": "victory_s10_9_scienceexperiment",
+    "item_id": "Victory_ScienceExperiment",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Budgie",
+    "audio_event": "SFX_Victory_Budgie",
+    "image_name": "victory_s10_9_ip_budgie.png",
+    "cms_id": "victory_s10_9_ip_budgie",
+    "item_id": "Victory_Budgie",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Flowerpecker",
+    "audio_event": "SFX_Victory_Flowerpecker",
+    "image_name": "victory_s10_9_ip_flowerpecker.png",
+    "cms_id": "victory_s10_9_ip_flowerpecker",
+    "item_id": "Victory_Flowerpecker",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Puffin_01",
+    "audio_event": "SFX_Victory_Puffin_01",
+    "image_name": "victory_s10_9_ip_puffin_01.png",
+    "cms_id": "victory_s10_9_ip_puffin_01",
+    "item_id": "Victory_Puffin_01",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Puffin_02",
+    "audio_event": "SFX_Victory_Puffin_02",
+    "image_name": "victory_s10_9_ip_puffin_02.png",
+    "cms_id": "victory_s10_9_ip_puffin_02",
+    "item_id": "Victory_Puffin_02",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Goose_01",
+    "audio_event": "SFX_Victory_Goose_01",
+    "image_name": "victory_s10_9_1_ip_goose_01.png",
+    "cms_id": "victory_s10_9_1_ip_goose_01",
+    "item_id": "Victory_Goose_01",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Goose_02",
+    "audio_event": "SFX_Victory_Goose_02",
+    "image_name": "victory_s10_9_1_ip_goose_02.png",
+    "cms_id": "victory_s10_9_1_ip_goose_02",
+    "item_id": "Victory_Goose_02",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Bowling",
+    "audio_event": "SFX_Victory_Bowling",
+    "image_name": "victory_s11_bowling.png",
+    "cms_id": "victory_s11_bowling",
+    "item_id": "Victory_Bowling",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_PunchingBag",
+    "audio_event": "SFX_Victory_PunchingBag",
+    "image_name": "victory_s11_punchingbag.png",
+    "cms_id": "victory_s11_punchingbag",
+    "item_id": "Victory_PunchingBag",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Blackbird",
+    "audio_event": "SFX_Victory_Blackbird",
+    "image_name": "victory_s11_blackbird.png",
+    "cms_id": "victory_s11_blackbird",
+    "item_id": "Victory_Blackbird",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Bluebird",
+    "audio_event": "SFX_Victory_Bluebird",
+    "image_name": "victory_s11_bluebird.png",
+    "cms_id": "victory_s11_bluebird",
+    "item_id": "Victory_Bluebird",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Greenbird",
+    "audio_event": "SFX_Victory_Greenbird",
+    "image_name": "victory_s11_ip_greenbird.png",
+    "cms_id": "victory_s11_ip_greenbird",
+    "item_id": "Victory_Greenbird",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_FitOfLaughter",
+    "audio_event": "SFX_Victory_FitOfLaughter",
+    "image_name": "victory_s11_1_fitoflaughter.png",
+    "cms_id": "victory_s11_1_fitoflaughter",
+    "item_id": "Victory_FitOfLaughter",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Boomerang",
+    "audio_event": "SFX_Victory_Boomerang",
+    "image_name": "victory_s11_1_boomerang.png",
+    "cms_id": "victory_s11_1_boomerang",
+    "item_id": "Victory_Boomerang",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_RazorBill",
+    "audio_event": "SFX_Victory_RazorBill",
+    "image_name": "victory_s11_1_ip_razorbill.png",
+    "cms_id": "victory_s11_1_ip_razorbill",
+    "item_id": "Victory_RazorBill",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_BodyBuildingPoses",
+    "audio_event": "SFX_Victory_BodyBuildingPoses",
+    "image_name": "victory_s11_2_bodybuildingposes.png",
+    "cms_id": "victory_s11_2_bodybuildingposes",
+    "item_id": "Victory_BodyBuildingPoses",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_TurnIntoABat",
+    "audio_event": "SFX_Victory_TurnIntoABat",
+    "image_name": "victory_s11_2_turnintoabat.png",
+    "cms_id": "victory_s11_2_turnintoabat",
+    "item_id": "Victory_TurnIntoABat",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Grackle",
+    "audio_event": "SFX_Victory_Grackle",
+    "image_name": "victory_s11_2_grackle.png",
+    "cms_id": "victory_s11_2_grackle",
+    "item_id": "Victory_Grackle",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Redstart",
+    "audio_event": "SFX_Victory_Redstart",
+    "image_name": "victory_s11_2_ip_redstart.png",
+    "cms_id": "victory_s11_2_ip_redstart",
+    "item_id": "Victory_Redstart",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_CrownInTheStone",
+    "audio_event": "SFX_Victory_CrownInTheStone",
+    "image_name": "victory_s11_3_crowninthestone.png",
+    "cms_id": "victory_s11_3_crowninthestone",
+    "item_id": "Victory_CrownInTheStone",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_FairyWings",
+    "audio_event": "SFX_Victory_FairyWings",
+    "image_name": "victory_s11_3_fairywings.png",
+    "cms_id": "victory_s11_3_fairywings",
+    "item_id": "Victory_FairyWings",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Shoveler",
+    "audio_event": "SFX_Victory_Shoveler",
+    "image_name": "victory_s11_3_ip_shoveler.png",
+    "cms_id": "victory_s11_3_ip_shoveler",
+    "item_id": "Victory_Shoveler",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_CrownCrafting",
+    "audio_event": "SFX_Victory_CrownCrafting",
+    "image_name": "victory_s11_4_crowncrafting.png",
+    "cms_id": "victory_s11_4_crowncrafting",
+    "item_id": "Victory_CrownCrafting",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_TurnIntoPegwin",
+    "audio_event": "SFX_Victory_TurnIntoPegwin",
+    "image_name": "victory_s11_4_turnintopegwin.png",
+    "cms_id": "victory_s11_4_turnintopegwin",
+    "item_id": "Victory_TurnIntoPegwin",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Buzzard",
+    "audio_event": "SFX_Victory_Buzzard",
+    "image_name": "victory_s11_4_ip_buzzard.png",
+    "cms_id": "victory_s11_4_ip_buzzard",
+    "item_id": "Victory_Buzzard",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Gul",
+    "audio_event": "SFX_Victory_Gul",
+    "image_name": "victory_s11_4_ip_gul.png",
+    "cms_id": "victory_s11_4_ip_gul",
+    "item_id": "Victory_Gul",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_MineCartRide",
+    "audio_event": "SFX_Victory_MineCartRide",
+    "image_name": "victory_s11_5_minecartride.png",
+    "cms_id": "victory_s11_5_minecartride",
+    "item_id": "Victory_MineCartRide",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_WesternShowdown",
+    "audio_event": "SFX_Victory_WesternShowdown",
+    "image_name": "victory_s11_5_westernshowdown.png",
+    "cms_id": "victory_s11_5_westernshowdown",
+    "item_id": "Victory_WesternShowdown",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Woodlark",
+    "audio_event": "SFX_Victory_Woodlark",
+    "image_name": "victory_s11_5_ip_woodlark.png",
+    "cms_id": "victory_s11_5_ip_woodlark",
+    "item_id": "Victory_Woodlark",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_CampfireStory",
+    "audio_event": "SFX_Victory_CampfireStory",
+    "image_name": "victory_s11_6_campfiretales.png",
+    "cms_id": "victory_s11_6_campfiretales",
+    "item_id": "Victory_CampfireTales",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_SushiBar",
+    "audio_event": "SFX_Victory_SushiBar",
+    "image_name": "victory_s18_sushibar.png",
+    "cms_id": "victory_s18_sushibar",
+    "item_id": "Victory_SushiBar",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Quail",
+    "audio_event": "SFX_Victory_Quail",
+    "image_name": "victory_s18_ip_quail.png",
+    "cms_id": "victory_s18_ip_quail",
+    "item_id": "Victory_Quail",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Hammock",
+    "audio_event": "SFX_Victory_Hammock",
+    "image_name": "victory_s19_hammock.png",
+    "cms_id": "victory_s19_hammock",
+    "item_id": "Victory_Hammock",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_PegwinRises",
+    "audio_event": "SFX_Victory_PegwinRises",
+    "image_name": "victory_s20_pegwinrises.png",
+    "cms_id": "victory_s20_pegwinrises",
+    "item_id": "Victory_PegwinRises",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Skua",
+    "audio_event": "SFX_Victory_Skua",
+    "image_name": "victory_s20_ip_skua.png",
+    "cms_id": "victory_s20_ip_skua",
+    "item_id": "Victory_Skua",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_BreakdanceV2",
+    "audio_event": "SFX_Victory_BreakdanceV2",
+    "image_name": "victory_s21_breakdance2.png",
+    "cms_id": "victory_s21_breakdance2",
+    "item_id": "Victory_Breakdance2",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_ChristmasTree",
+    "audio_event": "SFX_Victory_ChristmasTree",
+    "image_name": "victory_s21_christmastree.png",
+    "cms_id": "victory_s21_christmastree",
+    "item_id": "Victory_ChristmasTree",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_CliffhangerCrown",
+    "audio_event": "SFX_Victory_CliffhangerCrown",
+    "image_name": "victory_s21_cliffhangercrown.png",
+    "cms_id": "victory_s21_cliffhangercrown",
+    "item_id": "Victory_CliffhangerCrown",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_FlaringCrown",
+    "audio_event": "SFX_Victory_FlaringCrown",
+    "image_name": "victory_s21_flaringcrown.png",
+    "cms_id": "victory_s21_flaringcrown",
+    "item_id": "Victory_FlaringCrown",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Humantower",
+    "audio_event": "SFX_Victory_HumanTower",
+    "image_name": "victory_s21_humantower.png",
+    "cms_id": "victory_s21_humantower",
+    "item_id": "Victory_HumanTower",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_SolarSystem",
+    "audio_event": "SFX_Victory_SolarSystem",
+    "image_name": "victory_s21_solarsystem.png",
+    "cms_id": "victory_s21_solarsystem",
+    "item_id": "Victory_SolarSystem",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_SwimmingForTreasure",
+    "audio_event": "SFX_Victory_SwimmingForTreasure",
+    "image_name": "victory_s21_swimmingfortreasure.png",
+    "cms_id": "victory_s21_swimmingfortreasure",
+    "item_id": "Victory_SwimmingForTreasure",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Macaw",
+    "audio_event": "SFX_Victory_Macaw",
+    "image_name": "victory_s21_ip_macaw.png",
+    "cms_id": "victory_s21_ip_macaw",
+    "item_id": "Victory_Macaw",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_BuildingASnowman",
+    "audio_event": "SFX_Victory_BuildingASnowman",
+    "image_name": "victory_s21_1_buildingsnowman.png",
+    "cms_id": "victory_s21_1_buildingsnowman",
+    "item_id": "Victory_BuildingSnowman",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_ChristmasPresent",
+    "audio_event": "SFX_Victory_ChristmasPresent",
+    "image_name": "victory_s21_1_christmaspresent.png",
+    "cms_id": "victory_s21_1_christmaspresent",
+    "item_id": "Victory_ChristmasPresent",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_DoNotPress",
+    "audio_event": "SFX_Victory_DoNotPress",
+    "image_name": "victory_s21_donotpress.png",
+    "cms_id": "victory_s21_donotpress",
+    "item_id": "Victory_DoNotPress",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_FlyingOnBroom",
+    "audio_event": "SFX_Victory_FlyingOnBroom",
+    "image_name": "victory_s21_1_flyingonbroom.png",
+    "cms_id": "victory_s21_1_flyingonbroom",
+    "item_id": "Victory_FlyingOnBroom",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_PegwinFetch",
+    "audio_event": "SFX_Victory_PegwinFetch",
+    "image_name": "victory_s21_1_pegwinfetch.png",
+    "cms_id": "victory_s21_1_pegwinfetch",
+    "item_id": "Victory_PegwinFetch",
+    "cms_group": "cosmetics_punchlines"
+  },
+  {
+    "audio_bank": "BNK_Victory_Tightrope",
+    "audio_event": "SFX_Victory_Tightrope",
+    "image_name": "victory_s21_1_tightrope.png",
+    "cms_id": "victory_s21_1_tightrope",
+    "item_id": "Victory_Tightrope",
+    "cms_group": "cosmetics_punchlines"
+  }
+]
